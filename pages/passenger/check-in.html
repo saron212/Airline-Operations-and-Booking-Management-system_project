@@ -1,259 +1,422 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Complete your airline check-in and confirm your flight details.">
+    <meta name="description" content="Check in online, verify passenger details, and select your preferred airline seat.">
     <title>Online Check-In | Airline Operations</title>
 </head>
-<body>
 
+<body class="passenger-portal">
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
     <header class="site-header">
-        <div class="container">
-            <a href="../../index.html" class="site-logo">
+        <div class="container site-header__inner">
+
+            <a href="../../index.html" class="site-header__logo">
                 Airline Operations
             </a>
 
-            <nav class="main-navigation" aria-label="Main navigation">
-                <ul>
+            <nav class="site-navigation" aria-label="Main navigation">
+                <ul class="site-navigation__list">
                     <li><a href="../../index.html">Home</a></li>
-                    <li><a href="search-flights.html">Flights</a></li>
+                    <li><a href="search-flights.html">Search Flights</a></li>
                     <li><a href="bookings-list.html">My Bookings</a></li>
-                    <li><a href="check-in.html" aria-current="page">Check-In</a></li>
+                    <li>
+                        <a href="check-in.html" aria-current="page">
+                            Check-In
+                        </a>
+                    </li>
                     <li><a href="flight-status.html">Flight Status</a></li>
                 </ul>
             </nav>
+
         </div>
     </header>
 
-    <main>
-        <section class="page-introduction">
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
             <div class="container">
-                <h1>Online Check-In</h1>
-                <p>
-                    Check in for your upcoming flight, verify your
-                    passenger details, and confirm your seat.
+                <p class="page-hero__eyebrow">Passenger Services</p>
+                <h1 class="page-hero__title">Online Check-In</h1>
+                <p class="page-hero__description">
+                    Save time at the airport by checking in online.
+                    Retrieve your booking, verify your details, and
+                    confirm your preferred seat.
                 </p>
             </div>
         </section>
 
-        <section class="check-in-section">
-            <div class="container">
+        <div class="container passenger-content">
 
-                <div class="section-heading">
-                    <h2>Retrieve Your Booking</h2>
+            <!-- Booking Retrieval -->
+            <section class="content-section" aria-labelledby="booking-lookup-heading">
+
+                <header class="section-header">
+                    <h2 id="booking-lookup-heading">Retrieve Your Booking</h2>
                     <p>
-                        Enter your booking reference and passenger
-                        information to begin check-in.
+                        Enter your booking reference and last name
+                        to access your reservation.
                     </p>
-                </div>
+                </header>
 
-                <form id="check-in-form" action="#" method="post">
+                <form id="booking-lookup-form" class="form" action="#" method="get">
 
-                    <fieldset>
-                        <legend>Booking Information</legend>
+                    <div class="form__group">
+                        <label for="booking-reference">
+                            Booking Reference
+                        </label>
 
-                        <div class="form-group">
-                            <label for="booking-reference">
-                                Booking Reference
-                            </label>
-                            <input
-                                type="text"
-                                id="booking-reference"
-                                name="bookingReference"
-                                placeholder="Enter booking reference"
-                                required
-                                maxlength="10"
-                                autocomplete="off">
-                        </div>
+                        <input
+                            type="text"
+                            id="booking-reference"
+                            name="bookingReference"
+                            placeholder="Enter your booking reference"
+                            minlength="6"
+                            maxlength="10"
+                            pattern="[A-Za-z0-9]+"
+                            autocomplete="off"
+                            required>
+                    </div>
 
-                        <div class="form-group">
-                            <label for="last-name">Passenger Last Name</label>
-                            <input
-                                type="text"
-                                id="last-name"
-                                name="lastName"
-                                placeholder="Enter your last name"
-                                required
-                                autocomplete="family-name">
-                        </div>
+                    <div class="form__group">
+                        <label for="passenger-last-name">
+                            Passenger Last Name
+                        </label>
 
-                        <button type="submit" class="button button-primary">
-                            Retrieve Booking
-                        </button>
-                    </fieldset>
+                        <input
+                            type="text"
+                            id="passenger-last-name"
+                            name="lastName"
+                            placeholder="Enter your last name"
+                            autocomplete="family-name"
+                            required>
+                    </div>
+
+                    <button type="submit" class="button button--primary">
+                        Retrieve Booking
+                    </button>
+
                 </form>
 
-                <section class="booking-details" aria-labelledby="booking-details-heading">
-                    <h2 id="booking-details-heading">Flight Information</h2>
+            </section>
 
-                    <div class="flight-summary">
-                        <div class="flight-route">
-                            <div>
-                                <span>Departure</span>
-                                <h3>Addis Ababa (ADD)</h3>
-                            </div>
+            <!-- Booking Summary -->
+            <section class="content-section" aria-labelledby="booking-summary-heading">
 
-                            <div>
-                                <span>Destination</span>
-                                <h3>Nairobi (NBO)</h3>
-                            </div>
+                <header class="section-header">
+                    <h2 id="booking-summary-heading">Booking Summary</h2>
+                    <p>
+                        Review your reservation and flight information
+                        before proceeding with check-in.
+                    </p>
+                </header>
+
+                <article class="booking-card">
+
+                    <header class="booking-card__header">
+                        <div>
+                            <p class="booking-card__label">Booking Reference</p>
+                            <h3>ABC123</h3>
                         </div>
 
-                        <dl class="flight-information">
-                            <div>
-                                <dt>Flight Number</dt>
-                                <dd>ET 302</dd>
-                            </div>
-                            <div>
-                                <dt>Departure Date</dt>
-                                <dd>December 15, 2026</dd>
-                            </div>
-                            <div>
-                                <dt>Departure Time</dt>
-                                <dd>09:30 AM</dd>
-                            </div>
-                            <div>
-                                <dt>Booking Reference</dt>
-                                <dd>ABC123</dd>
-                            </div>
-                        </dl>
-                    </div>
-                </section>
+                        <span class="status status--confirmed">
+                            Confirmed
+                        </span>
+                    </header>
 
-                <section class="passenger-details" aria-labelledby="passenger-heading">
-                    <h2 id="passenger-heading">Passenger Information</h2>
+                    <div class="flight-overview">
 
-                    <div class="passenger-card">
-                        <h3>Passenger 1</h3>
-
-                        <dl>
-                            <div>
-                                <dt>Full Name</dt>
-                                <dd>Passenger Name</dd>
-                            </div>
-                            <div>
-                                <dt>Ticket Number</dt>
-                                <dd>ET123456789</dd>
-                            </div>
-                            <div>
-                                <dt>Travel Class</dt>
-                                <dd>Economy</dd>
-                            </div>
-                        </dl>
-                    </div>
-                </section>
-
-                <section class="seat-selection" aria-labelledby="seat-heading">
-                    <h2 id="seat-heading">Select Your Seat</h2>
-                    <p>Choose your preferred available seat.</p>
-
-                    <div class="seat-legend" aria-label="Seat availability legend">
-                        <span>Available</span>
-                        <span>Selected</span>
-                        <span>Occupied</span>
-                    </div>
-
-                    <fieldset>
-                        <legend>Seat Selection</legend>
-
-                        <div class="aircraft-cabin">
-                            <div class="seat-row">
-                                <span class="row-number">01</span>
-
-                                <label>
-                                    <input type="radio" name="seat" value="1A">
-                                    <span>1A</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="1B">
-                                    <span>1B</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="1C">
-                                    <span>1C</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="1D">
-                                    <span>1D</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="1E">
-                                    <span>1E</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="1F">
-                                    <span>1F</span>
-                                </label>
-                            </div>
-
-                            <div class="seat-row">
-                                <span class="row-number">02</span>
-
-                                <label>
-                                    <input type="radio" name="seat" value="2A">
-                                    <span>2A</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="2B">
-                                    <span>2B</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="2C">
-                                    <span>2C</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="2D">
-                                    <span>2D</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="2E">
-                                    <span>2E</span>
-                                </label>
-
-                                <label>
-                                    <input type="radio" name="seat" value="2F">
-                                    <span>2F</span>
-                                </label>
-                            </div>
+                        <div class="flight-overview__location">
+                            <span class="flight-overview__label">Departure</span>
+                            <h3>ADD</h3>
+                            <p>Addis Ababa</p>
+                            <time datetime="2026-12-15T09:30">
+                                09:30 AM
+                            </time>
                         </div>
+
+                        <div class="flight-overview__route">
+                            <span>ET 302</span>
+                            <span aria-hidden="true">→</span>
+                            <span>2h 10m</span>
+                        </div>
+
+                        <div class="flight-overview__location">
+                            <span class="flight-overview__label">Destination</span>
+                            <h3>NBO</h3>
+                            <p>Nairobi</p>
+                            <time datetime="2026-12-15T11:40">
+                                11:40 AM
+                            </time>
+                        </div>
+
+                    </div>
+
+                    <dl class="booking-details">
+                        <div class="booking-details__item">
+                            <dt>Flight Number</dt>
+                            <dd>ET 302</dd>
+                        </div>
+
+                        <div class="booking-details__item">
+                            <dt>Travel Date</dt>
+                            <dd>December 15, 2026</dd>
+                        </div>
+
+                        <div class="booking-details__item">
+                            <dt>Travel Class</dt>
+                            <dd>Economy</dd>
+                        </div>
+
+                        <div class="booking-details__item">
+                            <dt>Booking Status</dt>
+                            <dd>Confirmed</dd>
+                        </div>
+                    </dl>
+
+                </article>
+
+            </section>
+
+            <!-- Passenger Information -->
+            <section class="content-section" aria-labelledby="passenger-details-heading">
+
+                <header class="section-header">
+                    <h2 id="passenger-details-heading">Passenger Information</h2>
+                    <p>
+                        Ensure that your personal and travel information
+                        matches your identification document.
+                    </p>
+                </header>
+
+                <article class="passenger-card">
+
+                    <h3>Passenger 1</h3>
+
+                    <dl class="passenger-details">
+                        <div>
+                            <dt>Full Name</dt>
+                            <dd>Alex Morgan</dd>
+                        </div>
+
+                        <div>
+                            <dt>Ticket Number</dt>
+                            <dd>ET123456789</dd>
+                        </div>
+
+                        <div>
+                            <dt>Passenger Type</dt>
+                            <dd>Adult</dd>
+                        </div>
+
+                        <div>
+                            <dt>Travel Class</dt>
+                            <dd>Economy</dd>
+                        </div>
+                    </dl>
+
+                </article>
+
+            </section>
+
+            <!-- Seat Selection -->
+            <section class="content-section" aria-labelledby="seat-selection-heading">
+
+                <header class="section-header">
+                    <h2 id="seat-selection-heading">Select Your Seat</h2>
+                    <p>
+                        Choose an available seat from the aircraft seating layout.
+                    </p>
+                </header>
+
+                <form id="check-in-form" class="form" action="#" method="post">
+
+                    <fieldset class="seat-selection">
+
+                        <legend>Aircraft Seat Map</legend>
+
+                        <div class="seat-legend" aria-label="Seat availability legend">
+
+                            <span class="seat-legend__item">
+                                <span class="seat-legend__indicator seat-legend__indicator--available"></span>
+                                Available
+                            </span>
+
+                            <span class="seat-legend__item">
+                                <span class="seat-legend__indicator seat-legend__indicator--selected"></span>
+                                Selected
+                            </span>
+
+                            <span class="seat-legend__item">
+                                <span class="seat-legend__indicator seat-legend__indicator--occupied"></span>
+                                Occupied
+                            </span>
+
+                        </div>
+
+                        <div class="seat-map">
+
+                            <div class="seat-map__row">
+                                <span class="seat-map__row-number">12</span>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="12A" required>
+                                    <span>12A</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="12B">
+                                    <span>12B</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="12C">
+                                    <span>12C</span>
+                                </label>
+
+                                <span class="seat-map__aisle" aria-hidden="true"></span>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="12D">
+                                    <span>12D</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="12E">
+                                    <span>12E</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="12F">
+                                    <span>12F</span>
+                                </label>
+                            </div>
+
+                            <div class="seat-map__row">
+                                <span class="seat-map__row-number">13</span>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="13A">
+                                    <span>13A</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="13B">
+                                    <span>13B</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="13C" disabled>
+                                    <span>13C</span>
+                                </label>
+
+                                <span class="seat-map__aisle" aria-hidden="true"></span>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="13D">
+                                    <span>13D</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="13E" disabled>
+                                    <span>13E</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="13F">
+                                    <span>13F</span>
+                                </label>
+                            </div>
+
+                            <div class="seat-map__row">
+                                <span class="seat-map__row-number">14</span>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="14A">
+                                    <span>14A</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="14B">
+                                    <span>14B</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="14C">
+                                    <span>14C</span>
+                                </label>
+
+                                <span class="seat-map__aisle" aria-hidden="true"></span>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="14D">
+                                    <span>14D</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="14E">
+                                    <span>14E</span>
+                                </label>
+
+                                <label class="seat">
+                                    <input type="radio" name="seatNumber" value="14F">
+                                    <span>14F</span>
+                                </label>
+                            </div>
+
+                        </div>
+
                     </fieldset>
-                </section>
 
-                <section class="check-in-actions">
-                    <h2>Confirm Check-In</h2>
+                    <div class="form__group form__group--checkbox">
+                        <label for="confirm-information">
+                            <input
+                                type="checkbox"
+                                id="confirm-information"
+                                name="confirmInformation"
+                                required>
 
-                    <div class="form-group">
-                        <label>
-                            <input type="checkbox" name="confirmInformation" required>
-                            I confirm that my passenger information is correct.
+                            I confirm that my passenger details and
+                            travel information are correct.
                         </label>
                     </div>
 
-                    <button type="submit" form="check-in-form">
+                    <button type="submit" class="button button--primary">
                         Complete Check-In
                     </button>
-                </section>
 
-            </div>
-        </section>
+                </form>
+
+            </section>
+
+            <!-- Additional Assistance -->
+            <section class="help-section" aria-labelledby="check-in-help-heading">
+                <h2 id="check-in-help-heading">Need Assistance?</h2>
+                <p>
+                    Contact our passenger support team for assistance
+                    with booking retrieval or check-in.
+                </p>
+                <a href="contact.html">Contact Support</a>
+            </section>
+
+        </div>
+
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Airline Operations and Booking Management System.</p>
-            <p>Passenger Check-In Services</p>
+            <p>
+                &copy; 2026 Airline Operations and Booking Management System.
+                All rights reserved.
+            </p>
         </div>
     </footer>
 
