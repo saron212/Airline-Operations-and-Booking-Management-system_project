@@ -1,236 +1,393 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Track airline flight schedules, departures, arrivals, and delays.">
-    <title>Flight Status | Airline Operations</title>
+    <meta name="description" content="Search and track airline flights, departure schedules, arrival information, and flight status.">
+    <title>Flight Status and Tracking | Airline Operations</title>
 </head>
-<body>
 
+<body class="passenger-portal">
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
     <header class="site-header">
-        <div class="container">
-            <a href="../../index.html" class="site-logo">
+        <div class="container site-header__inner">
+
+            <a href="../../index.html" class="site-header__logo">
                 Airline Operations
             </a>
 
-            <nav class="main-navigation" aria-label="Main navigation">
-                <ul>
+            <nav class="site-navigation" aria-label="Main navigation">
+                <ul class="site-navigation__list">
                     <li><a href="../../index.html">Home</a></li>
-                    <li><a href="search-flights.html">Flights</a></li>
+                    <li><a href="search-flights.html">Search Flights</a></li>
                     <li><a href="bookings-list.html">My Bookings</a></li>
                     <li><a href="check-in.html">Check-In</a></li>
-                    <li><a href="flight-status.html" aria-current="page">Flight Status</a></li>
+                    <li>
+                        <a href="flight-status.html" aria-current="page">
+                            Flight Status
+                        </a>
+                    </li>
                 </ul>
             </nav>
+
         </div>
     </header>
 
-    <main>
+    <!-- Main Content -->
+    <main id="main-content">
 
-        <section class="page-introduction">
+        <!-- Page Introduction -->
+        <section class="page-hero">
             <div class="container">
-                <h1>Flight Status</h1>
-                <p>
-                    Track your flight and stay informed about departure
-                    times, arrivals, delays, and gate information.
+                <p class="page-hero__eyebrow">Passenger Services</p>
+                <h1 class="page-hero__title">Flight Status</h1>
+                <p class="page-hero__description">
+                    Stay informed about your journey. Search for a flight
+                    to view its schedule, departure information, arrival
+                    details, and operational status.
                 </p>
             </div>
         </section>
 
-        <section class="flight-search-section">
-            <div class="container">
+        <div class="container passenger-content">
 
-                <h2>Find Your Flight</h2>
+            <!-- Flight Search -->
+            <section class="content-section" aria-labelledby="flight-search-heading">
 
-                <form id="flight-status-form" action="#" method="get">
+                <header class="section-header">
+                    <h2 id="flight-search-heading">Find Your Flight</h2>
+                    <p>
+                        Search using your flight number, airport information,
+                        or scheduled travel date.
+                    </p>
+                </header>
 
-                    <fieldset>
-                        <legend>Search Flight Information</legend>
+                <form id="flight-status-form" class="form" action="#" method="get">
 
-                        <div class="form-group">
-                            <label for="flight-number">Flight Number</label>
-                            <input
-                                type="text"
-                                id="flight-number"
-                                name="flightNumber"
-                                placeholder="Example: ET302">
-                        </div>
+                    <div class="form__group">
+                        <label for="flight-number">Flight Number</label>
 
-                        <div class="form-group">
-                            <label for="departure-city">Departure Airport</label>
-                            <input
-                                type="text"
-                                id="departure-city"
-                                name="departure"
-                                placeholder="Enter departure airport">
-                        </div>
+                        <input
+                            type="text"
+                            id="flight-number"
+                            name="flightNumber"
+                            placeholder="Example: ET302"
+                            autocomplete="off">
+                    </div>
 
-                        <div class="form-group">
-                            <label for="arrival-city">Arrival Airport</label>
-                            <input
-                                type="text"
-                                id="arrival-city"
-                                name="arrival"
-                                placeholder="Enter destination airport">
-                        </div>
+                    <div class="form__group">
+                        <label for="departure-airport">
+                            Departure Airport
+                        </label>
 
-                        <div class="form-group">
-                            <label for="flight-date">Flight Date</label>
-                            <input
-                                type="date"
-                                id="flight-date"
-                                name="flightDate">
-                        </div>
+                        <input
+                            type="text"
+                            id="departure-airport"
+                            name="departure"
+                            placeholder="Enter departure airport or code">
+                    </div>
 
-                        <button type="submit" class="button button-primary">
-                            Search Flight
-                        </button>
-                    </fieldset>
+                    <div class="form__group">
+                        <label for="arrival-airport">
+                            Arrival Airport
+                        </label>
+
+                        <input
+                            type="text"
+                            id="arrival-airport"
+                            name="arrival"
+                            placeholder="Enter destination airport or code">
+                    </div>
+
+                    <div class="form__group">
+                        <label for="flight-date">Travel Date</label>
+
+                        <input
+                            type="date"
+                            id="flight-date"
+                            name="flightDate">
+                    </div>
+
+                    <button type="submit" class="button button--primary">
+                        Search Flight
+                    </button>
 
                 </form>
 
-            </div>
-        </section>
+            </section>
 
-        <section class="flight-results-section">
-            <div class="container">
+            <!-- Flight Status Results -->
+            <section class="content-section" aria-labelledby="flight-results-heading">
 
-                <h2>Flight Information</h2>
+                <header class="section-header">
+                    <h2 id="flight-results-heading">Flight Information</h2>
+                    <p>
+                        Review departure, arrival, and operational details
+                        for the selected flight.
+                    </p>
+                </header>
 
-                <article class="flight-status-card">
+                <article class="flight-card">
 
-                    <header>
-                        <h3>ET 302</h3>
-                        <span class="flight-status">
+                    <header class="flight-card__header">
+
+                        <div>
+                            <p class="flight-card__label">Flight Number</p>
+                            <h3>ET 302</h3>
+                        </div>
+
+                        <span class="status status--scheduled">
                             Scheduled
                         </span>
+
                     </header>
 
+                    <!-- Flight Route -->
                     <div class="flight-route">
-                        <div>
+
+                        <div class="flight-route__airport">
                             <span>Departure</span>
                             <h3>ADD</h3>
                             <p>Addis Ababa</p>
+
                             <time datetime="2026-12-15T09:30">
                                 09:30 AM
                             </time>
                         </div>
 
-                        <div class="flight-duration">
-                            <span>Duration</span>
+                        <div class="flight-route__duration">
+                            <span>Flight Duration</span>
                             <p>2h 10m</p>
+                            <span aria-hidden="true">────────→</span>
                         </div>
 
-                        <div>
+                        <div class="flight-route__airport">
                             <span>Arrival</span>
                             <h3>NBO</h3>
                             <p>Nairobi</p>
+
                             <time datetime="2026-12-15T11:40">
                                 11:40 AM
                             </time>
                         </div>
+
                     </div>
 
-                    <dl class="flight-details">
-                        <div>
-                            <dt>Flight Date</dt>
-                            <dd>December 15, 2026</dd>
-                        </div>
+                    <!-- Additional Flight Details -->
+                    <section class="flight-card__details"
+                             aria-labelledby="flight-details-heading">
 
-                        <div>
-                            <dt>Terminal</dt>
-                            <dd>Terminal 2</dd>
-                        </div>
+                        <h4 id="flight-details-heading">
+                            Additional Flight Details
+                        </h4>
 
-                        <div>
-                            <dt>Departure Gate</dt>
-                            <dd>B12</dd>
-                        </div>
+                        <dl class="flight-details">
 
-                        <div>
-                            <dt>Aircraft</dt>
-                            <dd>Passenger Aircraft</dd>
-                        </div>
+                            <div class="flight-details__item">
+                                <dt>Travel Date</dt>
+                                <dd>December 15, 2026</dd>
+                            </div>
 
-                        <div>
-                            <dt>Check-In Status</dt>
-                            <dd>Open</dd>
-                        </div>
+                            <div class="flight-details__item">
+                                <dt>Departure Terminal</dt>
+                                <dd>Terminal 2</dd>
+                            </div>
 
-                        <div>
-                            <dt>Last Updated</dt>
-                            <dd>Flight information pending live integration</dd>
-                        </div>
-                    </dl>
+                            <div class="flight-details__item">
+                                <dt>Departure Gate</dt>
+                                <dd>B12</dd>
+                            </div>
+
+                            <div class="flight-details__item">
+                                <dt>Check-In Status</dt>
+                                <dd>Open</dd>
+                            </div>
+
+                            <div class="flight-details__item">
+                                <dt>Aircraft</dt>
+                                <dd>Passenger Aircraft</dd>
+                            </div>
+
+                            <div class="flight-details__item">
+                                <dt>Operational Status</dt>
+                                <dd>Scheduled</dd>
+                            </div>
+
+                        </dl>
+
+                    </section>
+
+                    <footer class="flight-card__footer">
+                        <p>
+                            Displayed information is illustrative and
+                            will be connected to the flight service.
+                        </p>
+                    </footer>
 
                 </article>
 
-            </div>
-        </section>
+            </section>
 
-        <section class="flight-schedule-section">
-            <div class="container">
+            <!-- Flight Schedule -->
+            <section class="content-section" aria-labelledby="flight-schedule-heading">
 
-                <h2>Flight Schedule</h2>
+                <header class="section-header">
+                    <h2 id="flight-schedule-heading">Upcoming Flight Schedule</h2>
+                    <p>
+                        Review scheduled flights and their current
+                        operational status.
+                    </p>
+                </header>
 
                 <div class="table-container">
-                    <table>
-                        <caption>Upcoming flight schedule</caption>
+
+                    <table class="flight-table">
+
+                        <caption>
+                            Example upcoming flight schedules
+                        </caption>
 
                         <thead>
                             <tr>
-                                <th scope="col">Flight</th>
-                                <th scope="col">From</th>
-                                <th scope="col">To</th>
+                                <th scope="col">Flight Number</th>
                                 <th scope="col">Departure</th>
-                                <th scope="col">Arrival</th>
+                                <th scope="col">Destination</th>
+                                <th scope="col">Departure Time</th>
+                                <th scope="col">Arrival Time</th>
                                 <th scope="col">Status</th>
                             </tr>
                         </thead>
 
                         <tbody>
+
                             <tr>
-                                <td>ET 302</td>
+                                <th scope="row">ET 302</th>
                                 <td>ADD</td>
                                 <td>NBO</td>
                                 <td>09:30 AM</td>
                                 <td>11:40 AM</td>
-                                <td>Scheduled</td>
+                                <td>
+                                    <span class="status status--scheduled">
+                                        Scheduled
+                                    </span>
+                                </td>
                             </tr>
 
                             <tr>
-                                <td>ET 500</td>
+                                <th scope="row">ET 500</th>
                                 <td>ADD</td>
                                 <td>DXB</td>
                                 <td>01:15 PM</td>
                                 <td>05:30 PM</td>
-                                <td>Scheduled</td>
+                                <td>
+                                    <span class="status status--scheduled">
+                                        Scheduled
+                                    </span>
+                                </td>
                             </tr>
 
                             <tr>
-                                <td>ET 610</td>
+                                <th scope="row">ET 610</th>
                                 <td>ADD</td>
                                 <td>JNB</td>
                                 <td>06:00 PM</td>
                                 <td>10:20 PM</td>
-                                <td>Scheduled</td>
+                                <td>
+                                    <span class="status status--scheduled">
+                                        Scheduled
+                                    </span>
+                                </td>
                             </tr>
+
                         </tbody>
+
                     </table>
+
                 </div>
 
-            </div>
-        </section>
+            </section>
+
+            <!-- Flight Status Information -->
+            <section class="help-section" aria-labelledby="flight-status-guide-heading">
+
+                <h2 id="flight-status-guide-heading">
+                    Understanding Flight Status
+                </h2>
+
+                <dl class="flight-status-guide">
+
+                    <div>
+                        <dt>Scheduled</dt>
+                        <dd>
+                            The flight is planned to depart and arrive
+                            according to its published schedule.
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Delayed</dt>
+                        <dd>
+                            The flight departure or arrival time has
+                            been postponed.
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Boarding</dt>
+                        <dd>
+                            Passengers are being invited to board
+                            the aircraft.
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Departed</dt>
+                        <dd>
+                            The aircraft has left the departure airport.
+                        </dd>
+                    </div>
+
+                    <div>
+                        <dt>Cancelled</dt>
+                        <dd>
+                            The scheduled flight will not operate.
+                        </dd>
+                    </div>
+
+                </dl>
+
+            </section>
+
+            <!-- Assistance -->
+            <section class="help-section" aria-labelledby="flight-support-heading">
+
+                <h2 id="flight-support-heading">Need Flight Assistance?</h2>
+
+                <p>
+                    Contact passenger support for questions about
+                    flight schedules, delays, cancellations, or
+                    other travel information.
+                </p>
+
+                <a href="contact.html">Contact Support</a>
+
+            </section>
+
+        </div>
 
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Airline Operations and Booking Management System.</p>
-            <p>Flight Tracking and Information Services</p>
+            <p>
+                &copy; 2026 Airline Operations and Booking Management System.
+                All rights reserved.
+            </p>
         </div>
     </footer>
 
