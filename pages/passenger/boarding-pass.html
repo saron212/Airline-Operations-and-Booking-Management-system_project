@@ -1,185 +1,308 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="View your digital airline boarding pass and flight information.">
-    <title>Boarding Pass | Airline Operations</title>
+    <meta name="description" content="Access your digital airline boarding pass and review essential boarding information.">
+    <title>Digital Boarding Pass | Airline Operations</title>
 </head>
-<body>
 
+<body class="passenger-portal">
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
     <header class="site-header">
-        <div class="container">
-            <a href="../../index.html" class="site-logo">
+        <div class="container site-header__inner">
+
+            <a href="../../index.html" class="site-header__logo">
                 Airline Operations
             </a>
 
-            <nav class="main-navigation" aria-label="Main navigation">
-                <ul>
+            <nav class="site-navigation" aria-label="Main navigation">
+                <ul class="site-navigation__list">
                     <li><a href="../../index.html">Home</a></li>
-                    <li><a href="search-flights.html">Flights</a></li>
+                    <li><a href="search-flights.html">Search Flights</a></li>
                     <li><a href="bookings-list.html">My Bookings</a></li>
                     <li><a href="check-in.html">Check-In</a></li>
                     <li><a href="flight-status.html">Flight Status</a></li>
                 </ul>
             </nav>
+
         </div>
     </header>
 
-    <main>
-        <section class="page-introduction">
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
             <div class="container">
-                <h1>Digital Boarding Pass</h1>
-                <p>Your boarding pass is ready. Keep it available for airport verification.</p>
+                <p class="page-hero__eyebrow">Passenger Services</p>
+                <h1 class="page-hero__title">Your Boarding Pass</h1>
+                <p class="page-hero__description">
+                    Your digital boarding pass contains all the essential
+                    information required for your upcoming journey.
+                </p>
             </div>
         </section>
 
-        <section class="boarding-pass-section">
-            <div class="container">
+        <div class="container passenger-content">
+
+            <!-- Boarding Pass -->
+            <section class="content-section" aria-labelledby="boarding-pass-heading">
 
                 <article class="boarding-pass">
 
-                    <header class="boarding-pass-header">
+                    <!-- Pass Header -->
+                    <header class="boarding-pass__header">
                         <div>
-                            <h2>Airline Operations</h2>
+                            <h2 id="boarding-pass-heading">
+                                Airline Operations
+                            </h2>
                             <p>Electronic Boarding Pass</p>
                         </div>
 
-                        <span class="check-in-status">
+                        <span class="status status--confirmed">
                             Checked In
                         </span>
                     </header>
 
-                    <section class="boarding-flight-route">
-                        <div class="departure">
+                    <!-- Flight Route -->
+                    <section class="boarding-pass__route" aria-label="Flight route">
+
+                        <div class="boarding-pass__airport">
                             <span>From</span>
-                            <h2>ADD</h2>
+                            <h3>ADD</h3>
                             <p>Addis Ababa</p>
                         </div>
 
-                        <div class="flight-direction">
+                        <div class="boarding-pass__journey">
                             <span>ET 302</span>
-                            <span aria-hidden="true">--------</span>
+                            <span aria-hidden="true">────────→</span>
+                            <span>2h 10m</span>
                         </div>
 
-                        <div class="destination">
+                        <div class="boarding-pass__airport">
                             <span>To</span>
-                            <h2>NBO</h2>
+                            <h3>NBO</h3>
                             <p>Nairobi</p>
                         </div>
+
                     </section>
 
-                    <section class="boarding-pass-details">
-                        <dl>
-                            <div>
+                    <!-- Passenger Details -->
+                    <section class="boarding-pass__section"
+                             aria-labelledby="passenger-information-heading">
+
+                        <h3 id="passenger-information-heading">
+                            Passenger Information
+                        </h3>
+
+                        <dl class="boarding-details">
+
+                            <div class="boarding-details__item">
                                 <dt>Passenger Name</dt>
-                                <dd>Passenger Name</dd>
+                                <dd>Alex Morgan</dd>
                             </div>
 
-                            <div>
+                            <div class="boarding-details__item">
                                 <dt>Booking Reference</dt>
                                 <dd>ABC123</dd>
                             </div>
 
-                            <div>
-                                <dt>Flight Number</dt>
-                                <dd>ET 302</dd>
-                            </div>
-
-                            <div>
-                                <dt>Date</dt>
-                                <dd>December 15, 2026</dd>
-                            </div>
-
-                            <div>
-                                <dt>Departure Time</dt>
-                                <dd>09:30 AM</dd>
-                            </div>
-
-                            <div>
-                                <dt>Boarding Time</dt>
-                                <dd>08:45 AM</dd>
-                            </div>
-
-                            <div>
-                                <dt>Gate</dt>
-                                <dd>B12</dd>
-                            </div>
-
-                            <div>
-                                <dt>Terminal</dt>
-                                <dd>Terminal 2</dd>
-                            </div>
-
-                            <div>
-                                <dt>Seat Number</dt>
-                                <dd>12A</dd>
-                            </div>
-
-                            <div>
-                                <dt>Class</dt>
-                                <dd>Economy</dd>
-                            </div>
-
-                            <div>
+                            <div class="boarding-details__item">
                                 <dt>Ticket Number</dt>
                                 <dd>ET123456789</dd>
                             </div>
 
-                            <div>
+                            <div class="boarding-details__item">
                                 <dt>Passenger Type</dt>
                                 <dd>Adult</dd>
                             </div>
+
                         </dl>
+
                     </section>
 
-                    <section class="boarding-pass-code">
-                        <h3>Boarding Verification Code</h3>
+                    <!-- Flight Details -->
+                    <section class="boarding-pass__section"
+                             aria-labelledby="flight-information-heading">
 
-                        <div class="barcode-placeholder" role="img"
-                             aria-label="Placeholder for passenger boarding barcode">
-                            Barcode will be generated here
+                        <h3 id="flight-information-heading">
+                            Flight Information
+                        </h3>
+
+                        <dl class="boarding-details">
+
+                            <div class="boarding-details__item">
+                                <dt>Flight Number</dt>
+                                <dd>ET 302</dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Travel Date</dt>
+                                <dd>
+                                    <time datetime="2026-12-15">
+                                        December 15, 2026
+                                    </time>
+                                </dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Departure Time</dt>
+                                <dd>
+                                    <time datetime="2026-12-15T09:30">
+                                        09:30 AM
+                                    </time>
+                                </dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Boarding Time</dt>
+                                <dd>
+                                    <time datetime="2026-12-15T08:45">
+                                        08:45 AM
+                                    </time>
+                                </dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Terminal</dt>
+                                <dd>Terminal 2</dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Gate</dt>
+                                <dd>B12</dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Seat Number</dt>
+                                <dd>12A</dd>
+                            </div>
+
+                            <div class="boarding-details__item">
+                                <dt>Travel Class</dt>
+                                <dd>Economy</dd>
+                            </div>
+
+                        </dl>
+
+                    </section>
+
+                    <!-- Barcode -->
+                    <section class="boarding-pass__verification"
+                             aria-labelledby="verification-heading">
+
+                        <h3 id="verification-heading">
+                            Boarding Verification
+                        </h3>
+
+                        <div class="boarding-pass__barcode"
+                             role="img"
+                             aria-label="Placeholder for the generated boarding verification barcode">
+
+                            Barcode will appear here after generation.
+
                         </div>
 
-                        <p>ABC123-ET302-12A</p>
+                        <p class="boarding-pass__reference">
+                            ABC123-ET302-12A
+                        </p>
+
                     </section>
 
-                    <footer class="boarding-pass-footer">
-                        <h3>Important Instructions</h3>
+                    <!-- Boarding Instructions -->
+                    <footer class="boarding-pass__footer">
+
+                        <h3>Important Boarding Instructions</h3>
 
                         <ul>
-                            <li>Arrive at the boarding gate before boarding time.</li>
-                            <li>Carry a valid identification document.</li>
-                            <li>Present your boarding pass at airport security.</li>
-                            <li>Follow airline baggage regulations.</li>
+                            <li>
+                                Arrive at the boarding gate before the
+                                scheduled boarding time.
+                            </li>
+
+                            <li>
+                                Carry a valid passport or identification document.
+                            </li>
+
+                            <li>
+                                Present your boarding pass during airport
+                                security and boarding verification.
+                            </li>
+
+                            <li>
+                                Follow the airline's baggage and airport
+                                security regulations.
+                            </li>
+
                         </ul>
+
                     </footer>
 
                 </article>
 
-                <section class="boarding-pass-actions">
-                    <button type="button" class="button button-primary">
+            </section>
+
+            <!-- Boarding Pass Actions -->
+            <section class="content-section" aria-labelledby="boarding-actions-heading">
+
+                <header class="section-header">
+                    <h2 id="boarding-actions-heading">Manage Your Boarding Pass</h2>
+                    <p>
+                        Keep a copy of your boarding pass available
+                        before arriving at the airport.
+                    </p>
+                </header>
+
+                <div class="boarding-pass__actions">
+
+                    <button
+                        type="button"
+                        class="button button--primary"
+                        id="download-boarding-pass">
                         Download Boarding Pass
                     </button>
 
-                    <button type="button" class="button button-secondary">
+                    <button
+                        type="button"
+                        class="button button--secondary"
+                        id="print-boarding-pass">
                         Print Boarding Pass
                     </button>
 
-                    <a href="flight-status.html">
-                        Check Flight Status
+                    <a href="flight-status.html" class="button button--secondary">
+                        View Flight Status
                     </a>
-                </section>
 
-            </div>
-        </section>
+                </div>
+
+            </section>
+
+            <!-- Support -->
+            <section class="help-section" aria-labelledby="boarding-help-heading">
+                <h2 id="boarding-help-heading">Need Help?</h2>
+                <p>
+                    Contact passenger support if you experience problems
+                    accessing or verifying your boarding pass.
+                </p>
+                <a href="contact.html">Contact Support</a>
+            </section>
+
+        </div>
+
     </main>
 
+    <!-- Footer -->
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; 2026 Airline Operations and Booking Management System.</p>
+            <p>
+                &copy; 2026 Airline Operations and Booking Management System.
+                All rights reserved.
+            </p>
         </div>
     </footer>
 
