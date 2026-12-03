@@ -1,100 +1,100 @@
-
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Airline Operations Staff Login Portal">
-    <title>Staff Login | Airline Operations System</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyPulse Airlines Staff Operations Portal Sign-In for authorized flight dispatchers and crew schedulers.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Staff Login | SkyPulse Airlines Staff Portal">
+  <meta property="og:description" content="Authorized staff authentication for SkyPulse Airlines flight dispatch and crew management.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <title>Staff Login | SkyPulse Airlines Staff Portal</title>
 </head>
+<body class="staff-portal">
+  <header class="staff-header" role="banner">
+    <div class="staff-header__inner">
+      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
+      </a>
 
-<body>
+      <nav role="navigation" aria-label="Staff Portal Access Navigation">
+        <a href="../../index.html">Passenger Portal</a>
+        <span aria-hidden="true"> | </span>
+        <a href="login.html" aria-current="page">Staff Sign-In</a>
+        <span aria-hidden="true"> | </span>
+        <a href="../passenger/contact.html">Support Desk</a>
+      </nav>
+    </div>
+  </header>
 
-    <header>
-        <h1>Airline Operations System</h1>
-        <p>Staff Portal</p>
-    </header>
+  <main id="main-content" role="main">
+    <section aria-labelledby="login-heading">
+      <h1 id="login-heading">Staff Operations Sign-In</h1>
+      <p>Sign in with your authorized corporate credentials to manage flights, crew assignments, and operational schedules.</p>
 
-    <main>
-        <section aria-labelledby="login-heading">
+      <form id="staff-login-form" action="dashboard.html" method="get">
+        <div>
+          <label for="email">Staff Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g. dispatch@skypulse-airlines.com"
+            pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}"
+            maxlength="254"
+            autocomplete="username"
+            autocapitalize="none"
+            spellcheck="false"
+            title="Enter a corporate SkyPulse email address"
+            required
+          >
+        </div>
 
-            <h2 id="login-heading">Welcome Back</h2>
-            <p>Sign in to access the Airline Operations Management System.</p>
+        <div>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&amp;])[A-Za-z\d@$!%*?&amp;]{8,}"
+            placeholder="Minimum 8 chars (upper, lower, digit, symbol)"
+            autocomplete="current-password"
+            title="Minimum 8 characters with uppercase, lowercase, digit, and symbol (@ $ ! % * ? &amp;)"
+            required
+          >
+          <button type="button" id="toggle-password">Show Password</button>
+        </div>
 
-            <form id="staff-login-form" action="login.html" method="post">
+        <div>
+          <input type="checkbox" id="remember-me" name="rememberMe">
+          <label for="remember-me">Keep signed in on this terminal</label>
+        </div>
 
-                <div>
-                    <label for="email">Email Address</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Enter your staff email"
-                        pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}"
-                        maxlength="254"
-                        autocomplete="username"
-                        autocapitalize="none"
-                        spellcheck="false"
-                        aria-describedby="email-help"
-                        title="Enter a staff email address, such as name@example.com."
-                        required
-                    >
-                    <p id="email-help">Enter your staff email address, for example name@example.com.</p>
-                </div>
+        <p><a href="#password-recovery">Forgot Password?</a></p>
 
-                <div>
-                    <label for="password">Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        minlength="8"
-                        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&amp;])[A-Za-z\d@$!%*?&amp;]{8,}"
-                        placeholder="Enter your password"
-                        autocomplete="current-password"
-                        aria-describedby="password-help"
-                        title="Use at least 8 characters with uppercase and lowercase letters, a number, and one of @ $ ! % * ? &amp;. Use only letters, numbers, and these symbols."
-                        required
-                    >
-                    <p id="password-help">Use at least 8 characters, including an uppercase letter, a lowercase letter, a number, and one of @ $ ! % * ? &amp;. Use only letters, numbers, and these symbols.</p>
+        <div id="login-error" role="alert" aria-live="polite" hidden></div>
 
-                    <button type="button" id="toggle-password">
-                        Show Password
-                    </button>
-                </div>
+        <button type="submit">Sign In</button>
+      </form>
+    </section>
 
-                <div>
-                    <input
-                        type="checkbox"
-                        id="remember-me"
-                        name="remember-me"
-                    >
-                    <label for="remember-me">Remember me</label>
-                </div>
+    <section id="password-recovery" aria-labelledby="recovery-heading">
+      <h2 id="recovery-heading">Password &amp; Access Support</h2>
+      <p>Contact the SkyPulse IT Dispatch Service Desk (ext. <strong>4400</strong>) or <a href="../passenger/contact.html">Support Desk</a> for credential resets.</p>
+    </section>
+  </main>
 
-                <div>
-                    <a href="#">Forgot Password?</a>
-                </div>
-
-                <div
-                    id="login-error"
-                    role="alert"
-                    aria-live="polite"
-                    hidden
-                ></div>
-
-                <button type="submit">Sign In</button>
-
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Airline Operations System. All rights reserved.</p>
-    </footer>
-
+  <footer class="staff-footer" role="contentinfo">
+    <hr>
+    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
+    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
+  </footer>
 </body>
 </html>
-
-
