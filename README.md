@@ -35,7 +35,7 @@ airline-operations-system/
 │   │   ├── boarding-pass.html
 │   │   ├── flight-status.html
 │   │   └── contact.html
-│   └── staff/                             # 8 pages
+│   └── staff/                             # 7 pages
 │       ├── login.html
 │       ├── dashboard.html
 │       ├── flights-management.html
@@ -58,7 +58,7 @@ airline-operations-system/
 │   │   └── staff/                         # flights-controller, crew-controller, reports-controller
 │   └── data/                              # seed-data
 └── assets/
-    ├── images/                            # logos, icons, backgrounds
+    ├── images/                            # logos, icons, backgrounds, destinations
     └── fonts/
 ```
 
@@ -182,171 +182,6 @@ Saron (Booking Flow)    Seble (Flights & Auth)   Shanbel (Check-In & Boarding)
                             ▼
      Joint Testing & End-to-End Verification (All 5 Members)
 ```
-
----
-
-## 📝 Naming Conventions
-
-### Files
-- HTML: `kebab-case.html` (e.g., `search-flights.html`)
-- CSS: `kebab-case.css` (e.g., `passenger-portal.css`)
-- JS: `entity-type.js` (e.g., `flight-model.js`, `storage-service.js`)
-
-### Folders
-- Lowercase, plural nouns: `scripts/`, `controllers/`, `services/`
-
-### CSS Classes (BEM)
-```css
-.flight-card { }                    /* Block */
-.flight-card__header { }            /* Element */
-.flight-card--featured { }          /* Modifier */
-.is-active { }                      /* State */
-```
-
-### JavaScript
-```javascript
-const MAX_PASSENGERS = 9;           // Constants: UPPER_SNAKE_CASE
-let flightResults = [];             // Variables: camelCase
-function searchFlights() {}         // Functions: camelCase
-class FlightService {}              // Classes: PascalCase
-```
-
----
-
-## 📦 File Load Order
-
-### CSS (in <head>)
-```html
-<!-- 1. Core -->
-<link href="styles/core/reset.css" rel="stylesheet">
-<link href="styles/core/variables.css" rel="stylesheet">
-<link href="styles/core/typography.css" rel="stylesheet">
-<link href="styles/core/layout.css" rel="stylesheet">
-
-<!-- 2. Components -->
-<link href="styles/components/buttons.css" rel="stylesheet">
-<link href="styles/components/forms.css" rel="stylesheet">
-<link href="styles/components/cards.css" rel="stylesheet">
-<link href="styles/components/tables.css" rel="stylesheet">
-<link href="styles/components/modals.css" rel="stylesheet">
-<link href="styles/components/navigation.css" rel="stylesheet">
-
-<!-- 3. Modules (page-specific) -->
-<link href="styles/modules/passenger-portal.css" rel="stylesheet">
-
-<!-- 4. Utilities -->
-<link href="styles/utilities/responsive.css" rel="stylesheet">
-```
-
-### JavaScript (before </body>)
-```html
-<!-- 1. Core -->
-<script src="scripts/core/constants.js"></script>
-<script src="scripts/core/config.js"></script>
-<script src="scripts/core/app.js"></script>
-
-<!-- 2. Utilities -->
-<script src="scripts/utils/error-handler.js"></script>
-<script src="scripts/utils/validators.js"></script>
-<script src="scripts/utils/formatters.js"></script>
-<script src="scripts/utils/helpers.js"></script>
-
-<!-- 3. Services -->
-<script src="scripts/services/storage-service.js"></script>
-<script src="scripts/services/data-service.js"></script>
-<script src="scripts/services/auth-service.js"></script>
-
-<!-- 4. Models -->
-<script src="scripts/models/flight-model.js"></script>
-<script src="scripts/models/booking-model.js"></script>
-<script src="scripts/models/crew-model.js"></script>
-<script src="scripts/models/user-model.js"></script>
-
-<!-- 5. Data -->
-<script src="scripts/data/seed-data.js"></script>
-
-<!-- 6. Controllers (page-specific) -->
-<script src="scripts/controllers/passenger/search-controller.js"></script>
-```
-
----
-
-## 💻 Code Standards
-
-### JavaScript Module Pattern
-```javascript
-/**
- * Search Controller Module
- * Handles flight search and filtering
- */
-const SearchController = (function() {
-  'use strict';
-  
-  // Private variables
-  let currentResults = [];
-  
-  // Public methods
-  function searchFlights(criteria) {
-    // Implementation
-  }
-  
-  function applyFilters(filters) {
-    // Implementation
-  }
-  
-  // Return public API
-  return {
-    searchFlights,
-    applyFilters
-  };
-})();
-```
-
-### JSDoc Comments
-```javascript
-/**
- * Search for flights based on criteria
- * @param {Object} criteria - Search parameters
- * @param {string} criteria.origin - Origin airport code
- * @param {string} criteria.destination - Destination airport code
- * @param {string} criteria.date - Departure date (YYYY-MM-DD)
- * @param {number} criteria.passengers - Number of passengers
- * @returns {Promise<Array<Object>>} Array of matching flights
- * @throws {Error} If criteria is invalid
- */
-async function searchFlights(criteria) {
-  // Implementation
-}
-```
-
----
-
-## ✅ Quality Checklist
-
-### HTML
-- [ ] Valid HTML5 (W3C validated)
-- [ ] Semantic elements used
-- [ ] All images have alt text
-- [ ] All forms have labels
-- [ ] Proper heading hierarchy (h1 → h2 → h3)
-- [ ] ARIA attributes where needed
-
-### CSS
-- [ ] Valid CSS3 (W3C validated)
-- [ ] Mobile-first responsive design
-- [ ] BEM naming convention
-- [ ] No !important (unless necessary)
-- [ ] WCAG AA color contrast
-- [ ] Cross-browser compatible
-
-### JavaScript
-- [ ] ES6+ syntax (const, let, arrow functions)
-- [ ] JSDoc comments for functions
-- [ ] Error handling (try-catch)
-- [ ] Input validation
-- [ ] No console.log in production
-- [ ] Module pattern used
-- [ ] No global variables pollution
 
 ---
 
