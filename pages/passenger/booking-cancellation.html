@@ -1,127 +1,164 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Request a booking cancellation and view refund details in the Airline Operations and Booking Management System.">
-  <title>Cancel a Booking | Airline Booking System</title>
-  <link rel="stylesheet" href="../../styles/components/forms.css">
-  <link rel="stylesheet" href="../../styles/components/modals.css">
+  <meta name="description" content="Cancel an existing SkyPulse Airlines reservation and review applicable fare refund calculations.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Cancel Booking | SkyPulse Airlines">
+  <meta property="og:description" content="Voluntary booking cancellation and itemized fare refund breakdown with SkyPulse Airlines.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <title>Cancel Booking | SkyPulse Airlines</title>
 </head>
 <body class="booking-flow">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines
+      </a>
 
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__brand" href="../../index.html">Airline Booking System</a>
-      <nav class="site-nav" aria-label="Passenger portal">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="search-flights.html">Search Flights</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="booking-form.html">Book a Flight</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="bookings-list.html">My Bookings</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="booking-cancellation.html" aria-current="page">Cancel Booking</a></li>
-        </ul>
+      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
+        <a class="site-nav__link" href="../../index.html">Home</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="check-in.html">Online Check-In</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link site-nav__link--current" href="bookings-list.html" aria-current="page">My Bookings</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="contact.html">Contact Support</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
       </nav>
     </div>
   </header>
 
-  <main class="booking-main" id="main-content">
+  <main class="booking-main" id="main-content" role="main">
+    <nav aria-label="Breadcrumb">
+      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">&rsaquo;</span> <a href="booking-cancellation.html" aria-current="location">Cancel Booking</a></p>
+    </nav>
+
     <header class="page-heading">
-      <h1 class="page-heading__title">Cancel a Booking</h1>
-      <p class="page-heading__text">Start a cancellation request for an existing booking. Cancellation processing and refund calculation will be handled by the booking controller in a later phase.</p>
+      <h1 class="page-heading__title">Cancel Reservation &amp; Refund Request</h1>
+      <p class="page-heading__text">Canceling immediately releases assigned seats; refunds follow your fare family rules.</p>
     </header>
 
-    <aside class="notice notice--warning" aria-labelledby="cancellation-demo-heading">
-      <h2 class="notice__title" id="cancellation-demo-heading">Demo cancellation only</h2>
-      <p class="notice__text">Use fictional booking details only. Submitting this form does not cancel a real airline booking or issue a payment.</p>
-    </aside>
-
     <section class="panel" aria-labelledby="cancellation-booking-heading">
-      <div class="panel__header">
-        <h2 class="panel__title" id="cancellation-booking-heading">Booking Summary</h2>
-        <p class="panel__hint">Loaded from the booking record selected for cancellation.</p>
-      </div>
-      <div class="placeholder" id="cancellation-booking-summary" data-cancellation-booking-summary>
-        <p class="placeholder__text">Booking reference, flight details, passenger names, and fare paid will be loaded here by JavaScript.</p>
+      <h2 class="panel__title" id="cancellation-booking-heading">Selected Reservation</h2>
+      <div id="cancellation-booking-summary" data-cancellation-booking-summary>
+        <dl class="summary-list">
+          <div class="summary-list__row">
+            <dt class="summary-list__term">PNR &amp; Fare Tier</dt>
+            <dd class="summary-list__detail"><strong>SKP987</strong> &bull; Economy Standard</dd>
+          </div>
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Flight &amp; Route</dt>
+            <dd class="summary-list__detail">ET-700 &bull; ADD &rarr; LHR (Nov 20, 2026 &bull; 08:30 EAT)</dd>
+          </div>
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Passenger</dt>
+            <dd class="summary-list__detail">Alex Morgan (Seat 12A)</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
-    <form class="cancellation-form" id="cancellation-form" action="bookings-list.html" method="post" aria-label="Cancellation request form">
+    <form class="cancellation-form" id="cancellation-form" action="bookings-list.html" method="get" aria-label="Cancellation request form">
       <section class="panel" aria-labelledby="cancellation-details-heading">
-        <div class="panel__header">
-          <h2 class="panel__title" id="cancellation-details-heading">Cancellation Details</h2>
-          <p class="panel__hint">Enter the reference and passenger details associated with the demo booking.</p>
-        </div>
+        <h2 class="panel__title" id="cancellation-details-heading">Cancellation Details</h2>
 
         <div class="form-grid">
           <div class="form-field form-field--full">
-            <label class="form-field__label" for="cancellation-reference">Booking reference</label>
-            <input class="form-field__input" id="cancellation-reference" name="bookingReference" type="text" autocomplete="off" aria-describedby="cancellation-reference-help" required>
-            <p class="form-field__help" id="cancellation-reference-help">Enter the booking reference shown on the booking confirmation.</p>
+            <label class="form-field__label" for="cancellation-reference">PNR Reference</label>
+            <input class="form-field__input" id="cancellation-reference" name="bookingReference" type="text" value="SKP987" pattern="[A-Za-z0-9]{6}" placeholder="e.g. SKP987" autocomplete="off" required>
           </div>
           <div class="form-field">
-            <label class="form-field__label" for="cancellation-last-name">Passenger last name</label>
-            <input class="form-field__input" id="cancellation-last-name" name="lastName" type="text" autocomplete="family-name" required>
+            <label class="form-field__label" for="cancellation-last-name">Passenger Surname</label>
+            <input class="form-field__input" id="cancellation-last-name" name="lastName" type="text" value="Morgan" placeholder="e.g. Morgan" autocomplete="family-name" required>
           </div>
           <div class="form-field">
-            <label class="form-field__label" for="cancellation-reason">Reason for cancellation</label>
+            <label class="form-field__label" for="cancellation-reason">Cancellation Reason</label>
             <select class="form-field__input" id="cancellation-reason" name="cancellationReason" required>
-              <option value="">Select a reason</option>
-              <option value="schedule-change">Schedule change</option>
-              <option value="medical">Medical or personal emergency</option>
-              <option value="travel-plans">Travel plans changed</option>
+              <option value="">Select reason</option>
+              <option value="schedule-change">Airline Schedule Change</option>
+              <option value="medical">Medical or Family Emergency</option>
+              <option value="travel-plans">Change in Travel Plans</option>
+              <option value="visa">Visa or Documentation Delay</option>
               <option value="other">Other</option>
             </select>
           </div>
           <div class="form-field form-field--full">
-            <label class="form-field__label" for="cancellation-notes">Additional details (optional)</label>
-            <textarea class="form-field__input" id="cancellation-notes" name="cancellationNotes" rows="4"></textarea>
+            <label class="form-field__label" for="cancellation-notes">Notes (Optional)</label>
+            <textarea class="form-field__input" id="cancellation-notes" name="cancellationNotes" rows="3"></textarea>
           </div>
         </div>
 
         <fieldset class="field-group">
-          <legend class="field-group__legend">Cancellation Acknowledgement</legend>
+          <legend class="field-group__legend">Acknowledgement</legend>
           <div class="form-check">
             <input class="form-check__input" type="checkbox" id="refund-acknowledgement" name="refundAcknowledgement" required>
-            <label class="form-check__label" for="refund-acknowledgement">I understand that cancellation eligibility and any refund amount will be determined from the fare rules for this booking.</label>
+            <label class="form-check__label" for="refund-acknowledgement">I confirm cancellation releases the seat assignment under <a href="flight-details.html#cancellation-policy-heading">ET-700 fare rules</a>.</label>
           </div>
         </fieldset>
       </section>
 
       <section class="panel" aria-labelledby="refund-summary-heading">
-        <div class="panel__header">
-          <h2 class="panel__title" id="refund-summary-heading">Refund Summary</h2>
-        </div>
-        <div class="notice notice--warning" id="refund-summary" data-refund-summary>
-          <p class="notice__text">Refund eligibility, applicable fees, and the final refund amount will be calculated and displayed here after the booking is loaded.</p>
+        <h2 class="panel__title" id="refund-summary-heading">Refund Calculation</h2>
+        <div class="notice notice--info" id="refund-summary" data-refund-summary>
+          <p class="notice__text">Under Economy Standard fare terms, base airfare ($495.00 USD) is non-refundable; unused airport taxes and charges ($85.00 USD) are refunded within 7&ndash;10 business days.</p>
         </div>
         <dl class="summary-list">
           <div class="summary-list__row">
-            <dt class="summary-list__term">Amount paid</dt>
-            <dd class="summary-list__detail" data-refund-amount-paid>Loaded from booking data</dd>
+            <dt class="summary-list__term">Original Amount Paid</dt>
+            <dd class="summary-list__detail" data-refund-amount-paid>$580.00 USD</dd>
           </div>
           <div class="summary-list__row">
-            <dt class="summary-list__term">Cancellation fee</dt>
-            <dd class="summary-list__detail" data-refund-cancellation-fee>Calculated from the fare rules for this booking</dd>
+            <dt class="summary-list__term">Non-Refundable Base Fare</dt>
+            <dd class="summary-list__detail" data-refund-cancellation-fee>&minus;$495.00 USD</dd>
           </div>
           <div class="summary-list__row summary-list__row--total">
-            <dt class="summary-list__term">Estimated refund</dt>
-            <dd class="summary-list__detail" data-refund-total>Calculated after the booking details are loaded</dd>
+            <dt class="summary-list__term">Net Refundable Taxes</dt>
+            <dd class="summary-list__detail" data-refund-total>$85.00 USD</dd>
           </div>
         </dl>
-        <p class="panel__note">No refund percentage or amount is assumed on this page. This request is a placeholder and does not cancel a real airline booking or issue a payment.</p>
       </section>
 
       <div class="form-actions">
-        <button class="button button--danger" type="submit">Submit Cancellation Request</button>
-        <a class="button button--secondary" href="bookings-list.html">Return to My Bookings</a>
+        <button class="button button--danger" type="submit">Confirm Cancellation</button>
+        <a class="button button--secondary" href="bookings-list.html">Keep Reservation</a>
       </div>
-      <p class="form-note"><small>Form submission will be connected to the booking controller during the JavaScript phase.</small></p>
     </form>
   </main>
 
-  <footer class="site-footer">
-    <p class="site-footer__text">Airline Booking System &mdash; Passenger Portal</p>
+  <footer class="site-footer" role="contentinfo">
+    <hr>
+    <nav aria-label="Footer Passenger Navigation">
+      <strong>Passenger Services:</strong>
+      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
+      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
+      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
+      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
+      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
+      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
+      <a href="../staff/login.html">Staff Portal</a>
+    </nav>
+    <nav aria-label="Footer Legal Navigation">
+      <strong>Legal &amp; Travel Policies:</strong>
+      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
+    </nav>
+    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
 </body>
 </html>
