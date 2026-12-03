@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Booking confirmation preview for the Airline Operations and Booking Management System.">
+  <title>Booking Confirmation | Airline Booking System</title>
+  <link rel="stylesheet" href="../../styles/components/forms.css">
+  <link rel="stylesheet" href="../../styles/components/modals.css">
+</head>
+<body class="booking-flow">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="../../index.html">Airline Booking System</a>
+      <nav class="site-nav" aria-label="Passenger portal">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="search-flights.html">Search Flights</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="booking-form.html">Book a Flight</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="bookings-list.html">My Bookings</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="booking-cancellation.html">Cancel Booking</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="booking-main" id="main-content">
+    <header class="page-heading">
+      <h1 class="page-heading__title">Booking Confirmation</h1>
+      <p class="page-heading__text">Review the confirmation layout for the selected flight, passengers, seats, and fare. A booking reference and final status will appear after the booking is submitted and processed.</p>
+    </header>
+
+    <nav class="progress" aria-label="Booking progress">
+      <ol class="progress__list">
+        <li class="progress__item">
+          <span class="progress__label">Flight, passenger, and seat details</span>
+        </li>
+        <li class="progress__item progress__item--current" aria-current="step">
+          <span class="progress__label">Booking confirmation</span>
+        </li>
+        <li class="progress__item">
+          <span class="progress__label">Manage bookings</span>
+        </li>
+      </ol>
+    </nav>
+
+    <aside class="notice notice--warning" aria-labelledby="confirmation-demo-heading">
+      <h2 class="notice__title" id="confirmation-demo-heading">Preview and demo data only</h2>
+      <p class="notice__text">This confirmation screen uses fictional demo data. It does not create a real airline booking or process a payment.</p>
+    </aside>
+
+    <section class="panel" aria-labelledby="confirmation-status-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="confirmation-status-heading">Confirmation Status</h2>
+      </div>
+      <div id="confirmation-status" data-confirmation-status>
+        <dl class="summary-list">
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Booking reference</dt>
+            <dd class="summary-list__detail">Will be displayed here after the booking is created.</dd>
+          </div>
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Booking status</dt>
+            <dd class="summary-list__detail">Will be displayed here after the booking is processed.</dd>
+          </div>
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Confirmation email</dt>
+            <dd class="summary-list__detail">The email address entered during booking will be displayed here.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="confirmation-flight-summary-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="confirmation-flight-summary-heading">Flight Summary</h2>
+        <p class="panel__hint">Loaded from the saved booking record.</p>
+      </div>
+      <div class="placeholder" id="confirmation-flight-summary" data-confirmation-flight-summary>
+        <p class="placeholder__text">Flight number, airline, route, departure and arrival times, and duration will be loaded here by JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="confirmation-passengers-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="confirmation-passengers-heading">Passenger and Seat Details</h2>
+        <p class="panel__hint">Only the passenger names and assigned seats needed for this demo are shown.</p>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Passenger and seat details table">
+        <table class="data-table data-table--compact">
+          <caption class="data-table__caption">Passengers and assigned seats for this booking</caption>
+          <thead>
+            <tr>
+              <th scope="col">Passenger</th>
+              <th scope="col">Seat</th>
+            </tr>
+          </thead>
+          <tbody id="confirmation-passengers" data-confirmation-passengers>
+            <tr>
+              <td class="data-table__empty" colspan="2">Passenger names and seats will be loaded here by JavaScript.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="confirmation-fare-summary-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="confirmation-fare-summary-heading">Fare Summary</h2>
+      </div>
+      <dl class="summary-list">
+        <div class="summary-list__row">
+          <dt class="summary-list__term">Fare subtotal</dt>
+          <dd class="summary-list__detail" data-confirmation-fare-subtotal>Loaded from booking data</dd>
+        </div>
+        <div class="summary-list__row">
+          <dt class="summary-list__term">Taxes and fees</dt>
+          <dd class="summary-list__detail" data-confirmation-taxes-and-fees>Loaded from booking data</dd>
+        </div>
+        <div class="summary-list__row summary-list__row--total">
+          <dt class="summary-list__term">Total</dt>
+          <dd class="summary-list__detail" data-confirmation-total>Loaded from booking data</dd>
+        </div>
+      </dl>
+      <p class="panel__note">No payment has been processed in this preview. The final amount will be displayed from the booking record.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="next-steps-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="next-steps-heading">Next Steps</h2>
+        <p class="panel__hint">Use the links below to manage this booking or return to the booking flow.</p>
+      </div>
+      <nav aria-label="Booking next steps">
+        <ul class="action-list">
+          <li class="action-list__item"><a class="action-list__link" href="bookings-list.html">View My Bookings</a></li>
+          <li class="action-list__item"><a class="action-list__link" href="booking-cancellation.html">Cancel This Booking</a></li>
+          <li class="action-list__item"><a class="action-list__link" href="booking-form.html">Book Another Flight</a></li>
+          <li class="action-list__item"><a class="action-list__link" href="search-flights.html">Return to Flight Search</a></li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">Airline Booking System &mdash; Passenger Portal</p>
+  </footer>
+</body>
+</html>
