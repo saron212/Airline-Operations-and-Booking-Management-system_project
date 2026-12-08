@@ -22,7 +22,7 @@
             <h2 id="login-heading">Welcome Back</h2>
             <p>Sign in to access the Airline Operations Management System.</p>
 
-            <form id="staff-login-form">
+            <form id="staff-login-form" action="login.html" method="post">
 
                 <div>
                     <label for="email">Email Address</label>
@@ -31,9 +31,16 @@
                         id="email"
                         name="email"
                         placeholder="Enter your staff email"
+                        pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}"
+                        maxlength="254"
                         autocomplete="username"
+                        autocapitalize="none"
+                        spellcheck="false"
+                        aria-describedby="email-help"
+                        title="Enter a staff email address, such as name@example.com."
                         required
                     >
+                    <p id="email-help">Enter your staff email address, for example name@example.com.</p>
                 </div>
 
                 <div>
@@ -42,10 +49,15 @@
                         type="password"
                         id="password"
                         name="password"
+                        minlength="8"
+                        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&amp;])[A-Za-z\d@$!%*?&amp;]{8,}"
                         placeholder="Enter your password"
                         autocomplete="current-password"
+                        aria-describedby="password-help"
+                        title="Use at least 8 characters with uppercase and lowercase letters, a number, and one of @ $ ! % * ? &amp;. Use only letters, numbers, and these symbols."
                         required
                     >
+                    <p id="password-help">Use at least 8 characters, including an uppercase letter, a lowercase letter, a number, and one of @ $ ! % * ? &amp;. Use only letters, numbers, and these symbols.</p>
 
                     <button type="button" id="toggle-password">
                         Show Password
