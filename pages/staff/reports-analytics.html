@@ -1,79 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Review airline crew utilization, staffing coverage, qualifications, and operational reports.">
-  <title>Crew Reports &amp; Analytics | Ethiopian Wings Staff Portal</title>
+  <meta name="description" content="Review SkyPulse Airlines crew utilization metrics, flight staffing coverage, and license renewal alerts.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Crew Reports &amp; Analytics | SkyPulse Airlines Staff Portal">
+  <meta property="og:description" content="Analyze staffing coverage, crew utilization rates, and license renewal alerts.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <title>Crew Reports &amp; Analytics | SkyPulse Airlines Staff Portal</title>
 </head>
-<body>
-  <a href="#main-content">Skip to main content</a>
-
-  <header>
-    <div>
-      <a href="../../index.html" aria-label="Ethiopian Wings home">
-        <span aria-hidden="true">✈</span>
-        <span><strong>Ethiopian Wings</strong><small> STAFF OPERATIONS</small></span>
+<body class="staff-portal">
+  <header class="staff-header" role="banner">
+    <div class="staff-header__inner">
+      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
       </a>
-    </div>
-    <nav aria-label="Staff navigation">
-      <ul>
-        <li><a href="dashboard.html">Dashboard</a></li>
-        <li><a href="flights-management.html">Flight Management</a></li>
-        <li><a href="crew-management.html">Crew Management</a></li>
-        <li><a href="crew-assignment.html">Crew Assignment</a></li>
-        <li><a href="schedule-view.html">Schedule</a></li>
-        <li><a href="reports-analytics.html" aria-current="page">Reports &amp; Analytics</a></li>
-      </ul>
-    </nav>
-    <div>
-      <span>Staff Portal</span>
-      <a href="login.html">Sign out</a>
+
+      <nav role="navigation" aria-label="Staff Navigation">
+        <a href="dashboard.html">Dashboard</a>
+        <span aria-hidden="true"> | </span>
+        <a href="flights-management.html">Flight Management</a>
+        <span aria-hidden="true"> | </span>
+        <a href="crew-management.html">Crew Management</a>
+        <span aria-hidden="true"> | </span>
+        <a href="crew-assignment.html">Crew Assignment</a>
+        <span aria-hidden="true"> | </span>
+        <a href="schedule-view.html">Schedule</a>
+        <span aria-hidden="true"> | </span>
+        <a href="reports-analytics.html" aria-current="page">Reports &amp; Analytics</a>
+        <span aria-hidden="true"> | </span>
+        <a href="login.html">Sign Out</a>
+      </nav>
     </div>
   </header>
 
-  <main id="main-content">
+  <main id="main-content" role="main">
     <nav aria-label="Breadcrumb">
-      <ol>
-        <li><a href="dashboard.html">Dashboard</a></li>
-        <li aria-current="page">Reports &amp; Analytics</li>
-      </ol>
+      <p><a href="dashboard.html">Dashboard</a> <span aria-hidden="true">&rsaquo;</span> Reports &amp; Analytics</p>
     </nav>
 
     <header>
-      <p>STAFF OPERATIONS / PERFORMANCE</p>
       <h1>Crew Reports &amp; Analytics</h1>
-      <p>Understand staffing coverage, crew utilization, availability, and qualification status.</p>
-      <p><a href="crew-management.html">Crew directory</a> | <a href="schedule-view.html">Crew schedule</a></p>
+      <p>Crew utilization rates, sector staffing coverage, and certification renewal tracking.</p>
     </header>
 
     <section aria-labelledby="report-filters-heading">
-      <h2 id="report-filters-heading">Report filters</h2>
-      <form method="get">
+      <h2 id="report-filters-heading">Report Filters</h2>
+      <form id="report-filter-form" action="reports-analytics.html" method="get">
         <div>
-          <label for="report-start-date">Start date</label>
+          <label for="report-start-date">Start Date</label>
           <input type="date" id="report-start-date" name="startDate" value="2026-11-01" required>
         </div>
 
         <div>
-          <label for="report-end-date">End date</label>
+          <label for="report-end-date">End Date</label>
           <input type="date" id="report-end-date" name="endDate" value="2026-11-30" required>
         </div>
+
         <div>
-          <label for="report-type">Report type</label>
+          <label for="report-type">Report Type</label>
           <select id="report-type" name="reportType">
-            <option value="overview">Crew overview</option>
-            <option value="utilization">Crew utilization</option>
-            <option value="availability">Crew availability</option>
-            <option value="qualifications">License and qualification status</option>
-            <option value="assignments">Flight assignment coverage</option>
+            <option value="overview">Crew Overview</option>
+            <option value="utilization">Duty Utilization</option>
+            <option value="availability">Standby Availability</option>
+            <option value="qualifications">License &amp; Medical Compliance</option>
+            <option value="assignments">Flight Coverage</option>
           </select>
         </div>
 
         <div>
-          <label for="report-base">Home base</label>
+          <label for="report-base">Home Base</label>
           <select id="report-base" name="base">
-            <option value="">All bases</option>
+            <option value="">All Bases</option>
             <option value="ADD">Addis Ababa (ADD)</option>
             <option value="NBO">Nairobi (NBO)</option>
             <option value="JIB">Djibouti (JIB)</option>
@@ -81,61 +86,29 @@
         </div>
 
         <div>
-          <label for="report-role">Crew role</label>
+          <label for="report-role">Role</label>
           <select id="report-role" name="role">
-            <option value="">All roles</option>
+            <option value="">All Roles</option>
             <option value="captain">Captain</option>
             <option value="first-officer">First Officer</option>
             <option value="cabin-crew">Cabin Crew</option>
             <option value="flight-engineer">Flight Engineer</option>
           </select>
         </div>
-        <button type="submit">Generate report</button>
-        <a href="reports-analytics.html">Reset filters</a>
+
+        <button type="submit">Generate Report</button>
+        <a href="reports-analytics.html">Reset</a>
       </form>
     </section>
 
-    <section aria-labelledby="key-metrics-heading">
-      <h2 id="key-metrics-heading">Key staffing indicators</h2>
-      <dl>
-        <div>
-          <dt>Total registered crew</dt>
-          <dd>128</dd>
-        </div>
-        
-        <div>
-          <dt>Average crew utilization</dt>
-          <dd>78%</dd>
-        </div>
-        <div>
-          <dt>Flights fully staffed</dt>
-          <dd>92%</dd>
-        </div>
-        <div>
-          <dt>Available crew</dt>
-          <dd>94</dd>
-        </div>
-        <div>
-          <dt>Qualifications expiring soon</dt>
-          <dd>8</dd>
-        </div>
-        <div>
-          <dt>Schedule conflicts for review</dt>
-          <dd>2</dd>
-        </div>
-      </dl>
-      <p><small>Demonstration values only. Actual metrics will be calculated from crew, flight, and assignment records in the JavaScript phase.</small></p>
-    </section>
-
     <section aria-labelledby="utilization-heading">
-      <h2 id="utilization-heading">Crew utilization by role</h2>
-      <p>Illustrative share of available duty capacity used during the selected reporting period.</p>
+      <h2 id="utilization-heading">Crew Utilization by Role</h2>
       <table>
-        <caption>Crew utilization summary</caption>
+        <caption>Monthly crew duty utilization summary (Average: 78%)</caption>
         <thead>
           <tr>
-            <th scope="col">Crew role</th>
-            <th scope="col">Total crew</th>
+            <th scope="col">Role</th>
+            <th scope="col">Roster</th>
             <th scope="col">Assigned</th>
             <th scope="col">Available</th>
             <th scope="col">Utilization</th>
@@ -175,39 +148,39 @@
     </section>
 
     <section aria-labelledby="coverage-heading">
-      <h2 id="coverage-heading">Flight staffing coverage</h2>
+      <h2 id="coverage-heading">Flight Staffing Coverage</h2>
       <table>
-        <caption>Staffing status by flight for the selected period</caption>
+        <caption>Crew readiness across departures (92% fleet coverage)</caption>
         <thead>
           <tr>
             <th scope="col">Flight</th>
             <th scope="col">Route</th>
-            <th scope="col">Required crew</th>
-            <th scope="col">Assigned crew</th>
-            <th scope="col">Open positions</th>
+            <th scope="col">Required</th>
+            <th scope="col">Assigned</th>
+            <th scope="col">Open</th>
             <th scope="col">Coverage</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">ET-302</th>
-            <td>ADD – NBO</td>
+            <td>ADD &ndash; NBO</td>
             <td>5</td>
             <td>5</td>
             <td>0</td>
             <td>100%</td>
           </tr>
           <tr>
-            <th scope="row">ET-500</th>
-            <td>ADD – LHR</td>
+            <th scope="row">ET-700</th>
+            <td>ADD &ndash; LHR</td>
             <td>7</td>
             <td>5</td>
             <td>2</td>
             <td>71%</td>
           </tr>
           <tr>
-            <th scope="row">ET-610</th>
-            <td>ADD – DXB</td>
+            <th scope="row">ET-600</th>
+            <td>ADD &ndash; DXB</td>
             <td>6</td>
             <td>4</td>
             <td>2</td>
@@ -215,71 +188,68 @@
           </tr>
         </tbody>
       </table>
-      <p><a href="crew-assignment.html">Resolve open crew positions</a></p>
     </section>
 
-    <section aria-labelledby="qualification-report-heading">
-      <h2 id="qualification-report-heading">License and qualification alerts</h2>
+    <section id="qualification-report-heading" aria-labelledby="qual-heading">
+      <h2 id="qual-heading">License &amp; Medical Renewal Alerts</h2>
       <table>
-        <caption>Crew qualifications requiring attention</caption>
+        <caption>Certifications approaching renewal deadlines</caption>
         <thead>
           <tr>
             <th scope="col">Crew ID</th>
-            <th scope="col">Crew member</th>
+            <th scope="col">Crew Member</th>
             <th scope="col">Qualification</th>
-            <th scope="col">Expiry date</th>
+            <th scope="col">Expiry</th>
             <th scope="col">Alert</th>
-            <th scope="col">Next step</th>
+            <th scope="col">Action</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">CR-1003</th>
             <td>Meron Alemu</td>
-            <td>Cabin Crew Certificate</td>
+            <td>Cabin Crew Safety Attestation</td>
             <td><time datetime="2026-12-10">10 Dec 2026</time></td>
-            <td>Expiring soon</td>
-            <td>Schedule renewal review</td>
+            <td>Expiring Soon</td>
+            <td>Schedule Recurrent Training</td>
           </tr>
           <tr>
             <th scope="row">CR-1012</th>
             <td>Fikru Desta</td>
-            <td>Medical clearance</td>
+            <td>Class 1 Medical Clearance</td>
             <td><time datetime="2026-11-20">20 Nov 2026</time></td>
-            <td>Expiring soon</td>
-            <td>Confirm medical review</td>
+            <td>Expiring Soon</td>
+            <td>Confirm AME Examination</td>
           </tr>
           <tr>
             <th scope="row">CR-1021</th>
             <td>Selamawit Bekele</td>
-            <td>Boeing 787 type rating</td>
+            <td>Boeing 787-9 Type Rating</td>
             <td><time datetime="2026-11-15">15 Nov 2026</time></td>
-            <td>Review required</td>
-            <td>Verify qualification status</td>
+            <td>Review Required</td>
+            <td>Complete Simulator Check</td>
           </tr>
         </tbody>
       </table>
-      <p><a href="crew-management.html">Open crew management</a></p>
     </section>
 
     <section aria-labelledby="report-export-heading">
-      <h2 id="report-export-heading">Report output</h2>
-      <p>The reporting controller will later calculate results from stored operational data and provide export options.</p>
-      <form method="get">
+      <h2 id="report-export-heading">Export Report</h2>
+      <form id="report-export-form" action="reports-analytics.html" method="get">
         <fieldset>
-          <legend>Choose report format</legend>
-          <label><input type="radio" name="format" value="csv" checked> CSV spreadsheet</label>
-          <label><input type="radio" name="format" value="pdf"> PDF document</label>
+          <legend>Format</legend>
+          <label for="format-csv"><input type="radio" id="format-csv" name="format" value="csv" checked> CSV</label>
+          <label for="format-pdf"><input type="radio" id="format-pdf" name="format" value="pdf"> PDF</label>
         </fieldset>
-        <button type="submit">Prepare selected report</button>
+        <button type="submit">Prepare Report</button>
       </form>
-      <p><small>Export is a planned integration point and is not active in this HTML-only version.</small></p>
     </section>
   </main>
 
-  <footer>
-    <p><strong>Ethiopian Wings</strong> · Staff Operations</p>
-    <p>Airline Operations &amp; Booking Management System · Academic project demonstration</p>
+  <footer class="staff-footer" role="contentinfo">
+    <hr>
+    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
+    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
   </footer>
 </body>
 </html>

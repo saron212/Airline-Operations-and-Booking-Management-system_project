@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,8 +25,6 @@
       <a href="../../index.html" aria-label="SkyPulse Airlines Homepage">
         <strong>SkyPulse</strong> Airlines &amp; Operations
       </a>
-      <p>Passenger Booking Portal &mdash; Flight Search Engine</p>
-    </div>
 
     <!-- Main Navigation Menu -->
     <nav role="navigation" aria-label="Primary Navigation">
@@ -52,6 +50,9 @@
 
   <!-- Main Page Content -->
   <main id="main-content" role="main">
+    <nav aria-label="Breadcrumb">
+      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="search-flights.html" aria-current="location">Search Flights</a></p>
+    </nav>
 
     <!-- Flight Search Form Section -->
     <section aria-labelledby="search-criteria-heading">
@@ -62,7 +63,6 @@
 
       <!-- Search Query Form -->
       <form id="search-query-form" action="search-flights.html" method="GET" role="search">
-        
         <fieldset>
           <legend>Trip Type</legend>
           <label for="search-trip-round">
@@ -80,16 +80,14 @@
         </fieldset>
 
         <fieldset>
-          <legend>Origin &amp; Destination</legend>
-          
+          <legend>Route</legend>
           <div>
-            <label for="search-origin">From (Origin Airport):</label>
-            <input list="airports-reference" id="search-origin" name="origin" value="ADD" placeholder="Airport code or city (e.g. ADD)" required>
+            <label for="search-origin">Origin Airport:</label>
+            <input list="airports-reference" id="search-origin" name="origin" value="ADD" placeholder="e.g. ADD" required>
           </div>
-
           <div>
-            <label for="search-destination">To (Destination Airport):</label>
-            <input list="airports-reference" id="search-destination" name="destination" value="LHR" placeholder="Airport code or city (e.g. LHR)" required>
+            <label for="search-destination">Destination Airport:</label>
+            <input list="airports-reference" id="search-destination" name="destination" value="LHR" placeholder="e.g. LHR" required>
           </div>
 
           <datalist id="airports-reference">
@@ -107,13 +105,11 @@
         </fieldset>
 
         <fieldset>
-          <legend>Travel Dates</legend>
-          
+          <legend>Dates</legend>
           <div>
             <label for="search-depart-date">Departure Date:</label>
             <input type="date" id="search-depart-date" name="departureDate" value="2026-11-20" required min="2026-11-10">
           </div>
-
           <div>
             <label for="search-return-date">Return Date:</label>
             <input type="date" id="search-return-date" name="returnDate" value="2026-11-27" min="2026-11-10">
@@ -121,13 +117,11 @@
         </fieldset>
 
         <fieldset>
-          <legend>Passengers &amp; Travel Class</legend>
-
+          <legend>Travelers &amp; Cabin</legend>
           <div>
             <label for="search-passengers">Passengers:</label>
             <input type="number" id="search-passengers" name="passengers" min="1" max="9" value="1" required>
           </div>
-
           <div>
             <label for="search-class">Cabin Class:</label>
             <select id="search-class" name="cabinClass" required>
@@ -142,9 +136,7 @@
         <div>
           <button type="submit">Update Search</button>
         </div>
-
       </form>
-    </section>
 
     <!-- Search Route Summary with Live Status -->
     <section aria-labelledby="query-feedback-heading">
@@ -210,7 +202,7 @@
       <p>Compare lowest economy fares across adjacent travel dates for the <abbr title="Addis Ababa">ADD</abbr> &rarr; <abbr title="London Heathrow">LHR</abbr> route.</p>
 
       <table>
-        <caption>Lowest Available Fares for Selected Departure Dates</caption>
+        <caption>Lowest Economy Fares for ADD &rarr; LHR</caption>
         <thead>
           <tr>
             <th scope="col">Wed, Nov 18</th>
@@ -224,40 +216,13 @@
         </thead>
         <tbody>
           <tr>
-            <td>
-              <a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-18">
-                $620 USD
-              </a>
-            </td>
-            <td>
-              <a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-19">
-                $595 USD
-              </a>
-            </td>
-            <td>
-              <strong>$580 USD</strong>
-              <br><small>(Current Selection)</small>
-            </td>
-            <td>
-              <a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-21">
-                $640 USD
-              </a>
-            </td>
-            <td>
-              <a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-22">
-                $610 USD
-              </a>
-            </td>
-            <td>
-              <a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-23">
-                <mark><strong>$570 USD</strong></mark>
-              </a>
-            </td>
-            <td>
-              <a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-24">
-                $585 USD
-              </a>
-            </td>
+            <td><a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-18">$620 USD</a></td>
+            <td><a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-19">$595 USD</a></td>
+            <td><strong>$580 USD</strong></td>
+            <td><a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-21">$640 USD</a></td>
+            <td><a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-22">$610 USD</a></td>
+            <td><a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-23"><mark><strong>$570 USD</strong></mark></a></td>
+            <td><a href="search-flights.html?origin=ADD&amp;destination=LHR&amp;departureDate=2026-11-24">$585 USD</a></td>
           </tr>
         </tbody>
       </table>
@@ -265,107 +230,118 @@
 
     <!-- Filter Options Sidebar -->
     <aside aria-labelledby="filter-heading">
-      <h2 id="filter-heading">Filter Search Results</h2>
-      
+      <h2 id="filter-heading">Filter Results</h2>
+
       <form id="filter-form" action="search-flights.html" method="GET">
-        
         <input type="hidden" name="origin" value="ADD">
         <input type="hidden" name="destination" value="LHR">
         <input type="hidden" name="departureDate" value="2026-11-20">
         <input type="hidden" name="passengers" value="1">
 
         <fieldset>
-          <legend>Flight Stops</legend>
-          <label for="filter-stop-direct">
-            <input type="checkbox" id="filter-stop-direct" name="stops" value="direct" checked>
-            Direct / Non-Stop (2)
-          </label>
-          <br>
-          <label for="filter-stop-one">
-            <input type="checkbox" id="filter-stop-one" name="stops" value="1-stop" checked>
-            1 Stop (3)
-          </label>
-          <br>
-          <label for="filter-stop-multi">
-            <input type="checkbox" id="filter-stop-multi" name="stops" value="2-plus-stops">
-            2+ Stops (0)
-          </label>
+          <legend>Stops</legend>
+          <div>
+            <label for="filter-stop-direct">
+              <input type="checkbox" id="filter-stop-direct" name="stops" value="direct" checked>
+              Non-Stop Direct
+            </label>
+          </div>
+          <div>
+            <label for="filter-stop-one">
+              <input type="checkbox" id="filter-stop-one" name="stops" value="1-stop" checked>
+              1 Stop
+            </label>
+          </div>
         </fieldset>
 
         <fieldset>
-          <legend>Operating Airlines</legend>
-          <label for="filter-airline-et">
-            <input type="checkbox" id="filter-airline-et" name="airlines" value="ET" checked>
-            Ethiopian Airlines (2)
-          </label>
-          <br>
-          <label for="filter-airline-ek">
-            <input type="checkbox" id="filter-airline-ek" name="airlines" value="EK" checked>
-            Emirates (1)
-          </label>
-          <br>
-          <label for="filter-airline-lh">
-            <input type="checkbox" id="filter-airline-lh" name="airlines" value="LH" checked>
-            Lufthansa (1)
-          </label>
-          <br>
-          <label for="filter-airline-qr">
-            <input type="checkbox" id="filter-airline-qr" name="airlines" value="QR" checked>
-            Qatar Airways (1)
-          </label>
+          <legend>Airlines</legend>
+          <div>
+            <label for="filter-airline-et">
+              <input type="checkbox" id="filter-airline-et" name="airlines" value="ET" checked>
+              Ethiopian Airlines
+            </label>
+          </div>
+          <div>
+            <label for="filter-airline-ek">
+              <input type="checkbox" id="filter-airline-ek" name="airlines" value="EK" checked>
+              Emirates
+            </label>
+          </div>
+          <div>
+            <label for="filter-airline-lh">
+              <input type="checkbox" id="filter-airline-lh" name="airlines" value="LH" checked>
+              Lufthansa
+            </label>
+          </div>
+          <div>
+            <label for="filter-airline-qr">
+              <input type="checkbox" id="filter-airline-qr" name="airlines" value="QR" checked>
+              Qatar Airways
+            </label>
+          </div>
         </fieldset>
 
         <fieldset>
-          <legend>Departure Time from ADD</legend>
-          <label for="filter-time-morning">
-            <input type="checkbox" id="filter-time-morning" name="departureWindow" value="morning" checked>
-            Morning (06:00 &ndash; 11:59)
-          </label>
-          <br>
-          <label for="filter-time-afternoon">
-            <input type="checkbox" id="filter-time-afternoon" name="departureWindow" value="afternoon" checked>
-            Afternoon (12:00 &ndash; 17:59)
-          </label>
-          <br>
-          <label for="filter-time-evening">
-            <input type="checkbox" id="filter-time-evening" name="departureWindow" value="evening" checked>
-            Evening (18:00 &ndash; 23:59)
-          </label>
-          <br>
-          <label for="filter-time-night">
-            <input type="checkbox" id="filter-time-night" name="departureWindow" value="night" checked>
-            Night / Overnight (00:00 &ndash; 05:59)
-          </label>
+          <legend>Departure Window (ADD)</legend>
+          <div>
+            <label for="filter-time-morning">
+              <input type="checkbox" id="filter-time-morning" name="departureWindow" value="morning" checked>
+              Morning (06:00&ndash;11:59)
+            </label>
+          </div>
+          <div>
+            <label for="filter-time-afternoon">
+              <input type="checkbox" id="filter-time-afternoon" name="departureWindow" value="afternoon" checked>
+              Afternoon (12:00&ndash;17:59)
+            </label>
+          </div>
+          <div>
+            <label for="filter-time-evening">
+              <input type="checkbox" id="filter-time-evening" name="departureWindow" value="evening" checked>
+              Evening (18:00&ndash;23:59)
+            </label>
+          </div>
+          <div>
+            <label for="filter-time-night">
+              <input type="checkbox" id="filter-time-night" name="departureWindow" value="night" checked>
+              Overnight (00:00&ndash;05:59)
+            </label>
+          </div>
         </fieldset>
 
         <fieldset>
-          <legend>Price Budget (USD)</legend>
-          <label for="filter-price-slider">Maximum Price:</label>
+          <legend>Maximum Budget (USD)</legend>
+          <label for="filter-price-slider">Max Price:</label>
           <input type="range" id="filter-price-slider" name="maxPrice" min="300" max="1500" step="50" value="1000" aria-describedby="price-output">
           <p><output for="filter-price-slider" id="price-output">Up to $1,000 USD</output></p>
         </fieldset>
 
         <fieldset>
-          <legend>Aircraft Fleet</legend>
-          <label for="filter-fleet-787">
-            <input type="checkbox" id="filter-fleet-787" name="aircraft" value="B787" checked>
-            Boeing 787-9 Dreamliner
-          </label>
-          <br>
-          <label for="filter-fleet-a350">
-            <input type="checkbox" id="filter-fleet-a350" name="aircraft" value="A350" checked>
-            Airbus A350-900 XWB
-          </label>
-          <br>
-          <label for="filter-fleet-777">
-            <input type="checkbox" id="filter-fleet-777" name="aircraft" value="B777" checked>
-            Boeing 777-300ER
-          </label>
+          <legend>Aircraft Type</legend>
+          <div>
+            <label for="filter-fleet-787">
+              <input type="checkbox" id="filter-fleet-787" name="aircraft" value="B787" checked>
+              Boeing 787-9 Dreamliner
+            </label>
+          </div>
+          <div>
+            <label for="filter-fleet-a350">
+              <input type="checkbox" id="filter-fleet-a350" name="aircraft" value="A350" checked>
+              Airbus A350-900 XWB
+            </label>
+          </div>
+          <div>
+            <label for="filter-fleet-777">
+              <input type="checkbox" id="filter-fleet-777" name="aircraft" value="B777" checked>
+              Boeing 777-300ER
+            </label>
+          </div>
         </fieldset>
 
         <div>
           <button type="submit">Apply Filters</button>
-          <button type="reset">Reset All Filters</button>
+          <button type="reset">Reset Filters</button>
         </div>
       </form>
     </aside>
@@ -373,12 +349,12 @@
     <!-- Available Flights Results List -->
     <section aria-labelledby="results-list-heading">
       <header>
-        <h2 id="results-list-heading">Available Flights (5 options found)</h2>
-        
+        <h2 id="results-list-heading">Available Flights</h2>
+
         <form action="search-flights.html" method="GET">
-          <label for="sort-select">Sort Results By:</label>
+          <label for="sort-select">Sort By:</label>
           <select id="sort-select" name="sort">
-            <option value="price-asc" selected>Price: Lowest to Highest</option>
+            <option value="price-asc" selected>Price: Lowest First</option>
             <option value="duration-asc">Duration: Shortest First</option>
             <option value="departure-asc">Departure: Earliest First</option>
             <option value="departure-desc">Departure: Latest First</option>
@@ -396,65 +372,18 @@
             <span><mark><em>Recommended</em> / Best Direct Option</mark></span>
           </p>
         </header>
-
-        <table>
-          <caption>Flight ET-700 Schedule &amp; Routing Details</caption>
-          <thead>
-            <tr>
-              <th scope="col">Departure</th>
-              <th scope="col">Flight Duration &amp; Routing</th>
-              <th scope="col">Arrival</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <time datetime="2026-11-20T08:30:00+03:00"><strong>08:30 EAT</strong></time>
-                <br>
-                <span>Addis Ababa Bole (ADD)</span>
-                <br>
-                <small>Terminal 2</small>
-              </td>
-              <td>
-                <strong>07h 45m</strong>
-                <br>
-                <span>Non-Stop Direct Flight</span>
-                <br>
-                <small>Distance: 5,900 km</small>
-              </td>
-              <td>
-                <time datetime="2026-11-20T13:15:00Z"><strong>13:15 GMT</strong></time>
-                <br>
-                <span>London Heathrow (LHR)</span>
-                <br>
-                <small>Terminal 2 (Queen's Terminal)</small>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <section aria-label="Flight ET-700 Inclusions">
-          <h4>Included Amenities &amp; Allowances:</h4>
-          <ul>
-            <li><strong>Baggage:</strong> 2 pieces checked (23 kg each) + 1 carry-on (7 kg)</li>
-            <li><strong>Dining:</strong> Complimentary multi-course hot meal &amp; beverages</li>
-            <li><strong>In-flight Entertainment:</strong> Personal touchscreens with 200+ movies</li>
-            <li><strong>Connectivity:</strong> On-board satellite Wi-Fi &amp; USB power outlets</li>
-            <li><strong>Seat Pitch:</strong> 32 inches ergonomic recline seat</li>
-          </ul>
-        </section>
-
+        <ul>
+          <li><strong>Schedule:</strong> <time datetime="2026-11-20T08:30:00+03:00">08:30 EAT</time> ADD (T2) &rarr; <time datetime="2026-11-20T13:15:00Z">13:15 GMT</time> LHR (T2)</li>
+          <li><strong>Duration:</strong> 7h 45m &bull; Non-Stop Direct</li>
+          <li><strong>Baggage:</strong> 2 &times; 23 kg Checked + 7 kg Carry-On</li>
+        </ul>
         <footer>
+          <p><strong>Fare: $580 USD</strong> &bull; <mark>4 seats left</mark></p>
           <p>
             <strong>Fare: $580 <abbr title="United States Dollar">USD</abbr></strong> per passenger (Taxes &amp; airport fees included)
             <br>
             <mark><strong>Only 4 seats remaining</strong> at this <em>promotional fare</em>!</mark>
           </p>
-          <div>
-            <a href="flight-details.html?flightId=ET-700">View Full Flight Details &amp; Seat Map</a>
-            &nbsp;|&nbsp;
-            <a href="booking-form.html?flightId=ET-700"><strong>Select Flight &amp; Book Now &rarr;</strong></a>
-          </div>
         </footer>
       </article>
 
@@ -462,69 +391,21 @@
 
       <article aria-labelledby="flight-et710-title">
         <header>
-          <h3 id="flight-et710-title">Ethiopian Airlines &mdash; Flight ET-710 (Red-Eye Service)</h3>
-          <p>
-            <span><strong>Aircraft:</strong> Airbus A350-900 XWB</span> | 
-            <span><strong>Feature:</strong> Overnight Non-Stop Flight</span>
-          </p>
+          <h3 id="flight-et710-title">Ethiopian Airlines &mdash; Flight ET-710</h3>
+          <p><strong>Aircraft:</strong> Airbus A350-900 XWB &bull; Overnight Flight</p>
         </header>
-
-        <table>
-          <caption>Flight ET-710 Red-Eye Schedule &amp; Routing Details</caption>
-          <thead>
-            <tr>
-              <th scope="col">Departure</th>
-              <th scope="col">Flight Duration &amp; Routing</th>
-              <th scope="col">Arrival</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <time datetime="2026-11-20T23:45:00+03:00"><strong>23:45 EAT</strong></time>
-                <br>
-                <span>Addis Ababa Bole (ADD)</span>
-                <br>
-                <small>Terminal 2</small>
-              </td>
-              <td>
-                <strong>07h 30m</strong>
-                <br>
-                <span>Non-Stop Direct Flight (Fastest)</span>
-                <br>
-                <small>Next-day early morning arrival</small>
-              </td>
-              <td>
-                <time datetime="2026-11-21T04:15:00Z"><strong>04:15 GMT (+1 day)</strong></time>
-                <br>
-                <span>London Heathrow (LHR)</span>
-                <br>
-                <small>Terminal 2</small>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <section aria-label="Flight ET-710 Inclusions">
-          <h4>Included Amenities &amp; Allowances:</h4>
-          <ul>
-            <li><strong>Baggage:</strong> 2 pieces checked (23 kg each) + 1 carry-on (7 kg)</li>
-            <li><strong>Cabin Comfort:</strong> Quiet modern A350 cabin with full LED ambient night lighting</li>
-            <li><strong>Dining:</strong> Midnight supper &amp; hot breakfast before landing</li>
-          </ul>
-        </section>
-
+        <ul>
+          <li><strong>Schedule:</strong> <time datetime="2026-11-20T23:45:00+03:00">23:45 EAT</time> ADD (T2) &rarr; <time datetime="2026-11-21T04:15:00Z">04:15 GMT (+1 day)</time> LHR (T2)</li>
+          <li><strong>Duration:</strong> 7h 30m &bull; Non-Stop Direct</li>
+          <li><strong>Baggage:</strong> 2 &times; 23 kg Checked + 7 kg Carry-On</li>
+        </ul>
         <footer>
+          <p><strong>Fare: $610 USD</strong> &bull; 7 seats left</p>
           <p>
-            <strong>Fare: $610 USD</strong> per passenger
-            <br>
-            <span>7 seats remaining</span>
+            <a href="flight-details.html?flightId=ET-710">Flight Details &amp; Seat Map</a>
+            <span aria-hidden="true">|</span>
+            <a href="booking-form.html?flightId=ET-710"><strong>Select &amp; Book &rarr;</strong></a>
           </p>
-          <div>
-            <a href="flight-details.html?flightId=ET-710">View Full Flight Details &amp; Seat Map</a>
-            &nbsp;|&nbsp;
-            <a href="booking-form.html?flightId=ET-710"><strong>Select Flight &amp; Book Now &rarr;</strong></a>
-          </div>
         </footer>
       </article>
 
@@ -532,66 +413,21 @@
 
       <article aria-labelledby="flight-ek724-title">
         <header>
-          <h3 id="flight-ek724-title">Emirates &mdash; Flights EK-724 &amp; EK-001 (1 Stop via Dubai)</h3>
-          <p>
-            <span><strong>Aircraft:</strong> Boeing 777-300ER (ADD&rarr;DXB) &amp; Airbus A380-800 (DXB&rarr;LHR)</span>
-          </p>
+          <h3 id="flight-ek724-title">Emirates &mdash; Flights EK-724 &amp; EK-001</h3>
+          <p><strong>Aircraft:</strong> Boeing 777-300ER / Airbus A380-800</p>
         </header>
-
-        <table>
-          <caption>Emirates Connecting Itinerary &amp; Layover Breakdown</caption>
-          <thead>
-            <tr>
-              <th scope="col">Departure</th>
-              <th scope="col">Layover / Transit</th>
-              <th scope="col">Arrival</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <time datetime="2026-11-20T16:15:00+03:00"><strong>16:15 EAT</strong></time>
-                <br>
-                <span>Addis Ababa Bole (ADD)</span>
-              </td>
-              <td>
-                <strong>11h 20m Total Travel Time</strong>
-                <br>
-                <span>2h 15m Connection at Dubai Intl (DXB)</span>
-                <br>
-                <small>Seamless baggage transfer to London</small>
-              </td>
-              <td>
-                <time datetime="2026-11-21T00:35:00Z"><strong>00:35 GMT (+1 day)</strong></time>
-                <br>
-                <span>London Heathrow (LHR)</span>
-                <br>
-                <small>Terminal 3</small>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <section aria-label="Flight EK-724 Inclusions">
-          <h4>Included Amenities &amp; Allowances:</h4>
-          <ul>
-            <li><strong>Baggage:</strong> 30 kg checked weight allowance + 7 kg carry-on</li>
-            <li><strong>Entertainment:</strong> Award-winning ICE system with 6,500 channels</li>
-            <li><strong>Meals:</strong> Regionally inspired gourmet dining and refreshments</li>
-          </ul>
-        </section>
-
+        <ul>
+          <li><strong>Schedule:</strong> <time datetime="2026-11-20T16:15:00+03:00">16:15 EAT</time> ADD &rarr; <time datetime="2026-11-21T00:35:00Z">00:35 GMT (+1 day)</time> LHR (T3)</li>
+          <li><strong>Duration:</strong> 11h 20m &bull; 1 Stop via Dubai (DXB, 2h 15m layover)</li>
+          <li><strong>Baggage:</strong> 30 kg Checked + 7 kg Carry-On</li>
+        </ul>
         <footer>
+          <p><strong>Fare: $645 USD</strong> &bull; 12 seats left</p>
           <p>
-            <strong>Fare: $645 USD</strong> per passenger
-            <br>
-            <span>12 seats remaining</span>
+            <a href="flight-details.html?flightId=EK-724">Flight Details &amp; Seat Map</a>
+            <span aria-hidden="true">|</span>
+            <a href="booking-form.html?flightId=EK-724"><strong>Select &amp; Book &rarr;</strong></a>
           </p>
-          <div>
-            <a href="flight-details.html?flightId=EK-724">View Full Flight Details &amp; Seat Map</a>
-            &nbsp;|&nbsp;
-            <a href="booking-form.html?flightId=EK-724"><strong>Select Flight &amp; Book Now &rarr;</strong></a>
-          </div>
         </footer>
       </article>
 
@@ -599,63 +435,21 @@
 
       <article aria-labelledby="flight-qr1428-title">
         <header>
-          <h3 id="flight-qr1428-title">Qatar Airways &mdash; Flights QR-1428 &amp; QR-007 (1 Stop via Doha)</h3>
-          <p>
-            <span><strong>Aircraft:</strong> Boeing 787-8 &amp; Boeing 777-300ER</span>
-          </p>
+          <h3 id="flight-qr1428-title">Qatar Airways &mdash; Flights QR-1428 &amp; QR-007</h3>
+          <p><strong>Aircraft:</strong> Boeing 787-8 / Boeing 777-300ER</p>
         </header>
-
-        <table>
-          <caption>Qatar Airways Connecting Itinerary &amp; Layover Breakdown</caption>
-          <thead>
-            <tr>
-              <th scope="col">Departure</th>
-              <th scope="col">Layover / Transit</th>
-              <th scope="col">Arrival</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <time datetime="2026-11-20T13:50:00+03:00"><strong>13:50 EAT</strong></time>
-                <br>
-                <span>Addis Ababa Bole (ADD)</span>
-              </td>
-              <td>
-                <strong>11h 55m Total Travel Time</strong>
-                <br>
-                <span>1h 50m Transit at Hamad Intl Airport (DOH)</span>
-              </td>
-              <td>
-                <time datetime="2026-11-20T22:45:00Z"><strong>22:45 GMT</strong></time>
-                <br>
-                <span>London Heathrow (LHR)</span>
-                <br>
-                <small>Terminal 4</small>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <section aria-label="Flight QR-1428 Inclusions">
-          <h4>Included Amenities &amp; Allowances:</h4>
-          <ul>
-            <li><strong>Baggage:</strong> 25 kg checked allowance + 7 kg carry-on</li>
-            <li><strong>Entertainment:</strong> Oryx One audio/visual in-flight system</li>
-          </ul>
-        </section>
-
+        <ul>
+          <li><strong>Schedule:</strong> <time datetime="2026-11-20T13:50:00+03:00">13:50 EAT</time> ADD &rarr; <time datetime="2026-11-20T22:45:00Z">22:45 GMT</time> LHR (T4)</li>
+          <li><strong>Duration:</strong> 11h 55m &bull; 1 Stop via Doha (DOH, 1h 50m layover)</li>
+          <li><strong>Baggage:</strong> 25 kg Checked + 7 kg Carry-On</li>
+        </ul>
         <footer>
+          <p><strong>Fare: $685 USD</strong> &bull; 5 seats left</p>
           <p>
-            <strong>Fare: $685 USD</strong> per passenger
-            <br>
-            <span>5 seats remaining</span>
+            <a href="flight-details.html?flightId=QR-1428">Flight Details &amp; Seat Map</a>
+            <span aria-hidden="true">|</span>
+            <a href="booking-form.html?flightId=QR-1428"><strong>Select &amp; Book &rarr;</strong></a>
           </p>
-          <div>
-            <a href="flight-details.html?flightId=QR-1428">View Full Flight Details &amp; Seat Map</a>
-            &nbsp;|&nbsp;
-            <a href="booking-form.html?flightId=QR-1428"><strong>Select Flight &amp; Book Now &rarr;</strong></a>
-          </div>
         </footer>
       </article>
 
@@ -663,98 +457,33 @@
 
       <article aria-labelledby="flight-lh599-title">
         <header>
-          <h3 id="flight-lh599-title">Lufthansa &mdash; Flights LH-599 &amp; LH-920 (1 Stop via Frankfurt)</h3>
-          <p>
-            <span><strong>Aircraft:</strong> Airbus A330-300 &amp; Airbus A320neo</span>
-          </p>
+          <h3 id="flight-lh599-title">Lufthansa &mdash; Flights LH-599 &amp; LH-920</h3>
+          <p><strong>Aircraft:</strong> Airbus A330-300 / Airbus A320neo</p>
         </header>
-
-        <table>
-          <caption>Lufthansa Connecting Itinerary &amp; Layover Breakdown</caption>
-          <thead>
-            <tr>
-              <th scope="col">Departure</th>
-              <th scope="col">Layover / Transit</th>
-              <th scope="col">Arrival</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <time datetime="2026-11-20T23:15:00+03:00"><strong>23:15 EAT</strong></time>
-                <br>
-                <span>Addis Ababa Bole (ADD)</span>
-              </td>
-              <td>
-                <strong>12h 10m Total Travel Time</strong>
-                <br>
-                <span>2h 45m Connection at Frankfurt Airport (FRA)</span>
-              </td>
-              <td>
-                <time datetime="2026-11-21T08:25:00Z"><strong>08:25 GMT (+1 day)</strong></time>
-                <br>
-                <span>London Heathrow (LHR)</span>
-                <br>
-                <small>Terminal 2</small>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-
-        <section aria-label="Flight LH-599 Inclusions">
-          <h4>Included Amenities &amp; Allowances:</h4>
-          <ul>
-            <li><strong>Baggage:</strong> 1 piece checked (23 kg) + 1 carry-on (8 kg)</li>
-            <li><strong>Connectivity:</strong> FlyNet high-speed internet portal</li>
-          </ul>
-        </section>
-
+        <ul>
+          <li><strong>Schedule:</strong> <time datetime="2026-11-20T23:15:00+03:00">23:15 EAT</time> ADD &rarr; <time datetime="2026-11-21T08:25:00Z">08:25 GMT (+1 day)</time> LHR (T2)</li>
+          <li><strong>Duration:</strong> 12h 10m &bull; 1 Stop via Frankfurt (FRA, 2h 45m layover)</li>
+          <li><strong>Baggage:</strong> 1 &times; 23 kg Checked + 8 kg Carry-On</li>
+        </ul>
         <footer>
+          <p><strong>Fare: $720 USD</strong> &bull; 9 seats left</p>
           <p>
-            <strong>Fare: $720 USD</strong> per passenger
-            <br>
-            <span>9 seats remaining</span>
+            <a href="flight-details.html?flightId=LH-599">Flight Details &amp; Seat Map</a>
+            <span aria-hidden="true">|</span>
+            <a href="booking-form.html?flightId=LH-599"><strong>Select &amp; Book &rarr;</strong></a>
           </p>
-          <div>
-            <a href="flight-details.html?flightId=LH-599">View Full Flight Details &amp; Seat Map</a>
-            &nbsp;|&nbsp;
-            <a href="booking-form.html?flightId=LH-599"><strong>Select Flight &amp; Book Now &rarr;</strong></a>
-          </div>
         </footer>
       </article>
 
       <nav aria-label="Flight Search Results Pagination">
-        <p>Showing 1&ndash;5 of 15 available flights</p>
-        <ol>
-          <li><span aria-current="page"><strong>1</strong></span></li>
-          <li><a href="search-flights.html?page=2" aria-label="Go to Page 2">2</a></li>
-          <li><a href="search-flights.html?page=3" aria-label="Go to Page 3">3</a></li>
-          <li><a href="search-flights.html?page=2" aria-label="Next page">Next &rarr;</a></li>
-        </ol>
+        <p>
+          Showing 1&ndash;5 of 15 flights &mdash; Page:
+          <span aria-current="page"><strong>1</strong></span> <span aria-hidden="true">|</span>
+          <a href="search-flights.html?page=2" aria-label="Go to Page 2">2</a> <span aria-hidden="true">|</span>
+          <a href="search-flights.html?page=3" aria-label="Go to Page 3">3</a> <span aria-hidden="true">|</span>
+          <a href="search-flights.html?page=2" aria-label="Next page">Next &rarr;</a>
+        </p>
       </nav>
-
-    </section>
-
-    <section aria-labelledby="fare-rules-heading">
-      <header>
-        <h2 id="fare-rules-heading">IATA Route Regulations &amp; International Fare Conditions</h2>
-        <p>Standard regulatory conditions governing scheduled international passenger air services from Addis Ababa Bole (ADD).</p>
-      </header>
-
-      <details open>
-        <summary><strong>Fare Validity, Surcharges &amp; Price Guarantee</strong></summary>
-        <p>Quoted fares represent total all-inclusive passenger prices comprising base airfare, government aviation security charges, international passenger service facility charges (PSC), and airline fuel surcharges. Selected fares and seat inventory are secured for 15 minutes during checkout.</p>
-      </details>
-
-      <details>
-        <summary><strong>International Transit Clearances &amp; Transfer Protocols</strong></summary>
-        <p>Passengers holding itineraries with connections through Dubai International (DXB), Hamad International (DOH), or Frankfurt (FRA) benefit from automated through-checked baggage transfer to destination. Travelers must ensure compliance with intermediate transit visa and national immigration health entry requirements.</p>
-      </details>
-
-      <details>
-        <summary><strong>Involuntary Schedule Disruption &amp; Passenger Rights (Montreal Convention Framework)</strong></summary>
-        <p>In accordance with the Montreal Convention (1999) and IATA Recommended Practices, involuntary carrier-initiated flight cancellations, diversions, or schedule delays exceeding three (3) hours entitle passengers to priority re-accommodation on the next available flight or a full involuntary refund without penalty.</p>
-      </details>
     </section>
 
   </main>
@@ -816,4 +545,3 @@
 
 </body>
 </html>
-

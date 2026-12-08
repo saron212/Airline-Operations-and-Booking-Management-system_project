@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -26,8 +26,6 @@
       <a href="../../index.html" aria-label="SkyPulse Airlines Homepage">
         <strong>SkyPulse</strong> Airlines &amp; Operations
       </a>
-      <p>Passenger Booking Portal &mdash; Flight Detail Inspection</p>
-    </div>
 
     <!-- Main Navigation Menu -->
     <nav role="navigation" aria-label="Primary Navigation">
@@ -54,47 +52,21 @@
 
   <!-- Main Page Content -->
   <main id="main-content" role="main">
+    <nav aria-label="Breadcrumb">
+      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">&rsaquo;</span> <a href="flight-details.html?flightId=ET-700" aria-current="location">Flight ET-700 Details</a></p>
+    </nav>
 
     <!-- Flight Overview Section -->
     <section aria-labelledby="flight-title">
       <header>
         <h1 id="flight-title">Flight ET-700: Addis Ababa (<abbr title="Addis Ababa Bole International">ADD</abbr>) &rarr; London Heathrow (<abbr title="London Heathrow Airport">LHR</abbr>)</h1>
         <p>
-          <span><strong>Airline:</strong> Ethiopian Airlines</span> &bull; 
-          <span><strong>Aircraft:</strong> Boeing 787-9 Dreamliner (Reg: ET-AUO)</span> &bull; 
-          <span><strong>Operational Status:</strong> <mark>Confirmed &amp; On Time</mark></span>
+          <strong>Carrier:</strong> SkyPulse Airlines &bull;
+          <strong>Aircraft:</strong> Boeing 787-9 Dreamliner (ET-AUO) &bull;
+          <strong>Duration:</strong> 7h 45m Non-Stop &bull;
+          <strong>Status:</strong> <mark>On Time</mark>
         </p>
       </header>
-
-      <table>
-        <caption>Flight ET-700 At-A-Glance Summary</caption>
-        <tbody>
-          <tr>
-            <th scope="row">Flight Number</th>
-            <td>ET-700 (Star Alliance Network)</td>
-            <th scope="row">Service Frequency</th>
-            <td>Daily Scheduled Commercial Flight</td>
-          </tr>
-          <tr>
-            <th scope="row">Departure Date</th>
-            <td>Friday, November 20, 2026</td>
-            <th scope="row">Flight Type</th>
-            <td>Non-Stop Direct Flight</td>
-          </tr>
-          <tr>
-            <th scope="row">Total Travel Duration</th>
-            <td>7 hours 45 minutes</td>
-            <th scope="row">Great Circle Distance</th>
-            <td>5,900 km (3,186 nautical miles / 3,666 statute miles)</td>
-          </tr>
-          <tr>
-            <th scope="row">Starting Base Fare</th>
-            <td><strong>$580 USD</strong> (Economy Standard)</td>
-            <th scope="row">Total Seat Capacity</th>
-            <td>315 Seats (30 Business, 285 Economy)</td>
-          </tr>
-        </tbody>
-      </table>
     </section>
 
     <!-- Aircraft Technical Specifications with Description List -->
@@ -143,13 +115,9 @@
 
     <!-- Flight Itinerary Timeline -->
     <section id="flight-itinerary" aria-labelledby="itinerary-heading">
-      <header>
-        <h2 id="itinerary-heading">Station Schedule &amp; Itinerary Timelines</h2>
-        <p>Complete schedule details with airport terminals, boarding timelines, and local time zones.</p>
-      </header>
+      <h2 id="itinerary-heading">Station Schedule &amp; Itinerary</h2>
 
       <ol>
-        
         <li>
           <article aria-labelledby="dep-station-heading">
             <header>
@@ -160,26 +128,20 @@
               </p>
             </header>
             <ul>
-              <li><strong>Terminal:</strong> Terminal 2 (International Departures)</li>
-              <li><strong>Check-in Counters:</strong> Desks 20 &ndash; 32 (Opens at 05:30 EAT &bull; Closes strictly 60 minutes prior at 07:30 EAT)</li>
-              <li><strong>Departure Gate:</strong> Gate 14 (Subject to airport operational and ramp assignment)</li>
-              <li><strong>Boarding Schedule:</strong> Gate opens at 07:45 EAT &bull; Boarding gate closes strictly 20 minutes prior to departure (08:10 EAT)</li>
-              <li><strong>Security Clearance:</strong> Dedicated Fast Track security lane available for Cloud Nine and Star Alliance Gold passengers</li>
+              <li><strong>Scheduled Departure (STD):</strong> <time datetime="2026-11-20T08:30:00+03:00">08:30 EAT</time> (Friday, Nov 20, 2026)</li>
+              <li><strong>Terminal &amp; Gate:</strong> Terminal 2 &bull; Gate 14</li>
+              <li><strong>Deadlines:</strong> Check-in closes 60m prior (07:30 EAT); boarding gate closes 20m prior (08:10 EAT).</li>
             </ul>
           </article>
         </li>
 
         <li>
           <article aria-labelledby="flight-phase-heading">
-            <header>
-              <h3 id="flight-phase-heading">In-Flight Cruising Phase</h3>
-              <p><strong>Duration:</strong> 7 hours 45 minutes &bull; Non-Stop Direct Routing</p>
-            </header>
+            <h3 id="flight-phase-heading">In-Flight Sector</h3>
             <ul>
-              <li><strong>Cruising Altitude:</strong> 39,000 feet (Flight Level 390 / FL390)</li>
-              <li><strong>Planned Airspeed:</strong> 488 knots True Airspeed / 903 km/h (Mach 0.85)</li>
-              <li><strong>Air Corridor:</strong> Standard ICAO international air corridor across Ethiopia, Sudan, Egypt, Mediterranean Basin, Italy, France, and United Kingdom airspace</li>
-              <li><strong>In-Flight Services:</strong> Hot breakfast service after climb, mid-flight refreshments, multi-course lunch service 90 minutes before descent</li>
+              <li><strong>Distance &amp; Altitude:</strong> 5,900 km (3,186 NM) &bull; Flight Level FL390 (39,000 ft)</li>
+              <li><strong>Cruising Speed:</strong> Mach 0.85 (903 km/h)</li>
+              <li><strong>In-Flight Dining:</strong> Complimentary hot meals and beverages across all cabins.</li>
             </ul>
           </article>
         </li>
@@ -194,10 +156,8 @@
               </p>
             </header>
             <ul>
-              <li><strong>Terminal:</strong> Terminal 2 (The Queen's Terminal)</li>
-              <li><strong>Time Difference:</strong> 3 hours behind Addis Ababa (-3h UTC offset)</li>
-              <li><strong>Baggage Reclaim:</strong> Carousel 6</li>
-              <li><strong>Ground Transportation:</strong> Heathrow Express (15-minute nonstop service to London Paddington), Elizabeth Line, and London Underground Piccadilly Line</li>
+              <li><strong>Scheduled Arrival (STA):</strong> <time datetime="2026-11-20T13:15:00Z">13:15 GMT</time> (&minus;3h time difference)</li>
+              <li><strong>Terminal &amp; Baggage:</strong> Terminal 2 (Queen&rsquo;s Terminal) &bull; Baggage Carousel 6</li>
             </ul>
           </article>
         </li>
@@ -225,16 +185,14 @@
 
     <!-- Fare Tiers Comparison -->
     <section id="fare-tiers" aria-labelledby="fare-options-heading">
-      <header>
-        <h2 id="fare-options-heading">Available Cabin Classes &amp; Fare Tiers</h2>
-        <p>Select the ticket tier that matches your flexibility, luggage requirements, and in-flight comfort.</p>
-      </header>
+      <h2 id="fare-options-heading">Fare Tiers &amp; Conditions</h2>
+      <p>All fares include taxes and airport charges. Review <a href="contact.html#baggage-policy">IATA Baggage Policy</a> and <a href="contact.html#conditions-of-carriage">Conditions of Carriage</a>.</p>
 
       <table>
         <caption>Ticket Tiers Comparison for Flight ET-700</caption>
         <thead>
           <tr>
-            <th scope="col">Service / Inclusions</th>
+            <th scope="col">Feature</th>
             <th scope="col">Economy Standard</th>
             <th scope="col">Economy Flex</th>
             <th scope="col">Cloud Nine (Business)</th>
@@ -248,70 +206,46 @@
             <td><strong>$1,850 USD</strong></td>
           </tr>
           <tr>
-            <th scope="row">Cabin Baggage Allowance</th>
-            <td>1 piece &bull; max 7 kg (15 lbs)</td>
-            <td>1 piece &bull; max 7 kg (15 lbs)</td>
-            <td>2 pieces &bull; max 8 kg (18 lbs) each</td>
+            <th scope="row">Cabin Baggage</th>
+            <td>1 piece &bull; max 7 kg</td>
+            <td>1 piece &bull; max 7 kg</td>
+            <td>2 pieces &bull; max 8 kg each</td>
           </tr>
           <tr>
             <th scope="row">Checked Baggage (Piece Concept)</th>
-            <td>2 pieces &bull; 23 kg (50 lbs) each</td>
-            <td>2 pieces &bull; 23 kg (50 lbs) each</td>
-            <td>2 pieces &bull; 32 kg (70 lbs) each</td>
+            <td>2 &times; 23 kg</td>
+            <td>2 &times; 23 kg</td>
+            <td>2 &times; 32 kg</td>
           </tr>
           <tr>
-            <th scope="row">Advance Seat Selection</th>
-            <td>Complimentary at 24h Check-in</td>
-            <td>Complimentary standard seat anytime</td>
-            <td>Complimentary 180&deg; lie-flat seat</td>
+            <th scope="row">Seat Selection</th>
+            <td>Free at 24h check-in</td>
+            <td>Free standard seat anytime</td>
+            <td>Free 180&deg; lie-flat seat</td>
           </tr>
           <tr>
-            <th scope="row">Voluntary Ticket Date Changes</th>
-            <td>$100 USD penalty + fare difference</td>
-            <td>1 Free Date Change (fare diff applies)</td>
-            <td>Unlimited Free Date Changes</td>
+            <th scope="row">Date Changes</th>
+            <td>$100 USD fee + fare diff</td>
+            <td>1 free change (fare diff applies)</td>
+            <td>Unlimited free changes</td>
           </tr>
           <tr>
-            <th scope="row">Voluntary Cancellation &amp; Refund</th>
-            <td>Non-Refundable (Unused taxes refundable)</td>
-            <td>Refundable with $150 USD administrative fee</td>
-            <td>100% Fully Refundable without fee</td>
+            <th scope="row" id="cancellation-policy-heading">Cancellation (&gt;72h before STD)</th>
+            <td>Unused airport taxes ($85 USD) refundable</td>
+            <td>Refundable less $150 USD fee</td>
+            <td>100% full refund</td>
           </tr>
           <tr>
-            <th scope="row">Airport Lounge Access</th>
-            <td>Not Included</td>
-            <td>Not Included</td>
-            <td>Complimentary Sheba / Star Alliance Lounge</td>
+            <th scope="row">Airport Lounge &amp; Boarding</th>
+            <td>Standard (Group 3)</td>
+            <td>Priority (Group 2)</td>
+            <td>SkyPulse Lounge &amp; Priority (Group 1)</td>
           </tr>
           <tr>
-            <th scope="row">Boarding Priority</th>
-            <td>Standard Boarding (Group 3)</td>
-            <td>Priority Boarding (Group 2)</td>
-            <td>Dedicated Priority (Group 1)</td>
-          </tr>
-          <tr>
-            <th scope="row">Frequent Flyer Miles</th>
-            <td>100% Miles Earned</td>
-            <td>125% Miles Earned</td>
-            <td>200% Miles Earned</td>
-          </tr>
-          <tr>
-            <th scope="row">Reservation Action</th>
-            <td>
-              <a href="booking-form.html?flightId=ET-700&amp;tier=economy-standard">
-                <strong>Select Economy Standard ($580) &rarr;</strong>
-              </a>
-            </td>
-            <td>
-              <a href="booking-form.html?flightId=ET-700&amp;tier=economy-flex">
-                <strong>Select Economy Flex ($720) &rarr;</strong>
-              </a>
-            </td>
-            <td>
-              <a href="booking-form.html?flightId=ET-700&amp;tier=cloud-nine">
-                <strong>Select Cloud Nine ($1,850) &rarr;</strong>
-              </a>
-            </td>
+            <th scope="row">Select Fare</th>
+            <td><a href="booking-form.html?flightId=ET-700&amp;tier=economy-standard"><strong>Select ($580) &rarr;</strong></a></td>
+            <td><a href="booking-form.html?flightId=ET-700&amp;tier=economy-flex"><strong>Select ($720) &rarr;</strong></a></td>
+            <td><a href="booking-form.html?flightId=ET-700&amp;tier=cloud-nine"><strong>Select ($1,850) &rarr;</strong></a></td>
           </tr>
         </tbody>
       </table>
@@ -407,339 +341,58 @@
       </header>
 
       <figure>
-        <figcaption><strong>Cabin Seating Legend:</strong></figcaption>
-        <ul>
-          <li><strong>[O] Available Seat:</strong> Standard recline seat ready for selection.</li>
-          <li><strong>[X] Occupied / Reserved:</strong> Seat already booked by another traveler.</li>
-          <li><strong>[+] Extra Legroom / Exit Row:</strong> Additional 6 inches pitch (Row 16 &amp; Row 30).</li>
-          <li><strong>[*] Premium Lie-Flat Bed:</strong> Cloud Nine 180-degree flat-bed suite.</li>
-          <li><strong>[WC] Restroom / Lavatory</strong> | <strong>[G] Aircraft Galley / Kitchen</strong></li>
-        </ul>
+        <img src="../../assets/images/backgrounds/hero-dreamliner.jpg" alt="SkyPulse Airlines Boeing 787-9 Dreamliner aircraft in flight" width="560" height="315">
+        <figcaption>Boeing 787-9 Dreamliner (ET-AUO) &mdash; 315 Total Seats (30 Business, 285 Economy)</figcaption>
       </figure>
 
-      <table>
-        <caption>Boeing 787-9 Cabin Seating Chart Preview (ADD &rarr; LHR)</caption>
-        <thead>
-          <tr>
-            <th scope="col">Row</th>
-            <th scope="col" colspan="2">Left Window / Aisle</th>
-            <th scope="col">Aisle</th>
-            <th scope="col" colspan="3">Center Section</th>
-            <th scope="col">Aisle</th>
-            <th scope="col" colspan="2">Right Aisle / Window</th>
-            <th scope="col">Zone / Class</th>
-          </tr>
-          <tr>
-            <th>Row #</th>
-            <th>A</th>
-            <th>B</th>
-            <th>|</th>
-            <th>D</th>
-            <th>E</th>
-            <th>F</th>
-            <th>|</th>
-            <th>J</th>
-            <th>K</th>
-            <th>Cabin Notes</th>
-          </tr>
-        </thead>
-        <tbody>
-          
-          <tr>
-            <td colspan="11"><em>&mdash;&mdash;&mdash; Cockpit, Forward Entry Door 1L/1R &amp; Galley [G] &mdash;&mdash;&mdash;</em></td>
-          </tr>
-          
-          <tr>
-            <th scope="row">1</th>
-            <td>[*]</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>&mdash;</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[X]</td>
-            <td>[*]</td>
-            <td>Cloud Nine &bull; 180&deg; Lie-Flat</td>
-          </tr>
-          <tr>
-            <th scope="row">2</th>
-            <td>[*]</td>
-            <td>[X]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>&mdash;</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>[*]</td>
-            <td>Cloud Nine &bull; 180&deg; Lie-Flat</td>
-          </tr>
-          <tr>
-            <th scope="row">3</th>
-            <td>[X]</td>
-            <td>[X]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>&mdash;</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>[*]</td>
-            <td>Cloud Nine &bull; 180&deg; Lie-Flat</td>
-          </tr>
-          <tr>
-            <th scope="row">4</th>
-            <td>[*]</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[X]</td>
-            <td>&mdash;</td>
-            <td>[X]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>[*]</td>
-            <td>Cloud Nine &bull; 180&deg; Lie-Flat</td>
-          </tr>
-          <tr>
-            <th scope="row">5</th>
-            <td>[*]</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[*]</td>
-            <td>&mdash;</td>
-            <td>[*]</td>
-            <td>|</td>
-            <td>[X]</td>
-            <td>[*]</td>
-            <td>Cloud Nine &bull; Bassinet Row</td>
-          </tr>
-          
-          <tr>
-            <td colspan="11"><em>&mdash;&mdash;&mdash; Mid-Cabin Divider, Lavatories [WC] &amp; Door 2L/2R &mdash;&mdash;&mdash;</em></td>
-          </tr>
-          
-          <tr>
-            <th scope="row">11</th>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>Economy Bulkhead (Extra Space)</td>
-          </tr>
-          <tr>
-            <th scope="row">12</th>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>Standard Economy</td>
-          </tr>
-          <tr>
-            <th scope="row">13</th>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[X]</td>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>Standard Economy</td>
-          </tr>
-          <tr>
-            <th scope="row">14</th>
-            <td>[X]</td>
-            <td>[X]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>Standard Economy</td>
-          </tr>
-          <tr>
-            <th scope="row">15</th>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>Standard Economy</td>
-          </tr>
-          
-          <tr>
-            <th scope="row">16</th>
-            <td>[+]</td>
-            <td>[+]</td>
-            <td>|</td>
-            <td>[+]</td>
-            <td>[+]</td>
-            <td>[+]</td>
-            <td>|</td>
-            <td>[+]</td>
-            <td>[+]</td>
-            <td><strong>Emergency Exit Row &bull; Extra Legroom</strong></td>
-          </tr>
-          <tr>
-            <th scope="row">17</th>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>Standard Economy</td>
-          </tr>
-          <tr>
-            <th scope="row">18</th>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[X]</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>Standard Economy</td>
-          </tr>
-          <tr>
-            <th scope="row">...</th>
-            <td colspan="9"><em>Rows 19 through 37 (Standard 3-3-3 Configuration Available)</em></td>
-            <td>Economy Main Cabin</td>
-          </tr>
-          <tr>
-            <th scope="row">38</th>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>[O]</td>
-            <td>|</td>
-            <td>[O]</td>
-            <td>[X]</td>
-            <td>Aft Cabin &bull; Proximity to Aft Galley</td>
-          </tr>
-          
-          <tr>
-            <td colspan="11"><em>&mdash;&mdash;&mdash; Rear Galley [G], Restrooms [WC] &amp; Exit Doors 4L/4R &mdash;&mdash;&mdash;</em></td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p><small>Note: Passengers select their exact seat number during Step 2 of the booking reservation flow.</small></p>
+      <ul>
+        <li><strong>Maximum Range &amp; Cruise:</strong> 14,140 km (7,635 NM) at Mach 0.85</li>
+        <li><strong>On-Board Power &amp; Wi-Fi:</strong> 110V AC outlets, USB charging ports, and satellite Wi-Fi across all cabins</li>
+        <li><strong>Entertainment (AVOD):</strong> Personal HD seatback touchscreens with movies, music, and interactive flight map</li>
+      </ul>
     </section>
 
-    <section aria-labelledby="baggage-details-heading">
-      <header>
-        <h2 id="baggage-details-heading">IATA Baggage Regulations &amp; Dangerous Goods Policy</h2>
-        <p>Ensure all baggage complies with IATA international carriage standards and Star Alliance dimensions prior to airport departure.</p>
-      </header>
-
-      <details open>
-        <summary><strong>Checked Baggage Policy (IATA Piece Concept)</strong></summary>
-        <p>Each checked baggage piece must not exceed 23 kg (50 lbs) in Economy Class or 32 kg (70 lbs) in Cloud Nine Business Class. Maximum linear dimensions (Length + Width + Height) must not exceed 158 cm (62 inches). Baggage exceeding standard weight or dimensional allowances will incur applicable IATA excess baggage surcharges at the check-in desk.</p>
-      </details>
-
-      <details>
-        <summary><strong>Cabin Baggage Allowances (Hand Baggage)</strong></summary>
-        <p>Economy passengers are permitted one (1) piece of cabin baggage not exceeding 55 &times; 40 &times; 23 cm (22 &times; 16 &times; 9 inches) and 7 kg (15 lbs), plus one personal item (such as a laptop case, small briefcase, or handbag) that fits securely under the seat forward. Cloud Nine passengers may transport two (2) cabin bags of up to 8 kg (18 lbs) each.</p>
-      </details>
-
-      <details>
-        <summary><strong>IATA Dangerous Goods Regulations (DGR) &amp; Restricted Articles</strong></summary>
-        <p>In accordance with ICAO Technical Instructions and IATA DGR, spare lithium-ion batteries, e-cigarettes, personal vaporizers, and portable power banks must be carried exclusively within cabin baggage and are strictly prohibited inside checked baggage. Liquids, Aerosols, and Gels (LAGs) in cabin baggage must be in individual containers not exceeding 100 ml (3.4 fl oz) placed within a single transparent, resealable plastic bag of maximum 1 litre capacity.</p>
-      </details>
-    </section>
-
-    <section aria-labelledby="cancellation-policy-heading">
-      <header>
-        <h2 id="cancellation-policy-heading">Fare Rules &amp; Ticket Cancellation Terms</h2>
-        <p>Summary of fare conditions applicable to tickets issued for route ADD &rarr; LHR.</p>
-      </header>
+    <section id="seat-preview" aria-labelledby="seatmap-heading">
+      <h2 id="seatmap-heading">Cabin Layout Summary</h2>
+      <p>Exact seat assignments are selected during passenger booking. Emergency exit rows require compliance with safety briefing criteria.</p>
 
       <table>
-        <caption>Cancellation Penalty &amp; Fare Refund Schedule</caption>
+        <caption>Boeing 787-9 Cabin Configuration by Zone</caption>
         <thead>
           <tr>
-            <th scope="col">Time Before Departure</th>
-            <th scope="col">Economy Standard</th>
-            <th scope="col">Economy Flex</th>
-            <th scope="col">Cloud Nine</th>
+            <th scope="col">Cabin Zone</th>
+            <th scope="col">Rows</th>
+            <th scope="col">Layout</th>
+            <th scope="col">Seat Pitch &amp; Features</th>
+            <th scope="col">Open Seats</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">More than 72 hours</th>
-            <td>Airport taxes refunded only</td>
-            <td>100% refund less $150 USD fee</td>
-            <td>100% Full Refund (Zero fee)</td>
+            <th scope="row">Cloud Nine (Business)</th>
+            <td>Rows 1&ndash;5</td>
+            <td>2-2-2</td>
+            <td>180&deg; lie-flat suites, bassinet at Row 5</td>
+            <td>9 available</td>
           </tr>
           <tr>
-            <th scope="row">Between 72h and 24h</th>
-            <td>Airport taxes refunded only</td>
-            <td>100% refund less $200 USD fee</td>
-            <td>100% Full Refund (Zero fee)</td>
+            <th scope="row">Economy Extra Legroom / Exit</th>
+            <td>Row 11, 16, 30</td>
+            <td>3-3-3</td>
+            <td>Bulkhead &amp; emergency exit rows (+6 in. legroom)</td>
+            <td>11 available</td>
           </tr>
           <tr>
-            <th scope="row">Less than 24h before departure</th>
-            <td>Non-refundable</td>
-            <td>50% fare refund</td>
-            <td>100% Full Refund less $100 USD fee</td>
-          </tr>
-          <tr>
-            <th scope="row">After departure (No-Show)</th>
-            <td>Forfeited</td>
-            <td>Forfeited</td>
-            <td>50% refund or ticket open for 1 year</td>
+            <th scope="row">Economy Main Cabin</th>
+            <td>Rows 12&ndash;38</td>
+            <td>3-3-3</td>
+            <td>32 in. pitch, ergonomic recline, personal touchscreen</td>
+            <td>64 available</td>
           </tr>
         </tbody>
       </table>
-    </section>
 
-    <section aria-labelledby="booking-action-heading">
-      <header>
-        <h2 id="booking-action-heading">Ready to Book Flight ET-700?</h2>
-        <p>Secure your fare today. Fares and seat assignments are locked in real-time upon proceeding.</p>
-      </header>
-
-      <div>
-        <p>
-          <strong>Selected Route:</strong> Addis Ababa (ADD) &rarr; London Heathrow (LHR) &bull; 
-          <strong>Date:</strong> Nov 20, 2026 &bull; 
-          <strong>From:</strong> $580 USD
-        </p>
-        <p>
-          <a href="booking-form.html?flightId=ET-700">
-            <strong>Proceed to Passenger Booking &rarr;</strong>
-          </a>
-        </p>
-        <p>
-          <a href="search-flights.html">&larr; Return to All Search Results</a>
-        </p>
-      </div>
+      <p><a href="search-flights.html">&larr; Back to Flight Search Results</a></p>
     </section>
 
   </main>
@@ -802,4 +455,3 @@
 
 </body>
 </html>
-

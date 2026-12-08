@@ -1,309 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Access your digital airline boarding pass and review essential boarding information.">
-    <title>Digital Boarding Pass | Airline Operations</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyPulse Airlines electronic boarding pass with gate allocation, boarding window, seat assignment, and barcode verification.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Digital Boarding Pass | SkyPulse Airlines">
+  <meta property="og:description" content="Electronic boarding pass with gate number, seat assignment, and IATA barcode verification.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <title>Digital Boarding Pass | SkyPulse Airlines</title>
 </head>
-
 <body class="passenger-portal">
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines
+      </a>
 
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
+        <a class="site-nav__link" href="../../index.html">Home</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link site-nav__link--current" href="check-in.html" aria-current="page">Online Check-In</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="bookings-list.html">My Bookings</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="contact.html">Contact Support</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Header -->
-    <header class="site-header">
-        <div class="container site-header__inner">
+  <main id="main-content" role="main">
+    <nav aria-label="Breadcrumb">
+      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">&rsaquo;</span> <a href="boarding-pass.html" aria-current="location">Digital Boarding Pass</a></p>
+    </nav>
 
-            <a href="../../index.html" class="site-header__logo">
-                Airline Operations
-            </a>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">Electronic Boarding Pass</h1>
+        <p class="page-hero__description">Present this pass with your valid passport at security and departure gate boarding.</p>
+      </div>
+    </section>
 
-            <nav class="site-navigation" aria-label="Main navigation">
-                <ul class="site-navigation__list">
-                    <li><a href="../../index.html">Home</a></li>
-                    <li><a href="search-flights.html">Search Flights</a></li>
-                    <li><a href="bookings-list.html">My Bookings</a></li>
-                    <li><a href="check-in.html">Check-In</a></li>
-                    <li><a href="flight-status.html">Flight Status</a></li>
-                </ul>
-            </nav>
+    <div class="container passenger-content">
 
-        </div>
-    </header>
+      <section class="content-section" aria-labelledby="boarding-pass-heading">
+        <article class="boarding-pass">
 
-    <!-- Main Content -->
-    <main id="main-content">
-
-        <!-- Page Introduction -->
-        <section class="page-hero">
-            <div class="container">
-                <p class="page-hero__eyebrow">Passenger Services</p>
-                <h1 class="page-hero__title">Your Boarding Pass</h1>
-                <p class="page-hero__description">
-                    Your digital boarding pass contains all the essential
-                    information required for your upcoming journey.
-                </p>
+          <header class="boarding-pass__header">
+            <div>
+              <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="40" height="40">
+              <h2 id="boarding-pass-heading">SkyPulse Airlines &mdash; ET-302 (ADD &rarr; NBO)</h2>
+              <p><mark>Checked In &bull; Group 3</mark></p>
             </div>
-        </section>
+          </header>
 
-        <div class="container passenger-content">
+          <dl class="boarding-details">
+            <div class="boarding-details__item">
+              <dt>Passenger</dt>
+              <dd>MORGAN / ALEX MR (Adult)</dd>
+            </div>
+            <div class="boarding-details__item">
+              <dt>PNR / e-Ticket</dt>
+              <dd>SKP412 &bull; 071-2345678902 &bull; SEQ 014</dd>
+            </div>
+            <div class="boarding-details__item">
+              <dt>Flight &amp; Date</dt>
+              <dd>ET-302 (Boeing 737-800) &bull; <time datetime="2026-12-15">Dec 15, 2026</time></dd>
+            </div>
+            <div class="boarding-details__item">
+              <dt>Departure / Boarding</dt>
+              <dd><time datetime="2026-12-15T09:30:00+03:00">09:30 EAT</time> (Boards 08:45 EAT; Gate closes 09:10 EAT)</dd>
+            </div>
+            <div class="boarding-details__item">
+              <dt>Terminal &amp; Gate</dt>
+              <dd>Terminal 2 &bull; Gate B12</dd>
+            </div>
+            <div class="boarding-details__item">
+              <dt>Assigned Seat &amp; Cabin</dt>
+              <dd><strong>12A</strong> (Economy Standard)</dd>
+            </div>
+          </dl>
 
-            <!-- Boarding Pass -->
-            <section class="content-section" aria-labelledby="boarding-pass-heading">
+          <section class="boarding-pass__verification" aria-labelledby="verification-heading">
+            <h3 id="verification-heading">Gate Verification Barcode</h3>
+            <figure class="boarding-pass__barcode">
+              <img src="../../assets/images/icons/boarding-barcode.png" alt="IATA digital boarding verification barcode for reference SKP412-ET302-12A" width="320" height="64">
+              <figcaption><code>SKP412-ET302-12A</code></figcaption>
+            </figure>
+          </section>
 
-                <article class="boarding-pass">
+          <footer class="boarding-pass__footer">
+            <h3>Boarding Reminders</h3>
+            <ul>
+              <li>Gates close strictly 20 minutes prior to departure.</li>
+              <li>Carry lithium power banks in cabin baggage only (<a href="contact.html#baggage-policy">IATA DGR Rules</a>).</li>
+            </ul>
+          </footer>
+        </article>
+      </section>
 
-                    <!-- Pass Header -->
-                    <header class="boarding-pass__header">
-                        <div>
-                            <h2 id="boarding-pass-heading">
-                                Airline Operations
-                            </h2>
-                            <p>Electronic Boarding Pass</p>
-                        </div>
+      <section class="content-section" aria-labelledby="boarding-actions-heading">
+        <h2 id="boarding-actions-heading">Actions</h2>
+        <p class="boarding-pass__actions">
+          <a href="flight-status.html?flightNumber=ET-302">Live Flight Status (ET-302)</a> <span aria-hidden="true">|</span>
+          <a href="check-in.html?pnr=SKP412">Change Seat</a> <span aria-hidden="true">|</span>
+          <a href="bookings-list.html">My Bookings</a>
+        </p>
+      </section>
 
-                        <span class="status status--confirmed">
-                            Checked In
-                        </span>
-                    </header>
+    </div>
+  </main>
 
-                    <!-- Flight Route -->
-                    <section class="boarding-pass__route" aria-label="Flight route">
-
-                        <div class="boarding-pass__airport">
-                            <span>From</span>
-                            <h3>ADD</h3>
-                            <p>Addis Ababa</p>
-                        </div>
-
-                        <div class="boarding-pass__journey">
-                            <span>ET 302</span>
-                            <span aria-hidden="true">────────→</span>
-                            <span>2h 10m</span>
-                        </div>
-
-                        <div class="boarding-pass__airport">
-                            <span>To</span>
-                            <h3>NBO</h3>
-                            <p>Nairobi</p>
-                        </div>
-
-                    </section>
-
-                    <!-- Passenger Details -->
-                    <section class="boarding-pass__section"
-                             aria-labelledby="passenger-information-heading">
-
-                        <h3 id="passenger-information-heading">
-                            Passenger Information
-                        </h3>
-
-                        <dl class="boarding-details">
-
-                            <div class="boarding-details__item">
-                                <dt>Passenger Name</dt>
-                                <dd>Alex Morgan</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Booking Reference</dt>
-                                <dd>ABC123</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Ticket Number</dt>
-                                <dd>ET123456789</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Passenger Type</dt>
-                                <dd>Adult</dd>
-                            </div>
-
-                        </dl>
-
-                    </section>
-
-                    <!-- Flight Details -->
-                    <section class="boarding-pass__section"
-                             aria-labelledby="flight-information-heading">
-
-                        <h3 id="flight-information-heading">
-                            Flight Information
-                        </h3>
-
-                        <dl class="boarding-details">
-
-                            <div class="boarding-details__item">
-                                <dt>Flight Number</dt>
-                                <dd>ET 302</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Travel Date</dt>
-                                <dd>
-                                    <time datetime="2026-12-15">
-                                        December 15, 2026
-                                    </time>
-                                </dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Departure Time</dt>
-                                <dd>
-                                    <time datetime="2026-12-15T09:30">
-                                        09:30 AM
-                                    </time>
-                                </dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Boarding Time</dt>
-                                <dd>
-                                    <time datetime="2026-12-15T08:45">
-                                        08:45 AM
-                                    </time>
-                                </dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Terminal</dt>
-                                <dd>Terminal 2</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Gate</dt>
-                                <dd>B12</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Seat Number</dt>
-                                <dd>12A</dd>
-                            </div>
-
-                            <div class="boarding-details__item">
-                                <dt>Travel Class</dt>
-                                <dd>Economy</dd>
-                            </div>
-
-                        </dl>
-
-                    </section>
-
-                    <!-- Barcode -->
-                    <section class="boarding-pass__verification"
-                             aria-labelledby="verification-heading">
-
-                        <h3 id="verification-heading">
-                            Boarding Verification
-                        </h3>
-
-                        <div class="boarding-pass__barcode"
-                             role="img"
-                             aria-label="Placeholder for the generated boarding verification barcode">
-
-                            Barcode will appear here after generation.
-
-                        </div>
-
-                        <p class="boarding-pass__reference">
-                            ABC123-ET302-12A
-                        </p>
-
-                    </section>
-
-                    <!-- Boarding Instructions -->
-                    <footer class="boarding-pass__footer">
-
-                        <h3>Important Boarding Instructions</h3>
-
-                        <ul>
-                            <li>
-                                Arrive at the boarding gate before the
-                                scheduled boarding time.
-                            </li>
-
-                            <li>
-                                Carry a valid passport or identification document.
-                            </li>
-
-                            <li>
-                                Present your boarding pass during airport
-                                security and boarding verification.
-                            </li>
-
-                            <li>
-                                Follow the airline's baggage and airport
-                                security regulations.
-                            </li>
-
-                        </ul>
-
-                    </footer>
-
-                </article>
-
-            </section>
-
-            <!-- Boarding Pass Actions -->
-            <section class="content-section" aria-labelledby="boarding-actions-heading">
-
-                <header class="section-header">
-                    <h2 id="boarding-actions-heading">Manage Your Boarding Pass</h2>
-                    <p>
-                        Keep a copy of your boarding pass available
-                        before arriving at the airport.
-                    </p>
-                </header>
-
-                <div class="boarding-pass__actions">
-
-                    <button
-                        type="button"
-                        class="button button--primary"
-                        id="download-boarding-pass">
-                        Download Boarding Pass
-                    </button>
-
-                    <button
-                        type="button"
-                        class="button button--secondary"
-                        id="print-boarding-pass">
-                        Print Boarding Pass
-                    </button>
-
-                    <a href="flight-status.html" class="button button--secondary">
-                        View Flight Status
-                    </a>
-
-                </div>
-
-            </section>
-
-            <!-- Support -->
-            <section class="help-section" aria-labelledby="boarding-help-heading">
-                <h2 id="boarding-help-heading">Need Help?</h2>
-                <p>
-                    Contact passenger support if you experience problems
-                    accessing or verifying your boarding pass.
-                </p>
-                <a href="contact.html">Contact Support</a>
-            </section>
-
-        </div>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container">
-            <p>
-                &copy; 2026 Airline Operations and Booking Management System.
-                All rights reserved.
-            </p>
-        </div>
-    </footer>
+  <footer class="site-footer" role="contentinfo">
+    <hr>
+    <nav aria-label="Footer Passenger Navigation">
+      <strong>Passenger Services:</strong>
+      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
+      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
+      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
+      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
+      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
+      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
+      <a href="../staff/login.html">Staff Portal</a>
+    </nav>
+    <nav aria-label="Footer Legal Navigation">
+      <strong>Legal &amp; Travel Policies:</strong>
+      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
+    </nav>
+    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
+  </footer>
 
 </body>
 </html>

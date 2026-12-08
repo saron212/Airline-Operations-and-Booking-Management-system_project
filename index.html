@@ -74,11 +74,16 @@
         <p>Book commercial flights worldwide, track operational aircraft schedules in <em>real time</em>, and access enterprise airline management services.</p>
       </header>
 
+      <figure>
+        <img src="assets/images/backgrounds/hero-dreamliner.jpg" alt="SkyPulse Airlines Boeing 787-9 Dreamliner soaring above golden sunrise clouds" width="640" height="360">
+        <figcaption>SkyPulse Airlines Flagship Boeing 787-9 Dreamliner &mdash; Long-Haul Fleet</figcaption>
+      </figure>
+
       <div class="search-widget" role="search">
-        <h2>Book Commercial Flights</h2>
+        <h2>Book Flights</h2>
 
         <form id="flight-search-form" action="pages/passenger/search-flights.html" method="GET">
-          
+
           <fieldset>
             <legend>Trip Type</legend>
             <label for="trip-round">
@@ -96,18 +101,16 @@
           </fieldset>
 
           <fieldset>
-            <legend>Flight Route</legend>
-            
+            <legend>Route</legend>
+
             <div>
-              <label for="origin-airport">Departure City / Airport (Origin):</label>
-              <input list="major-airports" id="origin-airport" name="origin" placeholder="e.g. ADD - Addis Ababa" required autocomplete="off" aria-describedby="origin-hint">
-              <small id="origin-hint">Enter 3-letter IATA code or city name</small>
+              <label for="origin-airport">Origin (IATA / City):</label>
+              <input list="major-airports" id="origin-airport" name="origin" placeholder="e.g. ADD - Addis Ababa" required autocomplete="off">
             </div>
 
             <div>
-              <label for="destination-airport">Arrival City / Airport (Destination):</label>
-              <input list="major-airports" id="destination-airport" name="destination" placeholder="e.g. LHR - London Heathrow" required autocomplete="off" aria-describedby="destination-hint">
-              <small id="destination-hint">Enter 3-letter IATA code or city name</small>
+              <label for="destination-airport">Destination (IATA / City):</label>
+              <input list="major-airports" id="destination-airport" name="destination" placeholder="e.g. LHR - London Heathrow" required autocomplete="off">
             </div>
 
             <datalist id="major-airports">
@@ -127,24 +130,24 @@
           </fieldset>
 
           <fieldset>
-            <legend>Flight Dates</legend>
-            
+            <legend>Dates</legend>
+
             <div>
               <label for="departure-date">Departure Date:</label>
               <input type="date" id="departure-date" name="departureDate" required min="2026-11-10">
             </div>
 
             <div>
-              <label for="return-date">Return Date (Optional for One Way):</label>
+              <label for="return-date">Return Date (Optional):</label>
               <input type="date" id="return-date" name="returnDate" min="2026-11-10">
             </div>
           </fieldset>
 
           <fieldset>
-            <legend>Travelers &amp; Class</legend>
+            <legend>Travelers &amp; Cabin</legend>
 
             <div>
-              <label for="passenger-count">Adult Passengers (Age 12+):</label>
+              <label for="passenger-count">Adult Passengers (12+):</label>
               <input type="number" id="passenger-count" name="passengers" min="1" max="9" value="1" required>
             </div>
 
@@ -160,8 +163,8 @@
           </fieldset>
 
           <div>
-            <button type="submit">Search Available Flights</button>
-            <button type="reset">Reset Search Criteria</button>
+            <button type="submit">Search Flights</button>
+            <button type="reset">Reset</button>
           </div>
 
         </form>
@@ -171,21 +174,20 @@
     <!-- Quick Services for Passengers -->
     <section aria-labelledby="quick-services-heading">
       <h2 id="quick-services-heading">Quick Passenger Services</h2>
-      <p>Direct access to essential pre-flight management actions without requiring full account login.</p>
 
       <!-- Online Check-In Service -->
       <article>
         <header>
-          <h3>Online Check-In &amp; Digital Boarding Pass</h3>
+          <h3>Online Check-In</h3>
         </header>
-        <p>Check in between 24 hours and 90 minutes before scheduled flight departure, confirm seat selection, and generate a certified digital or printable boarding pass.</p>
+        <p>Check in 24 hours to 90 minutes before departure and issue your boarding pass.</p>
         <form action="pages/passenger/check-in.html" method="GET">
           <div>
-            <label for="checkin-pnr">Booking Reference (PNR / e-Ticket):</label>
+            <label for="checkin-pnr">Booking Reference (PNR):</label>
             <input type="text" id="checkin-pnr" name="pnr" placeholder="e.g. SKP987" required pattern="[A-Za-z0-9]{6}" title="6-character alphanumeric booking reference">
           </div>
           <div>
-            <label for="checkin-lastname">Passenger Surname / Last Name:</label>
+            <label for="checkin-lastname">Passenger Surname:</label>
             <input type="text" id="checkin-lastname" name="lastName" placeholder="e.g. Smith" required>
           </div>
           <button type="submit">Start Check-In</button>
@@ -195,35 +197,35 @@
       <!-- Manage Existing Reservation Service -->
       <article>
         <header>
-          <h3>Manage Existing Reservation</h3>
+          <h3>Manage Booking</h3>
         </header>
-        <p>Retrieve itinerary, review electronic ticket status, modify seat assignments, add excess baggage, request special meals, or initiate cancellation and refund requests.</p>
+        <p>View your ticket, update seat selections, or request a cancellation.</p>
         <form action="pages/passenger/bookings-list.html" method="GET">
           <div>
-            <label for="manage-pnr">Booking Reference (PNR / e-Ticket):</label>
+            <label for="manage-pnr">Booking Reference (PNR):</label>
             <input type="text" id="manage-pnr" name="pnr" placeholder="e.g. SKP987" required pattern="[A-Za-z0-9]{6}">
           </div>
           <div>
-            <label for="manage-email">Passenger Email Address:</label>
+            <label for="manage-email">Email Address:</label>
             <input type="email" id="manage-email" name="email" placeholder="e.g. traveler@domain.com" required>
           </div>
-          <button type="submit">Find My Booking</button>
+          <button type="submit">Find Booking</button>
         </form>
       </article>
 
       <!-- Live Flight Status Tracker -->
       <article>
         <header>
-          <h3>Live Flight Status &amp; Schedule Tracker</h3>
+          <h3>Flight Status Tracker</h3>
         </header>
-        <p>Monitor real-time scheduled and estimated departure/arrival timelines (STD/ETD, STA/ETA), assigned terminal gates, and operational status.</p>
+        <p>Check live departure times, gate allocations, and arrival status.</p>
         <form action="pages/passenger/flight-status.html" method="GET">
           <div>
-            <label for="status-flight-number">Commercial Flight Number:</label>
+            <label for="status-flight-number">Flight Number:</label>
             <input type="text" id="status-flight-number" name="flightNumber" placeholder="e.g. ET-700" required pattern="[A-Za-z0-9\-]{4,8}">
           </div>
           <div>
-            <label for="status-date">Scheduled Departure Date:</label>
+            <label for="status-date">Departure Date:</label>
             <input type="date" id="status-date" name="flightDate" required value="2026-11-20">
           </div>
           <button type="submit">Track Flight</button>
@@ -259,8 +261,8 @@
     <!-- Featured Destinations and Flight Schedules -->
     <section aria-labelledby="featured-routes-heading">
       <header>
-        <h2 id="featured-routes-heading">Featured Destinations &amp; Flight Schedules</h2>
-        <p>Discover top commercial routes operated by state-of-the-art aircraft with verified daily connections.</p>
+        <h2 id="featured-routes-heading">Featured Destinations</h2>
+        <p>All starting Economy fares include government taxes and airport charges.</p>
       </header>
 
       <!-- Featured Route: ADD to LHR -->
@@ -277,8 +279,8 @@
           <li><strong>Economy Fares:</strong> From $580 <abbr title="United States Dollar">USD</abbr> (All taxes &amp; fees included)</li>
         </ul>
         <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-700">View Full Schedule &amp; Seat Map</a>
-          &bull;
+          <a href="pages/passenger/flight-details.html?flightId=ET-700">Flight Details &amp; Seat Map</a>
+          <span aria-hidden="true">|</span>
           <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=LHR">Search All Dates</a>
         </footer>
       </article>
@@ -289,16 +291,18 @@
           <h3>Addis Ababa (ADD) &rarr; Dubai International (DXB)</h3>
           <p><strong>Route:</strong> ADD &ndash; DXB &bull; <strong>Frequency:</strong> <em>3 Flights Daily</em></p>
         </header>
-        <p>Frequent morning, afternoon, and evening flights connecting East Africa with the Middle East global hub.</p>
+        <figure>
+          <img src="assets/images/destinations/dubai-dxb.jpg" alt="Dubai skyline and Burj Khalifa illuminated along the canal at sunset" width="320" height="180">
+          <figcaption>Dubai International (DXB) &mdash; 3 Flights Daily</figcaption>
+        </figure>
         <ul>
-          <li><strong>Flight Numbers:</strong> ET-600, ET-602, EK-724</li>
-          <li><strong>Average Duration:</strong> 4 hours 15 minutes</li>
-          <li><strong>Aircraft:</strong> Airbus A350-900 / Boeing 777-300ER</li>
-          <li><strong>Economy Fares:</strong> From $390 USD (All taxes &amp; fees included)</li>
+          <li><strong>Flights:</strong> ET-600, ET-602, EK-724 &bull; Airbus A350-900 / Boeing 777</li>
+          <li><strong>Duration:</strong> 4h 15m Non-Stop</li>
+          <li><strong>Economy Fare:</strong> From $390 USD</li>
         </ul>
         <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-600">View Full Schedule &amp; Seat Map</a>
-          &bull;
+          <a href="pages/passenger/flight-details.html?flightId=ET-600">Flight Details &amp; Seat Map</a>
+          <span aria-hidden="true">|</span>
           <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=DXB">Search All Dates</a>
         </footer>
       </article>
@@ -309,16 +313,18 @@
           <h3>Addis Ababa (ADD) &rarr; New York JFK (JFK)</h3>
           <p><strong>Route:</strong> ADD &ndash; JFK &bull; <strong>Frequency:</strong> <em>4&times; Weekly Direct</em></p>
         </header>
-        <p>Transatlantic service connecting Addis Ababa with John F. Kennedy International Airport Terminal 4.</p>
+        <figure>
+          <img src="assets/images/destinations/newyork-jfk.jpg" alt="Aerial view of the Manhattan skyline flanked by the Hudson and East Rivers" width="320" height="180">
+          <figcaption>New York JFK (JFK) &mdash; 4x Weekly Direct</figcaption>
+        </figure>
         <ul>
-          <li><strong>Flight Number:</strong> ET-500</li>
-          <li><strong>Average Duration:</strong> 14 hours 20 minutes (Operational technical stop in Lom&eacute; LFW)</li>
-          <li><strong>Aircraft:</strong> Boeing 787-9 Dreamliner</li>
-          <li><strong>Economy Fares:</strong> From $840 USD (All taxes &amp; fees included)</li>
+          <li><strong>Flight:</strong> ET-500 &bull; Boeing 787-9 Dreamliner</li>
+          <li><strong>Duration:</strong> 14h 20m (via Lom&eacute; LFW)</li>
+          <li><strong>Economy Fare:</strong> From $840 USD</li>
         </ul>
         <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-500">View Full Schedule &amp; Seat Map</a>
-          &bull;
+          <a href="pages/passenger/flight-details.html?flightId=ET-500">Flight Details &amp; Seat Map</a>
+          <span aria-hidden="true">|</span>
           <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=JFK">Search All Dates</a>
         </footer>
       </article>
@@ -329,16 +335,18 @@
           <h3>Addis Ababa (ADD) &rarr; Nairobi Jomo Kenyatta (NBO)</h3>
           <p><strong>Route:</strong> ADD &ndash; NBO &bull; <strong>Frequency:</strong> <em>4 Flights Daily</em></p>
         </header>
-        <p>Regional East African corridor with seamless connections across the African continent.</p>
+        <figure>
+          <img src="assets/images/destinations/nairobi-nbo.svg" alt="Nairobi skyline and National Park acacia silhouette at sunset" width="320" height="180">
+          <figcaption>Nairobi Jomo Kenyatta (NBO) &mdash; 4 Flights Daily</figcaption>
+        </figure>
         <ul>
-          <li><strong>Flight Numbers:</strong> ET-302, ET-304, KQ-401</li>
-          <li><strong>Average Duration:</strong> 2 hours 10 minutes (Non-stop)</li>
-          <li><strong>Aircraft:</strong> Boeing 737-800 / Airbus A350</li>
-          <li><strong>Economy Fares:</strong> From $260 USD (All taxes &amp; fees included)</li>
+          <li><strong>Flights:</strong> ET-302, ET-304, KQ-401 &bull; Boeing 737-800 / Airbus A350</li>
+          <li><strong>Duration:</strong> 2h 10m Non-Stop</li>
+          <li><strong>Economy Fare:</strong> From $260 USD</li>
         </ul>
         <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-302">View Full Schedule &amp; Seat Map</a>
-          &bull;
+          <a href="pages/passenger/flight-details.html?flightId=ET-302">Flight Details &amp; Seat Map</a>
+          <span aria-hidden="true">|</span>
           <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=NBO">Search All Dates</a>
         </footer>
       </article>
