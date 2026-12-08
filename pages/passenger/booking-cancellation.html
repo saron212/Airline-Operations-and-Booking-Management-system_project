@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a booking cancellation and view refund details in the Airline Operations and Booking Management System.">
+  <title>Cancel a Booking | Airline Booking System</title>
+  <link rel="stylesheet" href="../../styles/components/forms.css">
+  <link rel="stylesheet" href="../../styles/components/modals.css">
+</head>
+<body class="booking-flow">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="../../index.html">Airline Booking System</a>
+      <nav class="site-nav" aria-label="Passenger portal">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="search-flights.html">Search Flights</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="booking-form.html">Book a Flight</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="bookings-list.html">My Bookings</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="booking-cancellation.html" aria-current="page">Cancel Booking</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="booking-main" id="main-content">
+    <header class="page-heading">
+      <h1 class="page-heading__title">Cancel a Booking</h1>
+      <p class="page-heading__text">Start a cancellation request for an existing booking. Cancellation processing and refund calculation will be handled by the booking controller in a later phase.</p>
+    </header>
+
+    <aside class="notice notice--warning" aria-labelledby="cancellation-demo-heading">
+      <h2 class="notice__title" id="cancellation-demo-heading">Demo cancellation only</h2>
+      <p class="notice__text">Use fictional booking details only. Submitting this form does not cancel a real airline booking or issue a payment.</p>
+    </aside>
+
+    <section class="panel" aria-labelledby="cancellation-booking-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="cancellation-booking-heading">Booking Summary</h2>
+        <p class="panel__hint">Loaded from the booking record selected for cancellation.</p>
+      </div>
+      <div class="placeholder" id="cancellation-booking-summary" data-cancellation-booking-summary>
+        <p class="placeholder__text">Booking reference, flight details, passenger names, and fare paid will be loaded here by JavaScript.</p>
+      </div>
+    </section>
+
+    <form class="cancellation-form" id="cancellation-form" action="bookings-list.html" method="post" aria-label="Cancellation request form">
+      <section class="panel" aria-labelledby="cancellation-details-heading">
+        <div class="panel__header">
+          <h2 class="panel__title" id="cancellation-details-heading">Cancellation Details</h2>
+          <p class="panel__hint">Enter the reference and passenger details associated with the demo booking.</p>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-field form-field--full">
+            <label class="form-field__label" for="cancellation-reference">Booking reference</label>
+            <input class="form-field__input" id="cancellation-reference" name="bookingReference" type="text" autocomplete="off" aria-describedby="cancellation-reference-help" required>
+            <p class="form-field__help" id="cancellation-reference-help">Enter the booking reference shown on the booking confirmation.</p>
+          </div>
+          <div class="form-field">
+            <label class="form-field__label" for="cancellation-last-name">Passenger last name</label>
+            <input class="form-field__input" id="cancellation-last-name" name="lastName" type="text" autocomplete="family-name" required>
+          </div>
+          <div class="form-field">
+            <label class="form-field__label" for="cancellation-reason">Reason for cancellation</label>
+            <select class="form-field__input" id="cancellation-reason" name="cancellationReason" required>
+              <option value="">Select a reason</option>
+              <option value="schedule-change">Schedule change</option>
+              <option value="medical">Medical or personal emergency</option>
+              <option value="travel-plans">Travel plans changed</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-field form-field--full">
+            <label class="form-field__label" for="cancellation-notes">Additional details (optional)</label>
+            <textarea class="form-field__input" id="cancellation-notes" name="cancellationNotes" rows="4"></textarea>
+          </div>
+        </div>
+
+        <fieldset class="field-group">
+          <legend class="field-group__legend">Cancellation Acknowledgement</legend>
+          <div class="form-check">
+            <input class="form-check__input" type="checkbox" id="refund-acknowledgement" name="refundAcknowledgement" required>
+            <label class="form-check__label" for="refund-acknowledgement">I understand that cancellation eligibility and any refund amount will be determined from the fare rules for this booking.</label>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="panel" aria-labelledby="refund-summary-heading">
+        <div class="panel__header">
+          <h2 class="panel__title" id="refund-summary-heading">Refund Summary</h2>
+        </div>
+        <div class="notice notice--warning" id="refund-summary" data-refund-summary>
+          <p class="notice__text">Refund eligibility, applicable fees, and the final refund amount will be calculated and displayed here after the booking is loaded.</p>
+        </div>
+        <dl class="summary-list">
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Amount paid</dt>
+            <dd class="summary-list__detail" data-refund-amount-paid>Loaded from booking data</dd>
+          </div>
+          <div class="summary-list__row">
+            <dt class="summary-list__term">Cancellation fee</dt>
+            <dd class="summary-list__detail" data-refund-cancellation-fee>Calculated from the fare rules for this booking</dd>
+          </div>
+          <div class="summary-list__row summary-list__row--total">
+            <dt class="summary-list__term">Estimated refund</dt>
+            <dd class="summary-list__detail" data-refund-total>Calculated after the booking details are loaded</dd>
+          </div>
+        </dl>
+        <p class="panel__note">No refund percentage or amount is assumed on this page. This request is a placeholder and does not cancel a real airline booking or issue a payment.</p>
+      </section>
+
+      <div class="form-actions">
+        <button class="button button--danger" type="submit">Submit Cancellation Request</button>
+        <a class="button button--secondary" href="bookings-list.html">Return to My Bookings</a>
+      </div>
+      <p class="form-note"><small>Form submission will be connected to the booking controller during the JavaScript phase.</small></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">Airline Booking System &mdash; Passenger Portal</p>
+  </footer>
+</body>
+</html>

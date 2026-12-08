@@ -1,0 +1,165 @@
+/* ==========================================================================
+   Reusable modal and dialog components
+   Self-contained styles prepared for the booking review and cancellation
+   confirmation dialogs that will be connected during the JavaScript phase.
+   ========================================================================== */
+
+.modal,
+.modal *,
+.modal *::before,
+.modal *::after,
+dialog.modal-dialog,
+dialog.modal-dialog *,
+dialog.modal-dialog *::before,
+dialog.modal-dialog *::after {
+  box-sizing: border-box;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(11, 42, 74, 0.72);
+}
+
+.modal--open,
+.modal:target {
+  display: grid;
+}
+
+.modal__dialog {
+  width: min(100%, 34rem);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: 1.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 1rem;
+  background: #ffffff;
+  color: #172b4d;
+  box-shadow: 0 24px 64px rgba(11, 42, 74, 0.28);
+}
+
+.modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.modal__title {
+  margin: 0;
+  color: #0b2a4a;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.modal__body {
+  color: #334155;
+}
+
+.modal__body p {
+  margin: 0 0 0.75rem;
+}
+
+.modal__body p:last-child {
+  margin-bottom: 0;
+}
+
+.modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.modal__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid #64748b;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b2a4a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.modal__close:hover {
+  border-color: #0b4f8a;
+  background: #f1f5f9;
+  color: #083b68;
+}
+
+.modal :focus-visible,
+dialog.modal-dialog :focus-visible {
+  outline: 3px solid #0b4f8a;
+  outline-offset: 3px;
+}
+
+dialog.modal-dialog {
+  width: min(calc(100% - 2rem), 34rem);
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 1rem;
+  background: #ffffff;
+  color: #172b4d;
+  box-shadow: 0 24px 64px rgba(11, 42, 74, 0.28);
+}
+
+dialog.modal-dialog:not([open]) {
+  display: none;
+}
+
+dialog.modal-dialog::backdrop {
+  background: rgba(11, 42, 74, 0.72);
+}
+
+dialog.modal-dialog .modal__dialog {
+  width: 100%;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+@media (min-width: 40rem) {
+  .modal {
+    padding: 1.5rem;
+  }
+
+  .modal__dialog {
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modal,
+  .modal *,
+  .modal *::before,
+  .modal *::after,
+  dialog.modal-dialog,
+  dialog.modal-dialog * {
+    transition-duration: 0.01ms;
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+  }
+}

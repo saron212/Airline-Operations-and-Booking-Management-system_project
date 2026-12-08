@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and search existing bookings in the Airline Operations and Booking Management System.">
+  <title>My Bookings | Airline Booking System</title>
+  <link rel="stylesheet" href="../../styles/components/forms.css">
+  <link rel="stylesheet" href="../../styles/components/modals.css">
+</head>
+<body class="booking-flow">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__brand" href="../../index.html">Airline Booking System</a>
+      <nav class="site-nav" aria-label="Passenger portal">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="search-flights.html">Search Flights</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="booking-form.html">Book a Flight</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--current" href="bookings-list.html" aria-current="page">My Bookings</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="booking-cancellation.html">Cancel Booking</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="booking-main" id="main-content">
+    <header class="page-heading">
+      <h1 class="page-heading__title">My Bookings</h1>
+      <p class="page-heading__text">Search and review existing bookings. Booking records will be loaded from storage by JavaScript.</p>
+    </header>
+
+    <aside class="notice notice--info" aria-labelledby="bookings-demo-heading">
+      <h2 class="notice__title" id="bookings-demo-heading">Demo data only</h2>
+      <p class="notice__text">Use fictional booking references and passenger names while testing this prototype.</p>
+    </aside>
+
+    <section class="panel" aria-labelledby="search-bookings-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="search-bookings-heading">Search Bookings</h2>
+        <p class="panel__hint">Search results will be filtered by JavaScript using the booking reference, last name, and status entered below.</p>
+      </div>
+      <form class="booking-search" role="search" action="bookings-list.html" method="get" aria-labelledby="search-bookings-heading">
+        <div class="form-grid form-grid--search">
+          <div class="form-field">
+            <label class="form-field__label" for="booking-reference-search">Booking reference</label>
+            <input class="form-field__input" id="booking-reference-search" name="bookingReference" type="text" autocomplete="off" placeholder="Enter a booking reference">
+          </div>
+          <div class="form-field">
+            <label class="form-field__label" for="last-name-search">Passenger last name</label>
+            <input class="form-field__input" id="last-name-search" name="lastName" type="text" autocomplete="family-name">
+          </div>
+          <div class="form-field">
+            <label class="form-field__label" for="status-filter">Booking status</label>
+            <select class="form-field__input" id="status-filter" name="status">
+              <option value="">All statuses</option>
+              <option value="confirmed">Confirmed</option>
+              <option value="cancelled">Cancelled</option>
+              <option value="completed">Completed</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="button button--primary" type="submit">Search Bookings</button>
+          <a class="button button--secondary" href="bookings-list.html">Clear Search</a>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel" aria-labelledby="booking-results-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="booking-results-heading">Booking Results</h2>
+        <p class="results-status" id="booking-results-status" aria-live="polite">Booking results will be loaded here.</p>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Booking results table">
+        <table class="data-table">
+          <caption class="data-table__caption">Bookings matching the search criteria</caption>
+          <thead>
+            <tr>
+              <th scope="col">Booking reference</th>
+              <th scope="col">Flight</th>
+              <th scope="col">Route</th>
+              <th scope="col">Departure</th>
+              <th scope="col">Passengers</th>
+              <th scope="col">Status</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="bookings-results" data-bookings-results>
+            <tr>
+              <td class="data-table__empty" colspan="7">Booking records and action links will be loaded here by JavaScript.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="panel__note">Each loaded booking will include links to view its confirmation or start a cancellation request.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="booking-actions-heading">
+      <div class="panel__header">
+        <h2 class="panel__title" id="booking-actions-heading">Manage a Booking</h2>
+        <p class="panel__hint">Select a booking from the results above to view its confirmation or begin a cancellation request.</p>
+      </div>
+      <nav aria-label="Booking management">
+        <ul class="action-list">
+          <li class="action-list__item"><a class="action-list__link" href="booking-confirmation.html">View Selected Booking Confirmation</a></li>
+          <li class="action-list__item"><a class="action-list__link" href="booking-cancellation.html">Cancel Selected Booking</a></li>
+          <li class="action-list__item"><a class="action-list__link" href="booking-form.html">Book Another Flight</a></li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">Airline Booking System &mdash; Passenger Portal</p>
+  </footer>
+</body>
+</html>
