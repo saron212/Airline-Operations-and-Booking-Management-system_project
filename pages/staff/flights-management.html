@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage flight schedules, aircraft assignments, and operational status for SkyPulse Airlines.">
+  <meta name="author" content="AASTU Software Engineering Team">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Flight Management | SkyPulse Airlines Staff Portal</title>
+</head>
+<body>
+
+  <!-- Skip Navigation -->
+  <nav aria-label="Skip links" class="skip-navigation">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+  </nav>
+
+  <!-- Header -->
+  <header id="header" role="banner">
+    <div class="header-brand">
+      <a href="../../index.html"><strong>SkyPulse</strong> Airlines</a>
+      <p>Flight Management System</p>
+    </div>
+    <nav id="staff-navigation" role="navigation" aria-label="Staff Navigation">
+      <ul role="menubar">
+        <li role="none"><a href="dashboard.html" role="menuitem">Dashboard</a></li>
+        <li role="none"><a href="flights-management.html" role="menuitem" aria-current="page">Flights</a></li>
+        <li role="none"><a href="crew-management.html" role="menuitem">Crew</a></li>
+        <li role="none"><a href="schedule-view.html" role="menuitem">Schedule</a></li>
+        <li role="none"><a href="reports-analytics.html" role="menuitem">Reports</a></li>
+        <li role="none"><a href="login.html" role="menuitem">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" role="main">
+    <h1>Flight Management</h1>
+    <p>View, edit, and manage flight schedules and operational details.</p>
+    
+    <section aria-labelledby="flight-search">
+      <h2 id="flight-search">Search Flights</h2>
+      <form action="flights-management.html" method="GET">
+        <fieldset>
+          <legend>Filter Flights</legend>
+          
+          <div>
+            <label for="flight-number">Flight Number:</label>
+            <input type="text" id="flight-number" name="flightNumber" placeholder="e.g. ET-700">
+          </div>
+          
+          <div>
+            <label for="flight-date">Date:</label>
+            <input type="date" id="flight-date" name="date" value="2026-12-08">
+          </div>
+          
+          <div>
+            <label for="flight-status">Status:</label>
+            <select id="flight-status" name="status">
+              <option value="">All Flights</option>
+              <option value="scheduled">Scheduled</option>
+              <option value="boarding">Boarding</option>
+              <option value="departed">Departed</option>
+              <option value="arrived">Arrived</option>
+              <option value="delayed">Delayed</option>
+              <option value="cancelled">Cancelled</option>
+            </select>
+          </div>
+          
+          <button type="submit">Search</button>
+        </fieldset>
+      </form>
+    </section>
+    
+    <section aria-labelledby="flights-list">
+      <h2 id="flights-list">Today's Flights</h2>
+      
+      <table>
+        <caption>Flight Operations List - December 8, 2026</caption>
+        <thead>
+          <tr>
+            <th scope="col">Flight</th>
+            <th scope="col">Route</th>
+            <th scope="col"><abbr title="Scheduled Time of Departure">STD</abbr></th>
+            <th scope="col"><abbr title="Scheduled Time of Arrival">STA</abbr></th>
+            <th scope="col">Aircraft</th>
+            <th scope="col">Status</th>
+            <th scope="col">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">ET-700</th>
+            <td>ADD &rarr; LHR</td>
+            <td><time datetime="2026-12-08T08:30:00+03:00">08:30</time></td>
+            <td><time datetime="2026-12-08T13:15:00Z">13:15</time></td>
+            <td>Boeing 787-9</td>
+            <td>Scheduled</td>
+            <td><a href="#edit-flight">Edit</a> | <a href="#view-details">Details</a></td>
+          </tr>
+          <tr>
+            <th scope="row">ET-710</th>
+            <td>ADD &rarr; LHR</td>
+            <td><time datetime="2026-12-08T23:45:00+03:00">23:45</time></td>
+            <td><time datetime="2026-12-09T04:15:00Z">04:15</time></td>
+            <td>Airbus A350-900</td>
+            <td>Scheduled</td>
+            <td><a href="#edit-flight">Edit</a> | <a href="#view-details">Details</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    
+    <section aria-labelledby="add-flight">
+      <h2 id="add-flight">Add New Flight</h2>
+      <p><a href="#new-flight-form">Create New Flight Entry</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" role="contentinfo">
+    <p><small>&copy; 2026 SkyPulse Airlines | Staff Portal</small></p>
+  </footer>
+
+</body>
+</html>
