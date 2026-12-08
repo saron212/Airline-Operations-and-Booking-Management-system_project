@@ -3,55 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Search and compare commercial flights, flexible dates, stops, airlines, and transparent fares on SkyPulse Airlines.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Search Flights &amp; Compare Fares | SkyPulse Airlines">
-  <meta property="og:description" content="Compare commercial flights, filter by stops or budget, and book transparent fares with SkyPulse Airlines.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <meta name="description" content="Search and compare commercial flights worldwide with transparent fares, seat availability, aircraft specifications, and flexible departure dates.">
+  <meta name="author" content="Abraham Amogne - AASTU Software Engineering">
+  <meta name="keywords" content="flight search, compare fares, flight booking, airline tickets, international flights">
+  <meta name="revised" content="December 8, 2026">
   <title>Search Flights &amp; Compare Fares | SkyPulse Airlines</title>
 </head>
 <body>
-  <header class="site-header" role="banner">
-    <div class="container site-header__inner">
-      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines
+
+  <!-- Skip Navigation Links for Accessibility -->
+  <nav aria-label="Skip links">
+    <a href="#main-content">Skip to search results</a>
+    <a href="#search-query-form">Skip to search modification</a>
+    <a href="#filter-form">Skip to filter controls</a>
+  </nav>
+
+  <!-- Site Header and Primary Navigation -->
+  <header role="banner">
+    <!-- Brand Identity -->
+    <div class="header-brand">
+      <a href="../../index.html" aria-label="SkyPulse Airlines Homepage">
+        <strong>SkyPulse</strong> Airlines &amp; Operations
       </a>
 
-      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
-        <a class="site-nav__link" href="../../index.html">Home</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link site-nav__link--current" href="search-flights.html" aria-current="page">Search Flights</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="check-in.html">Online Check-In</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="bookings-list.html">My Bookings</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="contact.html">Contact Support</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
-      </nav>
-    </div>
+    <!-- Main Navigation Menu -->
+    <nav role="navigation" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="search-flights.html" aria-current="page">Search Flights</a></li>
+        <li><a href="check-in.html">Online Check-In</a></li>
+        <li><a href="flight-status.html">Flight Status</a></li>
+        <li><a href="bookings-list.html">My Bookings</a></li>
+        <li><a href="contact.html">Support &amp; Contact</a></li>
+        <li><a href="../staff/login.html">Staff Operations Portal</a></li>
+      </ul>
+    </nav>
   </header>
 
+  <!-- Breadcrumb Navigation -->
+  <nav aria-label="Breadcrumb">
+    <ol>
+      <li><a href="../../index.html">Home</a> &gt; </li>
+      <li><a href="search-flights.html" aria-current="location">Search Flights</a></li>
+    </ol>
+  </nav>
+
+  <!-- Main Page Content -->
   <main id="main-content" role="main">
     <nav aria-label="Breadcrumb">
       <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="search-flights.html" aria-current="location">Search Flights</a></p>
     </nav>
 
+    <!-- Flight Search Form Section -->
     <section aria-labelledby="search-criteria-heading">
       <header>
-        <h1 id="search-criteria-heading">Search Flights &amp; Compare Fares</h1>
-        <p>Adjust route, travel dates, or cabin class to compare available departures.</p>
+        <h1 id="search-criteria-heading">Search Flights &amp; Compare Available Fares</h1>
+        <p>Modify route, travel dates, or passenger count to update <em>live schedule availability</em>.</p>
       </header>
 
+      <!-- Search Query Form -->
       <form id="search-query-form" action="search-flights.html" method="GET" role="search">
         <fieldset>
           <legend>Trip Type</legend>
@@ -128,14 +138,68 @@
         </div>
       </form>
 
-      <p role="status" aria-live="polite">
-        Showing <strong>5 flights</strong> for <strong>Addis Ababa (ADD) &rarr; London Heathrow (LHR)</strong> &bull;
-        Departure: <strong>Nov 20, 2026</strong> &bull; <strong>1 Passenger (Economy)</strong>
-      </p>
+    <!-- Search Route Summary with Live Status -->
+    <section aria-labelledby="query-feedback-heading">
+      <h2 id="query-feedback-heading">Search Route Summary</h2>
+      
+      <div role="status" aria-live="polite">
+        <p>
+          Showing <strong>5 available flights</strong> for: 
+          <strong>Addis Ababa Bole (<abbr title="Addis Ababa Bole International">ADD</abbr>)</strong> &rarr; <strong>London Heathrow (<abbr title="London Heathrow Airport">LHR</abbr>)</strong> &bull; 
+          Departure: <strong>Friday, Nov 20, 2026</strong> &bull; 
+          Travelers: <strong>1 Passenger (Economy)</strong>
+        </p>
+      </div>
     </section>
 
+    <!-- Filter Categories Overview with Nested Lists -->
+    <section aria-labelledby="filter-categories-heading">
+      <h2 id="filter-categories-heading">Available Filter Categories</h2>
+      <p>Refine your search results using the following filter options:</p>
+      
+      <!-- Nested list structure demonstrating Chapter 2 concept -->
+      <ul>
+        <li>
+          <strong>Flight Characteristics</strong>
+          <ul>
+            <li>Non-Stop Direct Flights</li>
+            <li>1-Stop Connection Flights</li>
+            <li>2+ Multiple Connection Flights</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Operating Airlines</strong>
+          <ul>
+            <li>Ethiopian Airlines (Star Alliance)</li>
+            <li>Emirates (Skytrax 5-Star Rated)</li>
+            <li>Lufthansa (Star Alliance Partner)</li>
+            <li>Qatar Airways (Oneworld Alliance)</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Departure Time Windows from <abbr title="Addis Ababa Bole International">ADD</abbr></strong>
+          <ul>
+            <li>Morning Departures (06:00 &ndash; 11:59)</li>
+            <li>Afternoon Departures (12:00 &ndash; 17:59)</li>
+            <li>Evening Departures (18:00 &ndash; 23:59)</li>
+            <li>Night / Red-Eye Departures (00:00 &ndash; 05:59)</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Aircraft Fleet Types</strong>
+          <ul>
+            <li>Boeing 787-9 Dreamliner (Modern composite aircraft)</li>
+            <li>Airbus A350-900 XWB (Extra Wide Body)</li>
+            <li>Boeing 777-300ER (Extended Range)</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Flexible Dates Section -->
     <section aria-labelledby="flexible-dates-heading">
-      <h2 id="flexible-dates-heading">Flexible Dates (&plusmn;3 Days)</h2>
+      <h2 id="flexible-dates-heading">Flexible Dates Fare Calendar (&plusmn;3&nbsp;Days)</h2>
+      <p>Compare lowest economy fares across adjacent travel dates for the <abbr title="Addis Ababa">ADD</abbr> &rarr; <abbr title="London Heathrow">LHR</abbr> route.</p>
 
       <table>
         <caption>Lowest Economy Fares for ADD &rarr; LHR</caption>
@@ -164,6 +228,7 @@
       </table>
     </section>
 
+    <!-- Filter Options Sidebar -->
     <aside aria-labelledby="filter-heading">
       <h2 id="filter-heading">Filter Results</h2>
 
@@ -281,6 +346,7 @@
       </form>
     </aside>
 
+    <!-- Available Flights Results List -->
     <section aria-labelledby="results-list-heading">
       <header>
         <h2 id="results-list-heading">Available Flights</h2>
@@ -297,10 +363,14 @@
         </form>
       </header>
 
+      <!-- Flight ET-700 Details -->
       <article aria-labelledby="flight-et700-title">
         <header>
           <h3 id="flight-et700-title">Ethiopian Airlines &mdash; Flight ET-700</h3>
-          <p><strong>Aircraft:</strong> Boeing 787-9 Dreamliner &bull; <mark>Best Direct Option</mark></p>
+          <p>
+            <span><strong>Aircraft:</strong> Boeing 787-9 Dreamliner</span> | 
+            <span><mark><em>Recommended</em> / Best Direct Option</mark></span>
+          </p>
         </header>
         <ul>
           <li><strong>Schedule:</strong> <time datetime="2026-11-20T08:30:00+03:00">08:30 EAT</time> ADD (T2) &rarr; <time datetime="2026-11-20T13:15:00Z">13:15 GMT</time> LHR (T2)</li>
@@ -310,9 +380,9 @@
         <footer>
           <p><strong>Fare: $580 USD</strong> &bull; <mark>4 seats left</mark></p>
           <p>
-            <a href="flight-details.html?flightId=ET-700">Flight Details &amp; Seat Map</a>
-            <span aria-hidden="true">|</span>
-            <a href="booking-form.html?flightId=ET-700"><strong>Select &amp; Book &rarr;</strong></a>
+            <strong>Fare: $580 <abbr title="United States Dollar">USD</abbr></strong> per passenger (Taxes &amp; airport fees included)
+            <br>
+            <mark><strong>Only 4 seats remaining</strong> at this <em>promotional fare</em>!</mark>
           </p>
         </footer>
       </article>
@@ -418,27 +488,59 @@
 
   </main>
 
-  <footer class="site-footer" role="contentinfo">
-    <hr>
-    <nav aria-label="Footer Passenger Navigation">
-      <strong>Passenger Services:</strong>
-      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
-      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
-      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
-      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
-      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
-      <a href="../staff/login.html">Staff Portal</a>
-    </nav>
-    <nav aria-label="Footer Legal Navigation">
-      <strong>Legal &amp; Travel Policies:</strong>
-      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
-    </nav>
-    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
+  <!-- Site Footer with Company Information -->
+  <footer role="contentinfo">
+    <div>
+      <!-- Company Information Section -->
+      <section aria-labelledby="footer-summary-heading">
+        <h3 id="footer-summary-heading">SkyPulse Airlines &amp; Operations</h3>
+        <p>Providing seamless passenger booking, transparent fare comparison, and worldwide flight schedule tracking across our global partner network.</p>
+        <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved.</small></p>
+      </section>
+
+      <!-- Contact Information -->
+      <section aria-labelledby="footer-contact-heading">
+        <h3 id="footer-contact-heading">Contact Us</h3>
+        <address>
+          <strong>Reservations &amp; Support:</strong><br>
+          Email: <a href="mailto:support@skypulse.com">support&#64;skypulse.com</a><br>
+          Phone: <a href="tel:+251115176000">+251-11-517-6000</a>
+        </address>
+      </section>
+
+      <!-- Passenger Services Links -->
+      <section aria-labelledby="footer-quicklinks-heading">
+        <h3 id="footer-quicklinks-heading">Passenger Services</h3>
+        <nav aria-label="Footer Navigation">
+          <ul>
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="search-flights.html">Search Flights &amp; Fares</a></li>
+            <li><a href="check-in.html">Online Check-In</a></li>
+            <li><a href="flight-status.html">Live Flight Status</a></li>
+            <li><a href="bookings-list.html">Manage Reservations</a></li>
+            <li><a href="contact.html">Customer Support &amp; FAQs</a></li>
+            <li><a href="../staff/login.html">Staff Operations Portal</a></li>
+          </ul>
+        </nav>
+      </section>
+
+      <section aria-labelledby="footer-legal-heading">
+        <h3 id="footer-legal-heading">Legal &amp; Travel Policies</h3>
+        <nav aria-label="Footer Legal Navigation">
+          <ul>
+            <li><a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a></li>
+            <li><a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a></li>
+            <li><a href="contact.html#privacy-policy">Privacy Notice &amp; Data Security</a></li>
+            <li><a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a></li>
+            <li><a href="contact.html#travel-advisories">International Visa &amp; Health Entry Requirements</a></li>
+          </ul>
+        </nav>
+      </section>
+    </div>
+
+    <div>
+      <p><small>International Air Transport Association (IATA) Accredited System &bull; Compliant with W3C Semantic HTML5 &amp; WCAG 2.1 AA Accessibility Standards.</small></p>
+    </div>
   </footer>
 
 </body>
