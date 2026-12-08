@@ -4,17 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Search and compare commercial flights worldwide with transparent fares, seat availability, aircraft specifications, and flexible departure dates.">
+  <meta name="author" content="Abraham Amogne - AASTU Software Engineering">
+  <meta name="keywords" content="flight search, compare fares, flight booking, airline tickets, international flights">
+  <meta name="revised" content="December 8, 2026">
   <title>Search Flights &amp; Compare Fares | SkyPulse Airlines</title>
 </head>
 <body>
 
+  <!-- Skip Navigation Links for Accessibility -->
   <nav aria-label="Skip links">
     <a href="#main-content">Skip to search results</a>
     <a href="#search-query-form">Skip to search modification</a>
     <a href="#filter-form">Skip to filter controls</a>
   </nav>
 
+  <!-- Site Header and Primary Navigation -->
   <header role="banner">
+    <!-- Brand Identity -->
     <div class="header-brand">
       <a href="../../index.html" aria-label="SkyPulse Airlines Homepage">
         <strong>SkyPulse</strong> Airlines &amp; Operations
@@ -22,6 +28,7 @@
       <p>Passenger Booking Portal &mdash; Flight Search Engine</p>
     </div>
 
+    <!-- Main Navigation Menu -->
     <nav role="navigation" aria-label="Primary Navigation">
       <ul>
         <li><a href="../../index.html">Home</a></li>
@@ -35,6 +42,7 @@
     </nav>
   </header>
 
+  <!-- Breadcrumb Navigation -->
   <nav aria-label="Breadcrumb">
     <ol>
       <li><a href="../../index.html">Home</a> &gt; </li>
@@ -42,14 +50,17 @@
     </ol>
   </nav>
 
+  <!-- Main Page Content -->
   <main id="main-content" role="main">
 
+    <!-- Flight Search Form Section -->
     <section aria-labelledby="search-criteria-heading">
       <header>
         <h1 id="search-criteria-heading">Search Flights &amp; Compare Available Fares</h1>
-        <p>Modify route, travel dates, or passenger count to update live schedule availability.</p>
+        <p>Modify route, travel dates, or passenger count to update <em>live schedule availability</em>.</p>
       </header>
 
+      <!-- Search Query Form -->
       <form id="search-query-form" action="search-flights.html" method="GET" role="search">
         
         <fieldset>
@@ -135,22 +146,68 @@
       </form>
     </section>
 
+    <!-- Search Route Summary with Live Status -->
     <section aria-labelledby="query-feedback-heading">
       <h2 id="query-feedback-heading">Search Route Summary</h2>
       
       <div role="status" aria-live="polite">
         <p>
           Showing <strong>5 available flights</strong> for: 
-          <strong>Addis Ababa Bole (ADD)</strong> &rarr; <strong>London Heathrow (LHR)</strong> &bull; 
+          <strong>Addis Ababa Bole (<abbr title="Addis Ababa Bole International">ADD</abbr>)</strong> &rarr; <strong>London Heathrow (<abbr title="London Heathrow Airport">LHR</abbr>)</strong> &bull; 
           Departure: <strong>Friday, Nov 20, 2026</strong> &bull; 
           Travelers: <strong>1 Passenger (Economy)</strong>
         </p>
       </div>
     </section>
 
+    <!-- Filter Categories Overview with Nested Lists -->
+    <section aria-labelledby="filter-categories-heading">
+      <h2 id="filter-categories-heading">Available Filter Categories</h2>
+      <p>Refine your search results using the following filter options:</p>
+      
+      <!-- Nested list structure demonstrating Chapter 2 concept -->
+      <ul>
+        <li>
+          <strong>Flight Characteristics</strong>
+          <ul>
+            <li>Non-Stop Direct Flights</li>
+            <li>1-Stop Connection Flights</li>
+            <li>2+ Multiple Connection Flights</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Operating Airlines</strong>
+          <ul>
+            <li>Ethiopian Airlines (Star Alliance)</li>
+            <li>Emirates (Skytrax 5-Star Rated)</li>
+            <li>Lufthansa (Star Alliance Partner)</li>
+            <li>Qatar Airways (Oneworld Alliance)</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Departure Time Windows from <abbr title="Addis Ababa Bole International">ADD</abbr></strong>
+          <ul>
+            <li>Morning Departures (06:00 &ndash; 11:59)</li>
+            <li>Afternoon Departures (12:00 &ndash; 17:59)</li>
+            <li>Evening Departures (18:00 &ndash; 23:59)</li>
+            <li>Night / Red-Eye Departures (00:00 &ndash; 05:59)</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Aircraft Fleet Types</strong>
+          <ul>
+            <li>Boeing 787-9 Dreamliner (Modern composite aircraft)</li>
+            <li>Airbus A350-900 XWB (Extra Wide Body)</li>
+            <li>Boeing 777-300ER (Extended Range)</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Flexible Dates Section -->
     <section aria-labelledby="flexible-dates-heading">
-      <h2 id="flexible-dates-heading">Flexible Dates Fare Calendar (&plusmn;3 Days)</h2>
-      <p>Compare lowest economy fares across adjacent travel dates for the ADD &rarr; LHR route.</p>
+      <h2 id="flexible-dates-heading">Flexible Dates Fare Calendar (&plusmn;3&nbsp;Days)</h2>
+      <p>Compare lowest economy fares across adjacent travel dates for the <abbr title="Addis Ababa">ADD</abbr> &rarr; <abbr title="London Heathrow">LHR</abbr> route.</p>
 
       <table>
         <caption>Lowest Available Fares for Selected Departure Dates</caption>
@@ -206,6 +263,7 @@
       </table>
     </section>
 
+    <!-- Filter Options Sidebar -->
     <aside aria-labelledby="filter-heading">
       <h2 id="filter-heading">Filter Search Results</h2>
       
@@ -312,6 +370,7 @@
       </form>
     </aside>
 
+    <!-- Available Flights Results List -->
     <section aria-labelledby="results-list-heading">
       <header>
         <h2 id="results-list-heading">Available Flights (5 options found)</h2>
@@ -328,12 +387,13 @@
         </form>
       </header>
 
+      <!-- Flight ET-700 Details -->
       <article aria-labelledby="flight-et700-title">
         <header>
           <h3 id="flight-et700-title">Ethiopian Airlines &mdash; Flight ET-700</h3>
           <p>
             <span><strong>Aircraft:</strong> Boeing 787-9 Dreamliner</span> | 
-            <span><mark>Recommended / Best Direct Option</mark></span>
+            <span><mark><em>Recommended</em> / Best Direct Option</mark></span>
           </p>
         </header>
 
@@ -386,9 +446,9 @@
 
         <footer>
           <p>
-            <strong>Fare: $580 USD</strong> per passenger (Taxes &amp; airport fees included)
+            <strong>Fare: $580 <abbr title="United States Dollar">USD</abbr></strong> per passenger (Taxes &amp; airport fees included)
             <br>
-            <mark><strong>Only 4 seats remaining</strong> at this promotional fare!</mark>
+            <mark><strong>Only 4 seats remaining</strong> at this <em>promotional fare</em>!</mark>
           </p>
           <div>
             <a href="flight-details.html?flightId=ET-700">View Full Flight Details &amp; Seat Map</a>
@@ -699,14 +759,27 @@
 
   </main>
 
+  <!-- Site Footer with Company Information -->
   <footer role="contentinfo">
     <div>
+      <!-- Company Information Section -->
       <section aria-labelledby="footer-summary-heading">
         <h3 id="footer-summary-heading">SkyPulse Airlines &amp; Operations</h3>
         <p>Providing seamless passenger booking, transparent fare comparison, and worldwide flight schedule tracking across our global partner network.</p>
         <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved.</small></p>
       </section>
 
+      <!-- Contact Information -->
+      <section aria-labelledby="footer-contact-heading">
+        <h3 id="footer-contact-heading">Contact Us</h3>
+        <address>
+          <strong>Reservations &amp; Support:</strong><br>
+          Email: <a href="mailto:support@skypulse.com">support&#64;skypulse.com</a><br>
+          Phone: <a href="tel:+251115176000">+251-11-517-6000</a>
+        </address>
+      </section>
+
+      <!-- Passenger Services Links -->
       <section aria-labelledby="footer-quicklinks-heading">
         <h3 id="footer-quicklinks-heading">Passenger Services</h3>
         <nav aria-label="Footer Navigation">

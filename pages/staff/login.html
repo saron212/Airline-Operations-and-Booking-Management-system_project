@@ -1,100 +1,148 @@
-
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Airline Operations Staff Login Portal">
-    <title>Staff Login | Airline Operations System</title>
+  <!-- Character Encoding -->
+  <meta charset="UTF-8">
+  
+  <!-- Viewport for Responsive Design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary Meta Tags -->
+  <meta name="description" content="Staff login portal for SkyPulse Airlines operations management system. Access flight operations, crew management, and reporting tools.">
+  <meta name="author" content="AASTU Software Engineering Team">
+  <meta name="robots" content="noindex, nofollow">
+  
+  <!-- Page Title -->
+  <title>Staff Login | SkyPulse Airlines Operations</title>
 </head>
-
 <body>
 
-    <header>
-        <h1>Airline Operations System</h1>
-        <p>Staff Portal</p>
-    </header>
+  <!-- Skip Navigation -->
+  <nav aria-label="Skip links" class="skip-navigation">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a href="#login-form" class="skip-link">Skip to login form</a>
+  </nav>
 
-    <main>
-        <section aria-labelledby="login-heading">
+  <!-- Site Header -->
+  <header id="header" role="banner">
+    <div class="header-brand">
+      <a href="../../index.html" aria-label="Return to Homepage">
+        <strong>SkyPulse</strong> Airlines &amp; Operations
+      </a>
+      <p>Staff Operations Portal</p>
+    </div>
+  </header>
 
-            <h2 id="login-heading">Welcome Back</h2>
-            <p>Sign in to access the Airline Operations Management System.</p>
+  <!-- Main Content -->
+  <main id="main-content" role="main">
 
-            <form id="staff-login-form" action="login.html" method="post">
+    <!-- Login Section -->
+    <section aria-labelledby="login-heading">
+      <header>
+        <h1 id="login-heading">Staff Login</h1>
+        <p>Access the operations management system with your staff credentials.</p>
+      </header>
 
-                <div>
-                    <label for="email">Email Address</label>
-                    <input
-                        type="email"
-                        id="email"
-                        name="email"
-                        placeholder="Enter your staff email"
-                        pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}"
-                        maxlength="254"
-                        autocomplete="username"
-                        autocapitalize="none"
-                        spellcheck="false"
-                        aria-describedby="email-help"
-                        title="Enter a staff email address, such as name@example.com."
-                        required
-                    >
-                    <p id="email-help">Enter your staff email address, for example name@example.com.</p>
-                </div>
+      <!-- Login Form -->
+      <form id="login-form" action="/api/auth/login" method="POST" autocomplete="on">
+        <fieldset>
+          <legend>Staff Credentials</legend>
+          
+          <div>
+            <label for="staff-email">Email Address or Staff ID: <abbr title="Required" aria-label="Required">*</abbr></label>
+            <input type="text" 
+                   id="staff-email" 
+                   name="email" 
+                   required 
+                   autocomplete="username"
+                   aria-required="true"
+                   placeholder="staff@skypulse.com or Staff ID">
+          </div>
+          
+          <div>
+            <label for="staff-password">Password: <abbr title="Required" aria-label="Required">*</abbr></label>
+            <input type="password" 
+                   id="staff-password" 
+                   name="password" 
+                   required 
+                   autocomplete="current-password"
+                   aria-required="true"
+                   minlength="8">
+          </div>
+          
+          <div>
+            <label for="remember-me">
+              <input type="checkbox" 
+                     id="remember-me" 
+                     name="rememberMe" 
+                     value="true">
+              Remember me on this device
+            </label>
+          </div>
+        </fieldset>
+        
+        <div>
+          <button type="submit">Sign In</button>
+        </div>
+        
+        <div>
+          <p><a href="/auth/forgot-password">Forgot your password?</a></p>
+          <p><a href="/auth/unlock-account">Unlock account</a></p>
+        </div>
+      </form>
 
-                <div>
-                    <label for="password">Password</label>
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        minlength="8"
-                        pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&amp;])[A-Za-z\d@$!%*?&amp;]{8,}"
-                        placeholder="Enter your password"
-                        autocomplete="current-password"
-                        aria-describedby="password-help"
-                        title="Use at least 8 characters with uppercase and lowercase letters, a number, and one of @ $ ! % * ? &amp;. Use only letters, numbers, and these symbols."
-                        required
-                    >
-                    <p id="password-help">Use at least 8 characters, including an uppercase letter, a lowercase letter, a number, and one of @ $ ! % * ? &amp;. Use only letters, numbers, and these symbols.</p>
+      <!-- Security Notice -->
+      <aside aria-labelledby="security-notice">
+        <h2 id="security-notice">Security Notice</h2>
+        <p><strong>Warning:</strong> This system is for authorized SkyPulse Airlines staff only. Unauthorized access attempts are monitored and logged.</p>
+        <ul>
+          <li>Use your assigned staff credentials only</li>
+          <li>Do not share your password</li>
+          <li>Report suspicious activity to <abbr title="Information Technology">IT</abbr> Security</li>
+          <li>Log out when finished</li>
+        </ul>
+      </aside>
+    </section>
 
-                    <button type="button" id="toggle-password">
-                        Show Password
-                    </button>
-                </div>
+    <!-- Staff Resources -->
+    <section aria-labelledby="staff-resources">
+      <h2 id="staff-resources">Staff Resources</h2>
+      
+      <article>
+        <h3>Need Help?</h3>
+        <dl>
+          <dt><abbr title="Information Technology">IT</abbr> Support</dt>
+          <dd>Extension: 2500 | Email: <a href="mailto:itsupport@skypulse.com">itsupport&#64;skypulse.com</a></dd>
+          
+          <dt>Human Resources</dt>
+          <dd>Extension: 2100 | Email: <a href="mailto:hr@skypulse.com">hr&#64;skypulse.com</a></dd>
+          
+          <dt>Operations Control Center</dt>
+          <dd>Extension: 2800 | Available 24/7</dd>
+        </dl>
+      </article>
+      
+      <article>
+        <h3>System Access</h3>
+        <p>After logging in, you will have access to:</p>
+        <ul>
+          <li><a href="dashboard.html">Operations Dashboard</a></li>
+          <li><a href="flights-management.html">Flight Management</a></li>
+          <li><a href="crew-management.html">Crew Management</a></li>
+          <li><a href="schedule-view.html">Schedule View</a></li>
+          <li><a href="reports-analytics.html">Reports &amp; Analytics</a></li>
+        </ul>
+      </article>
+    </section>
 
-                <div>
-                    <input
-                        type="checkbox"
-                        id="remember-me"
-                        name="remember-me"
-                    >
-                    <label for="remember-me">Remember me</label>
-                </div>
+  </main>
 
-                <div>
-                    <a href="#">Forgot Password?</a>
-                </div>
-
-                <div
-                    id="login-error"
-                    role="alert"
-                    aria-live="polite"
-                    hidden
-                ></div>
-
-                <button type="submit">Sign In</button>
-
-            </form>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Airline Operations System. All rights reserved.</p>
-    </footer>
+  <!-- Footer -->
+  <footer id="footer" role="contentinfo">
+    <div>
+      <p><small>&copy; 2026 SkyPulse Airlines, Inc. | Staff Portal | <a href="../../index.html">Public Website</a></small></p>
+    </div>
+  </footer>
 
 </body>
 </html>
-
-

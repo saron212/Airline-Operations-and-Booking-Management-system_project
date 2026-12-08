@@ -1,28 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
   <meta name="description" content="SkyPulse Airlines - Search commercial flight schedules, reserve tickets with real-time seat tracking, manage digital check-in, and access flight operations.">
+  <meta name="author" content="Abraham Amogne - AASTU Software Engineering">
+  <meta name="keywords" content="airline booking, flight search, Ethiopian Airlines, international flights, Addis Ababa flights, commercial aviation">
+  <meta name="revised" content="December 8, 2026">
+  <meta name="application-name" content="SkyPulse Airlines Booking System">
+  <meta name="generator" content="Hand-coded HTML5">
+  <meta name="theme-color" content="#003366">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.skypulseairlines.com/">
+  <meta property="og:title" content="SkyPulse Airlines - International Flight Booking">
+  <meta property="og:description" content="Book commercial flights worldwide with transparent fares, real-time seat tracking, and seamless digital check-in.">
+  <meta property="og:image" content="https://www.skypulseairlines.com/assets/images/logos/og-image.jpg">
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.skypulseairlines.com/">
+  <meta property="twitter:title" content="SkyPulse Airlines - International Flight Booking">
+  <meta property="twitter:description" content="Book commercial flights worldwide with transparent fares and real-time tracking.">
+  <meta property="twitter:image" content="https://www.skypulseairlines.com/assets/images/logos/twitter-card.jpg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/images/logos/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/logos/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/logos/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/logos/apple-touch-icon.png">
+  
+  <link rel="canonical" href="https://www.skypulseairlines.com/">
+  <meta name="robots" content="index, follow">
+  
   <title>SkyPulse Airlines &amp; Operations Management System | Home</title>
 </head>
 <body>
 
-  <nav aria-label="Skip links">
-    <a href="#main-content">Skip to main content</a>
-    <a href="#flight-search-form">Skip to flight search</a>
+  <nav aria-label="Skip links" class="skip-navigation">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a href="#flight-search-form" class="skip-link">Skip to flight search</a>
+    <a href="#footer" class="skip-link">Skip to footer</a>
   </nav>
 
-  <header role="banner">
+  <header id="header" role="banner">
     <div class="header-brand">
-      <a href="index.html" aria-label="SkyPulse Airlines Homepage">
-        <strong>SkyPulse</strong> Airlines &amp; Operations
+      <a href="index.html" aria-label="SkyPulse Airlines Homepage - Return to main page">
+        <span class="logo-text"><strong>SkyPulse</strong> Airlines &amp; Operations</span>
       </a>
-      <p>Global Commercial Aviation &amp; Flight Operations Network</p>
+      <p class="header-tagline">Global Commercial Aviation &amp; Flight Operations Network</p>
     </div>
 
-    <nav role="navigation" aria-label="Primary Navigation">
-      <ul>
+    <nav id="primary-navigation" role="navigation" aria-label="Primary Navigation">
+      <ul role="menubar">
         <li><a href="index.html" aria-current="page">Home</a></li>
         <li><a href="pages/passenger/search-flights.html">Search Flights</a></li>
         <li><a href="pages/passenger/check-in.html">Online Check-In</a></li>
@@ -39,7 +71,7 @@
     <section aria-labelledby="hero-heading">
       <header>
         <h1 id="hero-heading">Fly With Confidence, Managed With Precision</h1>
-        <p>Book commercial flights worldwide, track operational aircraft schedules in real time, and access enterprise airline management services.</p>
+        <p>Book commercial flights worldwide, track operational aircraft schedules in <em>real time</em>, and access enterprise airline management services.</p>
       </header>
 
       <div class="search-widget" role="search">
@@ -136,10 +168,12 @@
       </div>
     </section>
 
+    <!-- Quick Services for Passengers -->
     <section aria-labelledby="quick-services-heading">
       <h2 id="quick-services-heading">Quick Passenger Services</h2>
       <p>Direct access to essential pre-flight management actions without requiring full account login.</p>
 
+      <!-- Online Check-In Service -->
       <article>
         <header>
           <h3>Online Check-In &amp; Digital Boarding Pass</h3>
@@ -158,6 +192,7 @@
         </form>
       </article>
 
+      <!-- Manage Existing Reservation Service -->
       <article>
         <header>
           <h3>Manage Existing Reservation</h3>
@@ -176,6 +211,7 @@
         </form>
       </article>
 
+      <!-- Live Flight Status Tracker -->
       <article>
         <header>
           <h3>Live Flight Status &amp; Schedule Tracker</h3>
@@ -195,23 +231,50 @@
       </article>
     </section>
 
+    <section aria-labelledby="services-definitions">
+      <h2 id="services-definitions">Aviation Terminology Guide</h2>
+      <p>Understanding key terms used in airline booking and flight operations.</p>
+      
+      <dl>
+        <dt><abbr title="Passenger Name Record">PNR</abbr> (Passenger Name Record)</dt>
+        <dd>A unique 6-character alphanumeric booking reference code that identifies your reservation in the airline system.</dd>
+        
+        <dt>e-Ticket</dt>
+        <dd>Electronic ticket stored digitally in the airline database, eliminating the need for paper tickets. Your booking confirmation serves as proof of purchase.</dd>
+        
+        <dt><abbr title="Scheduled Time of Departure">STD</abbr> / <abbr title="Scheduled Time of Arrival">STA</abbr></dt>
+        <dd>Scheduled Time of Departure and Scheduled Time of Arrival as published in the official flight timetable.</dd>
+        
+        <dt><abbr title="Estimated Time of Departure">ETD</abbr> / <abbr title="Estimated Time of Arrival">ETA</abbr></dt>
+        <dd>Estimated Time of Departure and Estimated Time of Arrival, updated in <em>real-time</em> based on operational conditions.</dd>
+        
+        <dt><abbr title="International Air Transport Association">IATA</abbr> Code</dt>
+        <dd>Three-letter airport identifier assigned by the International Air Transport Association (e.g., <strong>ADD</strong> for Addis Ababa Bole International Airport).</dd>
+        
+        <dt>Cabin Class</dt>
+        <dd>Service tier selection including Economy, Premium Economy, Business (Cloud Nine), and First Class with varying amenities and flexibility.</dd>
+      </dl>
+    </section>
+
+    <!-- Featured Destinations and Flight Schedules -->
     <section aria-labelledby="featured-routes-heading">
       <header>
         <h2 id="featured-routes-heading">Featured Destinations &amp; Flight Schedules</h2>
         <p>Discover top commercial routes operated by state-of-the-art aircraft with verified daily connections.</p>
       </header>
 
+      <!-- Featured Route: ADD to LHR -->
       <article>
         <header>
           <h3>Addis Ababa (ADD) &rarr; London Heathrow (LHR)</h3>
-          <p><strong>Route:</strong> ADD &ndash; LHR &bull; <strong>Frequency:</strong> Daily Non-Stop</p>
+          <p><strong>Route:</strong> ADD &ndash; LHR &bull; <strong>Frequency:</strong> <em></em>Daily Non-Stop</em></p>
         </header>
-        <p>Direct non-stop service connecting Bole International with London Heathrow Terminal 2 on the Boeing 787-9 Dreamliner.</p>
+        <p>Direct non-stop service connecting Bole International with London Heathrow Terminal&nbsp;2 on the Boeing 787-9 Dreamliner.</p>
         <ul>
           <li><strong>Flight Number:</strong> ET-700</li>
-          <li><strong>Departure / Arrival:</strong> 08:30 EAT &rarr; 13:15 GMT</li>
+          <li><strong>Departure / Arrival:</strong> 08:30 <abbr title="East Africa Time"></abbr>EAT</abbr> &rarr; 13:15 <abbr title="Greenwich Mean Time">GMT</abbr></li>
           <li><strong>Flight Duration:</strong> 7 hours 45 minutes</li>
-          <li><strong>Economy Fares:</strong> From $580 USD (All taxes &amp; fees included)</li>
+          <li><strong>Economy Fares:</strong> From $580 <abbr title="United States Dollar">USD</abbr> (All taxes &amp; fees included)</li>
         </ul>
         <footer>
           <a href="pages/passenger/flight-details.html?flightId=ET-700">View Full Schedule &amp; Seat Map</a>
@@ -220,10 +283,11 @@
         </footer>
       </article>
 
+      <!-- Featured Route: ADD to DXB -->
       <article>
         <header>
           <h3>Addis Ababa (ADD) &rarr; Dubai International (DXB)</h3>
-          <p><strong>Route:</strong> ADD &ndash; DXB &bull; <strong>Frequency:</strong> 3 Flights Daily</p>
+          <p><strong>Route:</strong> ADD &ndash; DXB &bull; <strong>Frequency:</strong> <em>3 Flights Daily</em></p>
         </header>
         <p>Frequent morning, afternoon, and evening flights connecting East Africa with the Middle East global hub.</p>
         <ul>
@@ -239,10 +303,11 @@
         </footer>
       </article>
 
+      <!-- Featured Route: ADD to JFK -->
       <article>
         <header>
           <h3>Addis Ababa (ADD) &rarr; New York JFK (JFK)</h3>
-          <p><strong>Route:</strong> ADD &ndash; JFK &bull; <strong>Frequency:</strong> 4x Weekly Direct</p>
+          <p><strong>Route:</strong> ADD &ndash; JFK &bull; <strong>Frequency:</strong> <em>4&times; Weekly Direct</em></p>
         </header>
         <p>Transatlantic service connecting Addis Ababa with John F. Kennedy International Airport Terminal 4.</p>
         <ul>
@@ -258,10 +323,11 @@
         </footer>
       </article>
 
+      <!-- Featured Route: ADD to NBO -->
       <article>
         <header>
           <h3>Addis Ababa (ADD) &rarr; Nairobi Jomo Kenyatta (NBO)</h3>
-          <p><strong>Route:</strong> ADD &ndash; NBO &bull; <strong>Frequency:</strong> 4 Flights Daily</p>
+          <p><strong>Route:</strong> ADD &ndash; NBO &bull; <strong>Frequency:</strong> <em>4 Flights Daily</em></p>
         </header>
         <p>Regional East African corridor with seamless connections across the African continent.</p>
         <ul>
@@ -278,6 +344,512 @@
       </article>
     </section>
 
+    <!-- Image Gallery Showcase -->
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Experience SkyPulse Airlines</h2>
+      <p>Explore our modern fleet, premium services, and global destinations through our visual showcase.</p>
+      
+      <!-- Gallery grid with figure and figcaption elements -->
+      <article>
+        <h3>Fleet &amp; Aircraft Gallery</h3>
+        
+        <figure>
+          <img src="assets/images/gallery/aircraft-787-exterior.jpg" 
+               alt="Boeing 787-9 Dreamliner aircraft on tarmac at sunrise" 
+               width="800" 
+               height="600"
+               loading="lazy">
+          <figcaption>
+            <strong>Boeing 787-9 Dreamliner</strong> &mdash; Our flagship wide-body aircraft featuring 
+            advanced composite materials and fuel-efficient engines. Operates on long-haul international routes.
+          </figcaption>
+        </figure>
+        
+        <figure>
+          <img src="assets/images/gallery/aircraft-787-interior.jpg" 
+               alt="Cloud Nine Business Class cabin with lie-flat seats" 
+               width="800" 
+               height="600"
+               loading="lazy">
+          <figcaption>
+            <strong>Cloud Nine Business Class</strong> &mdash; Experience luxury with 180&deg; lie-flat seats, 
+            direct aisle access, and premium <em>à la carte</em> dining service.
+          </figcaption>
+        </figure>
+        
+        <figure>
+          <img src="assets/images/gallery/airport-terminal.jpg" 
+               alt="Modern airport terminal interior with passengers" 
+               width="800" 
+               height="600"
+               loading="lazy">
+          <figcaption>
+            <strong>Addis Ababa Bole Terminal 2</strong> &mdash; State-of-the-art international terminal 
+            with modern amenities, duty-free shopping, and premium lounges.
+          </figcaption>
+        </figure>
+        
+        <figure>
+          <img src="assets/images/gallery/inflight-dining.jpg" 
+               alt="Gourmet meal service on international flight" 
+               width="800" 
+               height="600"
+               loading="lazy">
+          <figcaption>
+            <strong>International Cuisine</strong> &mdash; Chef-prepared three-course meals featuring 
+            Ethiopian specialties and international favorites, served with complimentary beverages.
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- Video Content Section -->
+    <section aria-labelledby="video-section-heading">
+      <h2 id="video-section-heading">Video Guides &amp; Tutorials</h2>
+      <p>Watch our instructional videos to make your travel experience seamless.</p>
+      
+      <!-- Video showcase with multiple formats for browser compatibility -->
+      <article>
+        <h3>Welcome Aboard SkyPulse Airlines</h3>
+        <p>Discover what makes flying with SkyPulse a premium experience.</p>
+        
+        <figure>
+          <video width="800" 
+                 height="450" 
+                 controls 
+                 preload="metadata"
+                 poster="assets/images/gallery/video-poster-welcome.jpg">
+            <!-- Multiple formats for browser compatibility (Chapter 2 concept) -->
+            <source src="assets/videos/welcome-aboard.mp4" type="video/mp4">
+            <source src="assets/videos/welcome-aboard.webm" type="video/webm">
+            <source src="assets/videos/welcome-aboard.ogv" type="video/ogg">
+            <!-- Fallback text for browsers without video support -->
+            <p>
+              Your browser does not support the video element. 
+              <a href="assets/videos/welcome-aboard.mp4" download>Download the video</a> instead.
+            </p>
+          </video>
+          <figcaption>
+            <strong>Duration:</strong> 3:45 &bull; 
+            <strong>Topics:</strong> Fleet overview, services, destinations &bull;
+            <a href="assets/videos/welcome-aboard.mp4" download>Download video (MP4, 45&nbsp;MB)</a>
+          </figcaption>
+        </figure>
+      </article>
+      
+      <article>
+        <h3>How to Book Your Flight Online</h3>
+        <p>Step-by-step tutorial for searching flights and completing your reservation.</p>
+        
+        <figure>
+          <video width="800" 
+                 height="450" 
+                 controls 
+                 preload="metadata"
+                 poster="assets/images/gallery/video-poster-booking.jpg">
+            <source src="assets/videos/booking-tutorial.mp4" type="video/mp4">
+            <source src="assets/videos/booking-tutorial.webm" type="video/webm">
+            <p>
+              Your browser does not support the video element. 
+              <a href="assets/videos/booking-tutorial.mp4" download>Download the tutorial</a>.
+            </p>
+          </video>
+          <figcaption>
+            <strong>Duration:</strong> 5:20 &bull; 
+            <strong>Covers:</strong> Search, selection, payment, confirmation &bull;
+            <a href="assets/videos/booking-tutorial.mp4" download>Download tutorial (MP4, 62&nbsp;MB)</a>
+          </figcaption>
+        </figure>
+      </article>
+      
+      <article>
+        <h3>Online Check-In Guide</h3>
+        <p>Learn how to check in online and generate your digital boarding pass.</p>
+        
+        <figure>
+          <video width="800" 
+                 height="450" 
+                 controls 
+                 preload="metadata"
+                 poster="assets/images/gallery/video-poster-checkin.jpg">
+            <source src="assets/videos/check-in-guide.mp4" type="video/mp4">
+            <source src="assets/videos/check-in-guide.webm" type="video/webm">
+            <p>
+              Your browser does not support the video element. 
+              <a href="assets/videos/check-in-guide.mp4" download>Download the guide</a>.
+            </p>
+          </video>
+          <figcaption>
+            <strong>Duration:</strong> 4:15 &bull; 
+            <strong>Topics:</strong> 24-hour window, seat selection, boarding pass download
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- Audio Content Section -->
+    <section aria-labelledby="audio-section-heading">
+      <h2 id="audio-section-heading">Audio Announcements &amp; Guides</h2>
+      <p>Listen to important announcements and destination guides.</p>
+      
+      <article>
+        <h3>Pre-Flight Safety Briefing (Audio Version)</h3>
+        <p>Familiarize yourself with safety procedures before your flight.</p>
+        
+        <figure>
+          <audio controls preload="metadata">
+            <!-- Multiple formats for browser compatibility -->
+            <source src="assets/audio/safety-briefing-audio.mp3" type="audio/mpeg">
+            <source src="assets/audio/safety-briefing-audio.ogg" type="audio/ogg">
+            <p>
+              Your browser does not support the audio element. 
+              <a href="assets/audio/safety-briefing-audio.mp3" download>Download audio file</a>.
+            </p>
+          </audio>
+          <figcaption>
+            <strong>Duration:</strong> 2:30 &bull; 
+            <strong>Languages:</strong> English, Amharic &bull;
+            <a href="assets/audio/safety-briefing-audio.mp3" download>Download (MP3, 3.5&nbsp;MB)</a>
+          </figcaption>
+        </figure>
+      </article>
+      
+      <article>
+        <h3>Welcome Message from the Captain</h3>
+        <p>Hear a welcome greeting from our flight operations team.</p>
+        
+        <figure>
+          <audio controls preload="metadata">
+            <source src="assets/audio/welcome-message.mp3" type="audio/mpeg">
+            <source src="assets/audio/welcome-message.ogg" type="audio/ogg">
+            <p>
+              Your browser does not support the audio element. 
+              <a href="assets/audio/welcome-message.mp3" download>Download audio</a>.
+            </p>
+          </audio>
+          <figcaption>
+            <strong>Duration:</strong> 1:45 &bull; 
+            <strong>Speaker:</strong> Captain Desta Alemayehu, Chief Pilot
+          </figcaption>
+        </figure>
+      </article>
+      
+      <article>
+        <h3>Boarding Announcement Sample</h3>
+        <p>Sample boarding call for international departures.</p>
+        
+        <figure>
+          <audio controls preload="metadata">
+            <source src="assets/audio/boarding-announcement.mp3" type="audio/mpeg">
+            <source src="assets/audio/boarding-announcement.ogg" type="audio/ogg">
+            <p>
+              Your browser does not support the audio element.
+            </p>
+          </audio>
+          <figcaption>
+            <strong>Duration:</strong> 0:45 &bull; 
+            <strong>Example:</strong> Flight ET-700 to London Heathrow
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- Downloadable Documents Section -->
+    <section aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Travel Information &amp; Downloads</h2>
+      <p>Download essential travel documents, guides, and policy information in <abbr title="Portable Document Format">PDF</abbr> format.</p>
+      
+      <!-- Definition list for downloadable resources -->
+      <dl>
+        <dt>
+          <strong>Complete Flight Schedule 2026</strong>
+          <br>
+          <small>Updated: December 1, 2026 &bull; Size: 2.4&nbsp;MB &bull; 48 pages</small>
+        </dt>
+        <dd>
+          <p>
+            Comprehensive listing of all scheduled routes, frequencies, aircraft types, and departure times 
+            for the 2026 winter and summer seasons.
+          </p>
+          <p>
+            <a href="assets/documents/downloads/flight-schedule-2026.pdf" download="SkyPulse-Flight-Schedule-2026.pdf">
+              <strong>Download Flight Schedule (PDF)</strong>
+            </a>
+          </p>
+        </dd>
+        
+        <dt>
+          <strong>Baggage Allowance &amp; Policies</strong>
+          <br>
+          <small>Updated: November 2026 &bull; Size: 1.8&nbsp;MB &bull; 12 pages</small>
+        </dt>
+        <dd>
+          <p>
+            Detailed information on checked baggage, cabin baggage, excess baggage fees, special items, 
+            and <abbr title="International Air Transport Association">IATA</abbr> dangerous goods regulations.
+          </p>
+          <p>
+            <a href="assets/documents/downloads/baggage-policy.pdf" download="SkyPulse-Baggage-Policy.pdf">
+              <strong>Download Baggage Policy (PDF)</strong>
+            </a>
+          </p>
+        </dd>
+        
+        <dt>
+          <strong>Passenger Rights Handbook</strong>
+          <br>
+          <small>Version 3.1 &bull; Size: 3.2&nbsp;MB &bull; 24 pages</small>
+        </dt>
+        <dd>
+          <p>
+            Your rights under the Montreal Convention, <abbr title="European Union">EU</abbr> 261/2004 regulations, 
+            compensation procedures for delays and cancellations, and complaint resolution process.
+          </p>
+          <p>
+            <a href="assets/documents/downloads/passenger-rights.pdf" download="Passenger-Rights-Handbook.pdf">
+              <strong>Download Rights Handbook (PDF)</strong>
+            </a>
+          </p>
+        </dd>
+        
+        <dt>
+          <strong>Frequent Flyer Program Brochure</strong>
+          <br>
+          <small>2026 Edition &bull; Size: 4.5&nbsp;MB &bull; 16 pages</small>
+        </dt>
+        <dd>
+          <p>
+            Learn about ShebaMiles loyalty program tiers, earning miles, redemption options, 
+            Star Alliance benefits, and exclusive member privileges.
+          </p>
+          <p>
+            <a href="assets/documents/downloads/frequent-flyer-brochure.pdf" download="ShebaMiles-Program-Guide.pdf">
+              <strong>Download Program Brochure (PDF)</strong>
+            </a>
+          </p>
+        </dd>
+        
+        <dt>
+          <strong>Conditions of Carriage</strong>
+          <br>
+          <small>Effective: January 1, 2026 &bull; Size: 5.8&nbsp;MB &bull; 56 pages</small>
+        </dt>
+        <dd>
+          <p>
+            Complete legal terms and conditions governing air transportation, ticket validity, 
+            fare rules, liability limitations, and dispute resolution procedures.
+          </p>
+          <p>
+            <a href="assets/documents/downloads/conditions-of-carriage.pdf" download="Conditions-of-Carriage.pdf">
+              <strong>Download Conditions of Carriage (PDF)</strong>
+            </a>
+          </p>
+        </dd>
+        
+        <dt>
+          <strong>Travel Insurance Information</strong>
+          <br>
+          <small>2026 Coverage Plans &bull; Size: 2.1&nbsp;MB &bull; 20 pages</small>
+        </dt>
+        <dd>
+          <p>
+            Optional travel insurance coverage including trip cancellation, medical emergencies, 
+            baggage loss protection, and 24/7 assistance services.
+          </p>
+          <p>
+            <a href="assets/documents/downloads/travel-insurance-info.pdf" download="Travel-Insurance-Guide.pdf">
+              <strong>Download Insurance Guide (PDF)</strong>
+            </a>
+          </p>
+        </dd>
+      </dl>
+      
+      <!-- Additional document categories -->
+      <article>
+        <h3>Destination Guides</h3>
+        <p>Comprehensive travel guides for our most popular destinations.</p>
+        <ul>
+          <li>
+            <a href="assets/documents/downloads/london-guide.pdf" download>
+              London Travel Guide (PDF, 8.2&nbsp;MB)
+            </a> &mdash; 42 pages covering attractions, transportation, dining
+          </li>
+          <li>
+            <a href="assets/documents/downloads/dubai-guide.pdf" download>
+              Dubai Travel Guide (PDF, 7.5&nbsp;MB)
+            </a> &mdash; 38 pages with hotel recommendations and activities
+          </li>
+          <li>
+            <a href="assets/documents/downloads/newyork-guide.pdf" download>
+              New York City Guide (PDF, 9.1&nbsp;MB)
+            </a> &mdash; 52 pages including neighborhood maps and tips
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Document Upload Section (for staff/admin demonstration) -->
+    <section aria-labelledby="upload-section-heading">
+      <h2 id="upload-section-heading">Document Submission Portal</h2>
+      <p>Upload required travel documents for visa processing or special service requests.</p>
+      
+      <article>
+        <h3>Upload Travel Documents</h3>
+        <p><strong>Note:</strong> This feature is for demonstration purposes. File uploads would require backend processing.</p>
+        
+        <form action="/api/documents/upload" method="POST" enctype="multipart/form-data">
+          <fieldset>
+            <legend>Document Upload Form</legend>
+            
+            <div>
+              <label for="upload-booking-ref">Booking Reference (<abbr title="Passenger Name Record">PNR</abbr>):</label>
+              <input type="text" 
+                     id="upload-booking-ref" 
+                     name="bookingRef" 
+                     pattern="[A-Za-z0-9]{6}" 
+                     placeholder="e.g. SKP987"
+                     required>
+            </div>
+            
+            <div>
+              <label for="upload-passenger-name">Passenger Full Name:</label>
+              <input type="text" 
+                     id="upload-passenger-name" 
+                     name="passengerName" 
+                     required>
+            </div>
+            
+            <div>
+              <label for="upload-email">Email Address:</label>
+              <input type="email" 
+                     id="upload-email" 
+                     name="email" 
+                     required>
+            </div>
+            
+            <div>
+              <label for="document-type">Document Type:</label>
+              <select id="document-type" name="documentType" required>
+                <option value="">-- Select Document Type --</option>
+                <option value="passport">Passport Copy</option>
+                <option value="visa">Visa Document</option>
+                <option value="medical">Medical Certificate</option>
+                <option value="special-meal">Special Meal Request Form</option>
+                <option value="wheelchair">Wheelchair Assistance Request</option>
+                <option value="unaccompanied-minor">Unaccompanied Minor Form</option>
+                <option value="pet-travel">Pet Travel Documentation</option>
+                <option value="other">Other Supporting Documents</option>
+              </select>
+            </div>
+            
+            <div>
+              <label for="file-upload">Select File to Upload:</label>
+              <input type="file" 
+                     id="file-upload" 
+                     name="document" 
+                     accept=".pdf,.jpg,.jpeg,.png,.doc,.docx"
+                     required>
+              <small>
+                <br>
+                <strong>Accepted formats:</strong> PDF, JPG, PNG, DOC, DOCX &bull; 
+                <strong>Maximum size:</strong> 10&nbsp;MB
+              </small>
+            </div>
+            
+            <div>
+              <label for="upload-notes">Additional Notes (Optional):</label>
+              <textarea id="upload-notes" 
+                        name="notes" 
+                        rows="4" 
+                        cols="50" 
+                        placeholder="Provide any additional information about this document..."></textarea>
+            </div>
+            
+            <div>
+              <label for="consent-checkbox">
+                <input type="checkbox" 
+                       id="consent-checkbox" 
+                       name="consent" 
+                       required>
+                I confirm that the uploaded document is authentic and authorize SkyPulse Airlines 
+                to process this information in accordance with data protection regulations.
+              </label>
+            </div>
+            
+            <div>
+              <button type="submit">Upload Document</button>
+              <button type="reset">Clear Form</button>
+            </div>
+          </fieldset>
+        </form>
+      </article>
+      
+      <article>
+        <h3>Document Requirements &amp; Guidelines</h3>
+        <dl>
+          <dt>Passport Copies</dt>
+          <dd>Must be valid for at least 6 months from travel date. Upload bio-data page showing photo, name, and expiry date.</dd>
+          
+          <dt>Visa Documentation</dt>
+          <dd>Upload valid visa for destination country if required. Check entry requirements at embassy websites.</dd>
+          
+          <dt>Medical Certificates</dt>
+          <dd>Required for passengers with medical conditions requiring special assistance or carrying medical equipment.</dd>
+          
+          <dt>File Quality</dt>
+          <dd>Ensure documents are clear, legible, and properly oriented. Scanned PDFs preferred over photos.</dd>
+        </dl>
+      </article>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading">What Travelers Say About SkyPulse</h2>
+      <p>Real experiences from passengers who have flown with us.</p>
+      
+      <!-- First testimonial with blockquote demonstrating Chapter 2 concept -->
+      <article>
+        <blockquote cite="https://www.skyreviews.com/skypulse-airlines">
+          <p>
+            The Boeing 787 Dreamliner experience was exceptional. Modern aircraft, 
+            comfortable seats, and professional crew made our journey from Addis Ababa 
+            to London truly memorable. I highly recommend SkyPulse Airlines for 
+            international travel.
+          </p>
+        </blockquote>
+        <footer>
+          &mdash; <cite>Sarah Johnson, Travel Blogger at <q>Global Wanderer</q></cite>, November 2026
+        </footer>
+      </article>
+      
+      <!-- Second testimonial -->
+      <article>
+        <blockquote>
+          <p>
+            Online check-in was <em>seamless</em>, and the digital boarding pass worked perfectly. 
+            The attention to passenger experience from booking to landing is <mark>truly impressive</mark>.
+          </p>
+        </blockquote>
+        <footer>
+          &mdash; <cite>Michael Chen, Business Traveler</cite>, October 2026
+        </footer>
+      </article>
+
+      <!-- Third testimonial -->
+      <article>
+        <blockquote>
+          <p>
+            As a frequent flyer, I appreciate the modern fleet and punctuality. The Cloud Nine 
+            business class service rivals the best in the industry. SkyPulse has earned my loyalty.
+          </p>
+        </blockquote>
+        <footer>
+          &mdash; <cite>Dr. Amara Okafor, Medical Professional</cite>, September 2026
+        </footer>
+      </article>
+    </section>
+
+    <!-- Staff Operations Portal Section -->
     <section aria-labelledby="staff-operations-heading">
       <header>
         <h2 id="staff-operations-heading">Flight Operations &amp; Dispatch Management</h2>
@@ -291,6 +863,7 @@
       </article>
     </section>
 
+    <!-- International Travel Guidelines -->
     <section aria-labelledby="guidelines-heading">
       <header>
         <h2 id="guidelines-heading">International Travel Guidelines &amp; Passenger Policies</h2>
@@ -298,13 +871,13 @@
       </header>
 
       <details open>
-        <summary><strong>IATA Standard Baggage Allowance Policy (Piece Concept)</strong></summary>
-        <p>Standard Economy ticket holders are entitled to two (2) pieces of checked baggage weighing up to 23 kg (50 lbs) each, with maximum combined linear dimensions (Length + Width + Height) not exceeding 158 cm (62 inches). Cabin baggage is limited to one (1) piece not exceeding 55 &times; 40 &times; 23 cm (max 7 kg / 15 lbs) plus one small personal item (such as a slim laptop bag or handbag) stowed beneath the seat forward.</p>
+        <summary><strong><abbr title="International Air Transport Association">IATA</abbr> Standard Baggage Allowance Policy (Piece Concept)</strong></summary>
+        <p>Standard Economy ticket holders are entitled to two (2) pieces of checked baggage weighing up to 23&nbsp;kg (50&nbsp;lbs) each, with maximum combined linear dimensions (Length&nbsp;+&nbsp;Width&nbsp;+&nbsp;Height) not exceeding 158&nbsp;cm (62&nbsp;inches). Cabin baggage is limited to one (1) piece not exceeding 55&nbsp;&times;&nbsp;40&nbsp;&times;&nbsp;23&nbsp;cm (max 7&nbsp;kg / 15&nbsp;lbs) plus one small personal item (such as a slim laptop bag or handbag) stowed beneath the seat forward.</p>
       </details>
 
       <details>
         <summary><strong>Airport Check-in Deadlines &amp; Boarding Gate Closures</strong></summary>
-        <p>Web and mobile check-in opens 24 hours prior to Scheduled Time of Departure (STD) and closes strictly 90 minutes prior. For international departures, passengers must report to the airport check-in counter at least three (3) hours prior to STD. In compliance with aviation security regulations, boarding gates close strictly 20 minutes before departure.</p>
+        <p>Web and mobile check-in opens 24&nbsp;hours prior to Scheduled Time of Departure (<abbr title="Scheduled Time of Departure">STD</abbr>) and closes strictly 90&nbsp;minutes prior. For international departures, passengers must report to the airport check-in counter at least three (3) hours prior to <abbr title="Scheduled Time of Departure">STD</abbr>. In compliance with aviation security regulations, boarding gates close strictly 20&nbsp;minutes before departure.</p>
       </details>
 
       <details>
@@ -313,21 +886,42 @@
       </details>
 
       <details>
-        <summary><strong>Special Service Requests (SSR), Dietary Requirements, &amp; Mobility Assistance</strong></summary>
-        <p>Special meals (such as Halal, Kosher, Hindu Vegetarian, Diabetic, or Gluten-Intolerant options) must be requested at least 24 hours prior to departure via the booking portal. Wheelchair assistance (WCHR, WCHS, WCHC) and unaccompanied minor (UMNR) services should be arranged during ticket reservation.</p>
+        <summary><strong>Special Service Requests (<abbr title="Special Service Request"></abbr>SSR</abbr>), Dietary Requirements, &amp; Mobility Assistance</strong></summary>
+        <p>Special meals (such as Halal, Kosher, Hindu Vegetarian, Diabetic, or Gluten-Intolerant options) must be requested at least 24&nbsp;hours prior to departure via the booking portal. Wheelchair assistance (<abbr title="Wheelchair Ramp">WCHR</abbr>, <abbr title="Wheelchair Steps">WCHS</abbr>, <abbr title="Wheelchair Cabin Seat">WCHC</abbr>) and unaccompanied minor (<abbr title="Unaccompanied Minor">UMNR</abbr>) services should be arranged during ticket reservation.</p>
       </details>
     </section>
 
   </main>
 
-  <footer role="contentinfo">
-    <div>
+  <!-- Site Footer with Company Information and Links -->
+  <footer id="footer" role="contentinfo" aria-label="Site Footer">
+    <div class="footer-content">
+      <!-- About Company Section -->
       <section aria-labelledby="footer-about-heading">
         <h3 id="footer-about-heading">SkyPulse Airlines &amp; Operations</h3>
         <p>Connecting international hubs across Africa, Europe, the Middle East, Asia, and the Americas with modern fleet operations, seamless reservation services, and passenger-first reliability.</p>
-        <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved.</small></p>
+        <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &reg; SkyPulse is a registered trademark.</small></p>
       </section>
 
+      <!-- Contact Information with <address> element from Chapter 2 -->
+      <section aria-labelledby="footer-contact-heading">
+        <h3 id="footer-contact-heading">Contact Information</h3>
+        <address>
+          <strong>SkyPulse Airlines Headquarters</strong><br>
+          Bole International Airport Area<br>
+          Addis Ababa, Ethiopia<br>
+          <br>
+          <strong>Customer Service:</strong><br>
+          Phone: <a href="tel:+251115176000">+251-11-517-6000</a><br>
+          Email: <a href="mailto:support@skypulse.com">support&#64;skypulse.com</a><br>
+          <br>
+          <strong>Booking Inquiries:</strong><br>
+          Email: <a href="mailto:reservations@skypulse.com">reservations&#64;skypulse.com</a><br>
+          24/7 Hotline: <a href="tel:+251116660000">+251-11-666-0000</a>
+        </address>
+      </section>
+
+      <!-- Passenger Services Links -->
       <section aria-labelledby="footer-links-heading">
         <h3 id="footer-links-heading">Passenger Services</h3>
         <nav aria-label="Footer Passenger Navigation">
@@ -343,6 +937,7 @@
         </nav>
       </section>
 
+      <!-- Legal and Policy Links -->
       <section aria-labelledby="footer-legal-heading">
         <h3 id="footer-legal-heading">Legal &amp; Travel Policies</h3>
         <nav aria-label="Footer Legal Navigation">
@@ -357,8 +952,9 @@
       </section>
     </div>
 
+    <!-- Compliance and Standards Statement -->
     <div>
-      <p><small>International Air Transport Association (IATA) Accredited System &bull; Compliant with W3C Semantic HTML5 &amp; WCAG 2.1 AA Accessibility Standards.</small></p>
+      <p><small>International Air Transport Association (<abbr title="International Air Transport Association">IATA</abbr>) Accredited System &bull; Compliant with <abbr title="World Wide Web Consortium">W3C</abbr> Semantic HTML5 &amp; <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.1 AA Accessibility Standards.</small></p>
     </div>
   </footer>
 
