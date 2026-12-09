@@ -1,243 +1,182 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <!-- Character Encoding -->
   <meta charset="UTF-8">
-  
-  <!-- Viewport for Responsive Design -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Primary Meta Tags -->
-  <meta name="description" content="Contact SkyPulse Airlines customer support team. Get help with bookings, flight information, special requests, and general inquiries.">
-  <meta name="author" content="AASTU Software Engineering Team">
-  <meta name="keywords" content="contact airline, customer support, airline help desk, flight inquiries">
-  
-  <!-- Page Title -->
-  <title>Contact Us &amp; Customer Support | SkyPulse Airlines</title>
+  <meta name="description" content="Contact SkyPulse Airlines 24/7 customer support and review international carriage, passenger rights, and baggage policies.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Contact Support &amp; Policies | SkyPulse Airlines">
+  <meta property="og:description" content="Contact SkyPulse Airlines support and review conditions of carriage, Montreal Convention rights, and IATA baggage rules.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <title>Contact Support &amp; Policies | SkyPulse Airlines</title>
 </head>
-<body>
-
-  <!-- Skip Navigation Links for Accessibility -->
-  <nav aria-label="Skip links" class="skip-navigation">
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    <a href="#contact-form" class="skip-link">Skip to contact form</a>
-  </nav>
-
-  <!-- Site Header and Navigation -->
-  <header id="header" role="banner">
-    <div class="header-brand">
-      <a href="../../index.html" aria-label="SkyPulse Airlines Homepage">
-        <strong>SkyPulse</strong> Airlines &amp; Operations
+<body class="passenger-portal">
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines
       </a>
-      <p>Passenger Support Portal</p>
-    </div>
 
-    <nav id="primary-navigation" role="navigation" aria-label="Primary Navigation">
-      <ul role="menubar">
-        <li role="none"><a href="../../index.html" role="menuitem">Home</a></li>
-        <li role="none"><a href="search-flights.html" role="menuitem">Search Flights</a></li>
-        <li role="none"><a href="check-in.html" role="menuitem">Online Check-In</a></li>
-        <li role="none"><a href="flight-status.html" role="menuitem">Flight Status</a></li>
-        <li role="none"><a href="bookings-list.html" role="menuitem">My Bookings</a></li>
-        <li role="none"><a href="contact.html" role="menuitem" aria-current="page">Support &amp; Contact</a></li>
-      </ul>
-    </nav>
+      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
+        <a class="site-nav__link" href="../../index.html">Home</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="check-in.html">Online Check-In</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="bookings-list.html">My Bookings</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link site-nav__link--current" href="contact.html" aria-current="page">Contact Support</a>
+        <span aria-hidden="true"> | </span>
+        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
+      </nav>
+    </div>
   </header>
 
-  <!-- Main Page Content -->
   <main id="main-content" role="main">
+    <nav aria-label="Breadcrumb">
+      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="contact.html" aria-current="location">Contact Support</a></p>
+    </nav>
 
-    <!-- Page Header -->
-    <section aria-labelledby="page-heading">
-      <header>
-        <h1 id="page-heading">Contact Customer Support</h1>
-        <p>Get assistance with bookings, flight changes, special requests, or general inquiries. Our team is here to help!</p>
-      </header>
-    </section>
+    <header class="page-heading">
+      <h1>Customer Support &amp; Travel Policies</h1>
+      <p>Reach SkyPulse Airlines 24/7 support or review passenger rights and international carriage policies.</p>
+    </header>
 
-    <!-- Contact Form -->
     <section aria-labelledby="contact-form-heading">
-      <h2 id="contact-form-heading">Send Us a Message</h2>
-      
-      <form id="contact-form" action="/api/contact/submit" method="POST">
+      <h2 id="contact-form-heading">Send a Support Inquiry</h2>
+
+      <form id="contact-form" action="contact.html" method="get">
         <fieldset>
-          <legend>Your Information</legend>
-          
+          <legend>Contact Details</legend>
           <div>
-            <label for="contact-name">Full Name: <abbr title="Required" aria-label="Required">*</abbr></label>
-            <input type="text" 
-                   id="contact-name" 
-                   name="name" 
-                   required 
-                   autocomplete="name"
-                   aria-required="true">
+            <label for="contact-name">Full Name:</label>
+            <input type="text" id="contact-name" name="name" placeholder="e.g. Alex Morgan" autocomplete="name" required>
           </div>
-          
           <div>
-            <label for="contact-email">Email Address: <abbr title="Required" aria-label="Required">*</abbr></label>
-            <input type="email" 
-                   id="contact-email" 
-                   name="email" 
-                   required 
-                   autocomplete="email"
-                   aria-required="true">
+            <label for="contact-email">Email Address:</label>
+            <input type="email" id="contact-email" name="email" placeholder="e.g. traveler@domain.com" autocomplete="email" required>
           </div>
-          
           <div>
-            <label for="contact-phone">Phone Number (Optional):</label>
-            <input type="tel" 
-                   id="contact-phone" 
-                   name="phone" 
-                   autocomplete="tel"
-                   placeholder="+251-11-XXX-XXXX">
+            <label for="contact-phone">Phone Number:</label>
+            <input type="tel" id="contact-phone" name="phone" placeholder="e.g. +251 11 517 0000" autocomplete="tel">
           </div>
-          
           <div>
-            <label for="contact-booking-ref">Booking Reference (<abbr title="Passenger Name Record">PNR</abbr>) - Optional:</label>
-            <input type="text" 
-                   id="contact-booking-ref" 
-                   name="bookingRef" 
-                   pattern="[A-Za-z0-9]{6}"
-                   placeholder="e.g. SKP987"
-                   maxlength="6">
+            <label for="contact-pnr">PNR Reference (Optional):</label>
+            <input type="text" id="contact-pnr" name="pnr" placeholder="e.g. SKP987" pattern="[A-Za-z0-9]{6}">
           </div>
         </fieldset>
-        
+
         <fieldset>
-          <legend>Your Inquiry</legend>
-          
+          <legend>Message</legend>
           <div>
-            <label for="contact-subject">Subject: <abbr title="Required" aria-label="Required">*</abbr></label>
-            <select id="contact-subject" name="subject" required aria-required="true">
-              <option value="">-- Please Select a Topic --</option>
-              <option value="booking">Booking Inquiry</option>
-              <option value="change">Flight Change Request</option>
+            <label for="contact-subject">Subject:</label>
+            <select id="contact-subject" name="subject" required>
+              <option value="">-- Select Category --</option>
+              <option value="booking">Booking Assistance</option>
+              <option value="change">Itinerary Change</option>
               <option value="cancellation">Cancellation &amp; Refund</option>
-              <option value="special-service">Special Service Request</option>
-              <option value="baggage">Baggage Inquiry</option>
-              <option value="complaint">Complaint</option>
-              <option value="compliment">Compliment</option>
-              <option value="general">General Question</option>
-              <option value="other">Other</option>
+              <option value="ssr">Special Assistance / Meal (SSR)</option>
+              <option value="baggage">Baggage Claim</option>
+              <option value="feedback">Feedback</option>
             </select>
           </div>
-          
           <div>
-            <label for="contact-message">Your Message: <abbr title="Required" aria-label="Required">*</abbr></label>
-            <textarea id="contact-message" 
-                      name="message" 
-                      rows="8" 
-                      cols="50" 
-                      required
-                      aria-required="true"
-                      placeholder="Please provide details about your inquiry..."></textarea>
+            <label for="contact-message">Message:</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
           </div>
         </fieldset>
-        
+
         <div>
-          <button type="submit">Send Message</button>
-          <button type="reset">Clear Form</button>
+          <button type="submit">Submit Inquiry</button>
+          <button type="reset">Clear</button>
         </div>
       </form>
     </section>
 
-    <!-- Contact Information -->
     <section aria-labelledby="contact-info-heading">
-      <h2 id="contact-info-heading">Other Ways to Reach Us</h2>
-      
-      <article>
-        <h3>Customer Service Center</h3>
-        <address>
-          <strong>SkyPulse Airlines Headquarters</strong><br>
-          Bole International Airport Area<br>
-          Addis Ababa, Ethiopia<br>
-          <br>
-          <strong>Phone:</strong> <a href="tel:+251115176000">+251-11-517-6000</a><br>
-          <strong>Email:</strong> <a href="mailto:support@skypulse.com">support&#64;skypulse.com</a><br>
-          <strong>Reservations:</strong> <a href="mailto:reservations@skypulse.com">reservations&#64;skypulse.com</a><br>
-          <br>
-          <strong>Hours:</strong> Monday &ndash; Friday, 8:00 <abbr title="ante meridiem">AM</abbr> &ndash; 8:00 <abbr title="post meridiem">PM</abbr> <abbr title="East Africa Time">EAT</abbr><br>
-          <strong>24/7 Hotline:</strong> <a href="tel:+251116660000">+251-11-666-0000</a>
-        </address>
-      </article>
-      
-      <article>
-        <h3>Special Services</h3>
-        <dl>
-          <dt>Wheelchair Assistance</dt>
-          <dd>Request at least 48 hours before departure. Call: <a href="tel:+251115176001">+251-11-517-6001</a></dd>
-          
-          <dt>Unaccompanied Minors</dt>
-          <dd>Special arrangements required. Email: <a href="mailto:specialservices@skypulse.com">specialservices&#64;skypulse.com</a></dd>
-          
-          <dt>Pet Travel</dt>
-          <dd>Advance booking required. Call: <a href="tel:+251115176002">+251-11-517-6002</a></dd>
-          
-          <dt>Group Bookings (10+ passengers)</dt>
-          <dd>Email: <a href="mailto:groups@skypulse.com">groups&#64;skypulse.com</a></dd>
-        </dl>
-      </article>
-      
-      <article>
-        <h3>Social Media</h3>
-        <p>Connect with us on social media for updates, travel tips, and customer support:</p>
-        <ul>
-          <li><a href="https://facebook.com/skypulseairlines" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-          <li><a href="https://twitter.com/skypulseair" target="_blank" rel="noopener noreferrer">Twitter</a></li>
-          <li><a href="https://instagram.com/skypulseairlines" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a href="https://linkedin.com/company/skypulse-airlines" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        </ul>
-      </article>
+      <h2 id="contact-info-heading">Contact Channels &amp; Headquarters</h2>
+      <p><strong>24/7 Reservations Desk:</strong> <a href="tel:+251115170000">+251-11-517-0000</a> &bull; <a href="mailto:support@skypulse-airlines.com">support@skypulse-airlines.com</a></p>
+      <address>
+        SkyPulse Airlines Operations Center, Addis Ababa Bole International Airport, Terminal 2, Addis Ababa, Ethiopia
+      </address>
     </section>
 
-    <!-- FAQ Section -->
     <section aria-labelledby="faq-heading">
       <h2 id="faq-heading">Frequently Asked Questions</h2>
-      
-      <details>
-        <summary>How do I change my flight date?</summary>
-        <p>You can change your flight date online through the "Manage Bookings" section or by calling our customer service center. Date change fees may apply depending on your ticket type.</p>
+      <details open>
+        <summary><strong>How do I view or cancel an existing reservation?</strong></summary>
+        <p>Visit <a href="bookings-list.html">My Bookings</a> with your 6-character PNR code and passenger surname.</p>
       </details>
-      
       <details>
-        <summary>What is your baggage allowance?</summary>
-        <p>Economy passengers are entitled to 2 checked bags (23&nbsp;kg each) and 1 carry-on (7&nbsp;kg). Business class passengers receive 2 checked bags (32&nbsp;kg each). See our <a href="../../assets/documents/downloads/baggage-policy.pdf">Baggage Policy</a> for details.</p>
+        <summary><strong>When does online check-in close?</strong></summary>
+        <p><a href="check-in.html">Online Check-In</a> opens 24 hours and closes 90 minutes before Scheduled Time of Departure; boarding gates close 20 minutes prior.</p>
       </details>
-      
       <details>
-        <summary>How early should I arrive at the airport?</summary>
-        <p>For international flights, please arrive at least 3 hours before departure. For domestic flights, 2 hours is recommended. This allows time for check-in, security, and boarding.</p>
-      </details>
-      
-      <details>
-        <summary>Can I get a refund for my ticket?</summary>
-        <p>Refund eligibility depends on your ticket type. Economy Standard tickets are non-refundable, while Economy Flex and Business Class tickets may be refunded with applicable fees. Contact us for specific details.</p>
+        <summary><strong>How do I request wheelchair assistance or special meals?</strong></summary>
+        <p>Submit Special Service Requests (SSR) at least 24&ndash;48 hours prior to departure during booking or using the form above.</p>
       </details>
     </section>
 
+    <section id="legal-travel-policies" aria-labelledby="policies-heading">
+      <h2 id="policies-heading">Legal &amp; Travel Policies</h2>
+
+      <article id="conditions-of-carriage" aria-labelledby="coc-heading">
+        <h3 id="coc-heading">General Conditions of Carriage</h3>
+        <p>Carriage on SkyPulse Airlines electronic tickets is governed by published tariffs, valid photo identification requirements, and international air service treaties.</p>
+      </article>
+
+      <article id="passenger-rights" aria-labelledby="rights-heading">
+        <h3 id="rights-heading">International Passenger Rights &amp; Montreal Convention</h3>
+        <p>International sectors follow the Montreal Convention (1999) and IATA practices: involuntary cancellations or delays exceeding 3 hours entitle passengers to priority rebooking or full refund.</p>
+      </article>
+
+      <article id="privacy-policy" aria-labelledby="privacy-heading">
+        <h3 id="privacy-heading">Privacy Notice &amp; Data Protection</h3>
+        <p>PNR and Advance Passenger Information (API) records are processed strictly for ticketing fulfillment, security screening, and disruption notices.</p>
+      </article>
+
+      <article id="baggage-policy" aria-labelledby="baggage-heading">
+        <h3 id="baggage-heading">IATA Baggage Allowance &amp; Dangerous Goods Regulations (DGR)</h3>
+        <p>Economy tickets include 2 &times; 23 kg checked bags (max 158 cm) + 1 &times; 7 kg cabin bag (55 &times; 40 &times; 23 cm); Cloud Nine includes 2 &times; 32 kg checked bags. Spare lithium batteries and power banks must remain in cabin baggage only.</p>
+      </article>
+
+      <article id="travel-advisories" aria-labelledby="advisories-heading">
+        <h3 id="advisories-heading">Travel Advisories &amp; Visa Regulations</h3>
+        <p>Passengers are responsible for passport validity (6+ months recommended), transit/entry visas, and required vaccinations under IATA TIMATIC rules.</p>
+      </article>
+    </section>
   </main>
 
-  <!-- Site Footer -->
-  <footer id="footer" role="contentinfo" aria-label="Site Footer">
-    <div>
-      <section>
-        <h3>SkyPulse Airlines</h3>
-        <p>Connecting the world with reliable service and professional care.</p>
-        <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved.</small></p>
-      </section>
-      
-      <section>
-        <h3>Quick Links</h3>
-        <nav aria-label="Footer Navigation">
-          <ul>
-            <li><a href="../../index.html">Home</a></li>
-            <li><a href="search-flights.html">Search Flights</a></li>
-            <li><a href="check-in.html">Online Check-In</a></li>
-            <li><a href="bookings-list.html">My Bookings</a></li>
-          </ul>
-        </nav>
-      </section>
-    </div>
+  <footer class="site-footer" role="contentinfo">
+    <hr>
+    <nav aria-label="Footer Passenger Navigation">
+      <strong>Passenger Services:</strong>
+      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
+      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
+      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
+      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
+      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
+      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
+      <a href="../staff/login.html">Staff Portal</a>
+    </nav>
+    <nav aria-label="Footer Legal Navigation">
+      <strong>Legal &amp; Travel Policies:</strong>
+      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
+      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
+    </nav>
+    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
 
 </body>

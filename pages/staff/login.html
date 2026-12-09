@@ -1,148 +1,100 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <!-- Character Encoding -->
   <meta charset="UTF-8">
-  
-  <!-- Viewport for Responsive Design -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <!-- Primary Meta Tags -->
-  <meta name="description" content="Staff login portal for SkyPulse Airlines operations management system. Access flight operations, crew management, and reporting tools.">
-  <meta name="author" content="AASTU Software Engineering Team">
-  <meta name="robots" content="noindex, nofollow">
-  
-  <!-- Page Title -->
-  <title>Staff Login | SkyPulse Airlines Operations</title>
+  <meta name="description" content="SkyPulse Airlines Staff Operations Portal Sign-In for authorized flight dispatchers and crew schedulers.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Staff Login | SkyPulse Airlines Staff Portal">
+  <meta property="og:description" content="Authorized staff authentication for SkyPulse Airlines flight dispatch and crew management.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
+  <title>Staff Login | SkyPulse Airlines Staff Portal</title>
 </head>
-<body>
-
-  <!-- Skip Navigation -->
-  <nav aria-label="Skip links" class="skip-navigation">
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    <a href="#login-form" class="skip-link">Skip to login form</a>
-  </nav>
-
-  <!-- Site Header -->
-  <header id="header" role="banner">
-    <div class="header-brand">
-      <a href="../../index.html" aria-label="Return to Homepage">
-        <strong>SkyPulse</strong> Airlines &amp; Operations
+<body class="staff-portal">
+  <header class="staff-header" role="banner">
+    <div class="staff-header__inner">
+      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
       </a>
-      <p>Staff Operations Portal</p>
+
+      <nav role="navigation" aria-label="Staff Portal Access Navigation">
+        <a href="../../index.html">Passenger Portal</a>
+        <span aria-hidden="true"> | </span>
+        <a href="login.html" aria-current="page">Staff Sign-In</a>
+        <span aria-hidden="true"> | </span>
+        <a href="../passenger/contact.html">Support Desk</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Main Content -->
   <main id="main-content" role="main">
-
-    <!-- Login Section -->
     <section aria-labelledby="login-heading">
-      <header>
-        <h1 id="login-heading">Staff Login</h1>
-        <p>Access the operations management system with your staff credentials.</p>
-      </header>
+      <h1 id="login-heading">Staff Operations Sign-In</h1>
+      <p>Sign in with your authorized corporate credentials to manage flights, crew assignments, and operational schedules.</p>
 
-      <!-- Login Form -->
-      <form id="login-form" action="/api/auth/login" method="POST" autocomplete="on">
-        <fieldset>
-          <legend>Staff Credentials</legend>
-          
-          <div>
-            <label for="staff-email">Email Address or Staff ID: <abbr title="Required" aria-label="Required">*</abbr></label>
-            <input type="text" 
-                   id="staff-email" 
-                   name="email" 
-                   required 
-                   autocomplete="username"
-                   aria-required="true"
-                   placeholder="staff@skypulse.com or Staff ID">
-          </div>
-          
-          <div>
-            <label for="staff-password">Password: <abbr title="Required" aria-label="Required">*</abbr></label>
-            <input type="password" 
-                   id="staff-password" 
-                   name="password" 
-                   required 
-                   autocomplete="current-password"
-                   aria-required="true"
-                   minlength="8">
-          </div>
-          
-          <div>
-            <label for="remember-me">
-              <input type="checkbox" 
-                     id="remember-me" 
-                     name="rememberMe" 
-                     value="true">
-              Remember me on this device
-            </label>
-          </div>
-        </fieldset>
-        
+      <form id="staff-login-form" action="dashboard.html" method="get">
         <div>
-          <button type="submit">Sign In</button>
+          <label for="email">Staff Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g. dispatch@skypulse-airlines.com"
+            pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}"
+            maxlength="254"
+            autocomplete="username"
+            autocapitalize="none"
+            spellcheck="false"
+            title="Enter a corporate SkyPulse email address"
+            required
+          >
         </div>
-        
+
         <div>
-          <p><a href="/auth/forgot-password">Forgot your password?</a></p>
-          <p><a href="/auth/unlock-account">Unlock account</a></p>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&amp;])[A-Za-z\d@$!%*?&amp;]{8,}"
+            placeholder="Minimum 8 chars (upper, lower, digit, symbol)"
+            autocomplete="current-password"
+            title="Minimum 8 characters with uppercase, lowercase, digit, and symbol (@ $ ! % * ? &amp;)"
+            required
+          >
+          <button type="button" id="toggle-password">Show Password</button>
         </div>
+
+        <div>
+          <input type="checkbox" id="remember-me" name="rememberMe">
+          <label for="remember-me">Keep signed in on this terminal</label>
+        </div>
+
+        <p><a href="#password-recovery">Forgot Password?</a></p>
+
+        <div id="login-error" role="alert" aria-live="polite" hidden></div>
+
+        <button type="submit">Sign In</button>
       </form>
-
-      <!-- Security Notice -->
-      <aside aria-labelledby="security-notice">
-        <h2 id="security-notice">Security Notice</h2>
-        <p><strong>Warning:</strong> This system is for authorized SkyPulse Airlines staff only. Unauthorized access attempts are monitored and logged.</p>
-        <ul>
-          <li>Use your assigned staff credentials only</li>
-          <li>Do not share your password</li>
-          <li>Report suspicious activity to <abbr title="Information Technology">IT</abbr> Security</li>
-          <li>Log out when finished</li>
-        </ul>
-      </aside>
     </section>
 
-    <!-- Staff Resources -->
-    <section aria-labelledby="staff-resources">
-      <h2 id="staff-resources">Staff Resources</h2>
-      
-      <article>
-        <h3>Need Help?</h3>
-        <dl>
-          <dt><abbr title="Information Technology">IT</abbr> Support</dt>
-          <dd>Extension: 2500 | Email: <a href="mailto:itsupport@skypulse.com">itsupport&#64;skypulse.com</a></dd>
-          
-          <dt>Human Resources</dt>
-          <dd>Extension: 2100 | Email: <a href="mailto:hr@skypulse.com">hr&#64;skypulse.com</a></dd>
-          
-          <dt>Operations Control Center</dt>
-          <dd>Extension: 2800 | Available 24/7</dd>
-        </dl>
-      </article>
-      
-      <article>
-        <h3>System Access</h3>
-        <p>After logging in, you will have access to:</p>
-        <ul>
-          <li><a href="dashboard.html">Operations Dashboard</a></li>
-          <li><a href="flights-management.html">Flight Management</a></li>
-          <li><a href="crew-management.html">Crew Management</a></li>
-          <li><a href="schedule-view.html">Schedule View</a></li>
-          <li><a href="reports-analytics.html">Reports &amp; Analytics</a></li>
-        </ul>
-      </article>
+    <section id="password-recovery" aria-labelledby="recovery-heading">
+      <h2 id="recovery-heading">Password &amp; Access Support</h2>
+      <p>Contact the SkyPulse IT Dispatch Service Desk (ext. <strong>4400</strong>) or <a href="../passenger/contact.html">Support Desk</a> for credential resets.</p>
     </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer id="footer" role="contentinfo">
-    <div>
-      <p><small>&copy; 2026 SkyPulse Airlines, Inc. | Staff Portal | <a href="../../index.html">Public Website</a></small></p>
-    </div>
+  <footer class="staff-footer" role="contentinfo">
+    <hr>
+    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
+    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
   </footer>
-
 </body>
 </html>

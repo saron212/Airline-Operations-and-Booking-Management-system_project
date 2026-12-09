@@ -1,0 +1,11 @@
+Section,Metric/Flight,Category/Route,Assigned_or_Count,Available_or_Open,Rate_or_Status
+Crew Utilization,Captain,24 Roster,19,5,79%
+Crew Utilization,First Officer,24 Roster,18,6,75%
+Crew Utilization,Cabin Crew,72 Roster,58,14,81%
+Crew Utilization,Flight Engineer,8 Roster,5,3,63%
+Flight Coverage,ET-302,ADD - NBO (5 Req),5,0,100%
+Flight Coverage,ET-700,ADD - LHR (7 Req),5,2,71%
+Flight Coverage,ET-600,ADD - DXB (6 Req),4,2,67%
+Renewal Alerts,CR-1003 Meron Alemu,Cabin Crew Safety Attestation,2026-12-10,Expiring Soon,Schedule Recurrent Training
+Renewal Alerts,CR-1012 Fikru Desta,Class 1 Medical Clearance,2026-11-20,Expiring Soon,Confirm AME Examination
+Renewal Alerts,CR-1021 Selamawit Bekele,Boeing 787-9 Type Rating,2026-11-15,Review Required,Complete Simulator Check

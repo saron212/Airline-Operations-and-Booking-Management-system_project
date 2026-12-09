@@ -3,94 +3,149 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Staff operations dashboard for SkyPulse Airlines. Monitor flights, crew status, and operational metrics.">
-  <meta name="author" content="AASTU Software Engineering Team">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="SkyPulse Airlines Staff Operations Dashboard - Monitor active flights, dispatch status, and operational alerts.">
+  <meta name="author" content="SkyPulse Airlines">
+  <meta property="og:title" content="Operations Dashboard | SkyPulse Airlines Staff Portal">
+  <meta property="og:description" content="Monitor live fleet operations, dispatch readiness, and schedule alerts across SkyPulse Airlines.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SkyPulse Airlines">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
   <title>Operations Dashboard | SkyPulse Airlines Staff Portal</title>
 </head>
-<body>
+<body class="staff-portal">
+  <header class="staff-header" role="banner">
+    <div class="staff-header__inner">
+      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
+        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
+        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
+      </a>
 
-  <!-- Skip Navigation -->
-  <nav aria-label="Skip links" class="skip-navigation">
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-  </nav>
-
-  <!-- Header -->
-  <header id="header" role="banner">
-    <div class="header-brand">
-      <a href="../../index.html"><strong>SkyPulse</strong> Airlines</a>
-      <p>Operations Dashboard</p>
+      <nav role="navigation" aria-label="Staff Navigation">
+        <a href="dashboard.html" aria-current="page">Dashboard</a>
+        <span aria-hidden="true"> | </span>
+        <a href="flights-management.html">Flight Management</a>
+        <span aria-hidden="true"> | </span>
+        <a href="crew-management.html">Crew Management</a>
+        <span aria-hidden="true"> | </span>
+        <a href="crew-assignment.html">Crew Assignment</a>
+        <span aria-hidden="true"> | </span>
+        <a href="schedule-view.html">Schedule</a>
+        <span aria-hidden="true"> | </span>
+        <a href="reports-analytics.html">Reports &amp; Analytics</a>
+        <span aria-hidden="true"> | </span>
+        <a href="login.html">Sign Out</a>
+      </nav>
     </div>
-    <nav id="staff-navigation" role="navigation" aria-label="Staff Navigation">
-      <ul role="menubar">
-        <li role="none"><a href="dashboard.html" role="menuitem" aria-current="page">Dashboard</a></li>
-        <li role="none"><a href="flights-management.html" role="menuitem">Flights</a></li>
-        <li role="none"><a href="crew-management.html" role="menuitem">Crew</a></li>
-        <li role="none"><a href="schedule-view.html" role="menuitem">Schedule</a></li>
-        <li role="none"><a href="reports-analytics.html" role="menuitem">Reports</a></li>
-        <li role="none"><a href="login.html" role="menuitem">Logout</a></li>
-      </ul>
-    </nav>
   </header>
 
-  <!-- Main Content -->
   <main id="main-content" role="main">
-    <h1>Operations Dashboard</h1>
-    <p>Welcome to the SkyPulse Airlines operations management system.</p>
-    
-    <section aria-labelledby="today-overview">
-      <h2 id="today-overview">Today's Overview</h2>
-      <p><strong>Date:</strong> <time datetime="2026-12-08">December 8, 2026</time></p>
-      
+    <nav aria-label="Breadcrumb">
+      <p><a href="dashboard.html" aria-current="page">Dashboard</a></p>
+    </nav>
+
+    <section aria-labelledby="welcome-heading">
+      <h1 id="welcome-heading">Operations Control Dashboard</h1>
+      <p>Fleet dispatch summary, active departures watch, and crew alerts for Addis Ababa Hub (ADD).</p>
+    </section>
+
+    <section aria-labelledby="flight-status-heading">
+      <h2 id="flight-status-heading">Dispatch Status Overview</h2>
+
       <article>
-        <h3>Flight Status Summary</h3>
-        <dl>
-          <dt>Total Flights Today</dt>
-          <dd>42 scheduled flights</dd>
-          
-          <dt>On-Time Departures</dt>
-          <dd>38 flights (90.5%)</dd>
-          
-          <dt>Delayed</dt>
-          <dd>3 flights</dd>
-          
-          <dt>Cancelled</dt>
-          <dd>1 flight (weather)</dd>
-        </dl>
+        <h3>Total Sectors</h3>
+        <p id="total-flights">4</p>
       </article>
-      
+
       <article>
-        <h3>Crew Status</h3>
-        <dl>
-          <dt>Active Crew Members</dt>
-          <dd>120 personnel on duty</dd>
-          
-          <dt>Available</dt>
-          <dd>15 standby crew</dd>
-          
-          <dt>On Rest</dt>
-          <dd>45 crew members</dd>
-        </dl>
+        <h3>On Time</h3>
+        <p id="on-time-flights">1</p>
+      </article>
+
+      <article>
+        <h3>Scheduled</h3>
+        <p id="scheduled-flights">2</p>
+      </article>
+
+      <article>
+        <h3>Delayed</h3>
+        <p id="delayed-flights">1</p>
+      </article>
+
+      <article>
+        <h3>Cancelled</h3>
+        <p id="cancelled-flights">0</p>
       </article>
     </section>
-    
-    <section aria-labelledby="quick-actions">
-      <h2 id="quick-actions">Quick Actions</h2>
-      <nav aria-label="Dashboard Actions">
-        <ul>
-          <li><a href="flights-management.html">Manage Flights</a></li>
-          <li><a href="crew-assignment.html">Assign Crew</a></li>
-          <li><a href="reports-analytics.html">View Reports</a></li>
-          <li><a href="schedule-view.html">Check Schedule</a></li>
-        </ul>
-      </nav>
+
+    <section aria-labelledby="recent-flights-heading">
+      <h2 id="recent-flights-heading">Active Departures Watch</h2>
+
+      <table>
+        <caption>Scheduled international departures from Addis Ababa Bole (ADD)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Flight</th>
+            <th scope="col">Route</th>
+            <th scope="col">Aircraft</th>
+            <th scope="col">Departure (STD)</th>
+            <th scope="col">Status</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">ET-700</th>
+            <td>ADD &rarr; London Heathrow (LHR)</td>
+            <td>Boeing 787-9</td>
+            <td>08:30 EAT</td>
+            <td>On Time</td>
+            <td><a href="crew-assignment.html?flightId=ET-700">Review Crew</a></td>
+          </tr>
+          <tr>
+            <th scope="row">ET-302</th>
+            <td>ADD &rarr; Nairobi (NBO)</td>
+            <td>Boeing 737-800</td>
+            <td>09:30 EAT</td>
+            <td>Scheduled</td>
+            <td><a href="crew-assignment.html?flightId=ET-302">Review Crew</a></td>
+          </tr>
+          <tr>
+            <th scope="row">ET-600</th>
+            <td>ADD &rarr; Dubai (DXB)</td>
+            <td>Airbus A350-900</td>
+            <td>10:45 EAT</td>
+            <td>Delayed</td>
+            <td><a href="flights-management.html">Manage Delay</a></td>
+          </tr>
+          <tr>
+            <th scope="row">ET-610</th>
+            <td>ADD &rarr; Johannesburg (JNB)</td>
+            <td>Boeing 787-8</td>
+            <td>18:00 EAT</td>
+            <td>Scheduled</td>
+            <td><a href="crew-assignment.html?flightId=ET-610">Assign Crew</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="operational-alerts-heading">
+      <h2 id="operational-alerts-heading">Dispatch &amp; Crew Alerts</h2>
+      <ul>
+        <li><strong>Slot Delay:</strong> ET-600 (ADD &rarr; DXB) turnaround slot shifted.</li>
+        <li><strong>Open Crew Positions:</strong> ET-700 and ET-600 awaiting cabin crew confirmation in <a href="crew-assignment.html">Crew Assignment</a>.</li>
+        <li><strong>Expiring Clearances:</strong> 3 crew certifications require renewal review in <a href="reports-analytics.html#qualification-report-heading">Reports &amp; Analytics</a>.</li>
+      </ul>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer id="footer" role="contentinfo">
-    <p><small>&copy; 2026 SkyPulse Airlines | Staff Portal</small></p>
+  <footer class="staff-footer" role="contentinfo">
+    <hr>
+    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
+    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
   </footer>
-
 </body>
 </html>
