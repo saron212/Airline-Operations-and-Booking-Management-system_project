@@ -1,159 +1,107 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Retrieve and manage your existing SkyPulse Airlines reservations, tickets, check-in, and cancellations.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="My Bookings | SkyPulse Airlines">
-  <meta property="og:description" content="Search and manage your SkyPulse Airlines flight reservations and electronic tickets.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>My Bookings | SkyPulse Airlines</title>
+  <meta name="description" content="Explore a sample SkyPulse Airlines reservation and links to ticket, check-in, boarding pass, and cancellation examples.">
+  <link rel="icon" type="image/png" href="../../assets/images/icons/favicon-32x32.png">
+  <title>My bookings | SkyPulse Airlines</title>
 </head>
-<body class="booking-flow">
-  <header class="site-header" role="banner">
-    <div class="container site-header__inner">
-      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines
-      </a>
-
-      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
-        <a class="site-nav__link" href="../../index.html">Home</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="check-in.html">Online Check-In</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link site-nav__link--current" href="bookings-list.html" aria-current="page">My Bookings</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="contact.html">Contact Support</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a></p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="search-flights.html">Search flights</a></li>
+        <li><a href="bookings-list.html" aria-current="page">My bookings</a></li>
+        <li><a href="check-in.html">Check-in</a></li>
+        <li><a href="flight-status.html">Flight status</a></li>
+        <li><a href="contact.html">Help</a></li>
+        <li><a href="../staff/login.html">Staff portal</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main class="booking-main" id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="bookings-list.html" aria-current="location">My Bookings</a></p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li aria-current="page">My bookings</li>
+      </ol>
     </nav>
+    <h1>My bookings</h1>
+    <p>Explore one fictional reservation and its related documents. The historical sample below is displayed for every visitor.</p>
 
-    <header class="page-heading">
-      <h1 class="page-heading__title">My Bookings</h1>
-      <p class="page-heading__text">Search reservations by PNR code, surname, or status.</p>
-    </header>
-
-    <section class="panel" aria-labelledby="search-bookings-heading">
-      <h2 class="panel__title" id="search-bookings-heading">Find Reservation</h2>
-      <form class="booking-search" id="bookings-search-form" role="search" action="bookings-list.html" method="get" aria-labelledby="search-bookings-heading">
-        <div class="form-grid form-grid--search">
-          <div class="form-field">
-            <label class="form-field__label" for="booking-reference-search">PNR Reference</label>
-            <input class="form-field__input" id="booking-reference-search" name="bookingReference" type="text" autocomplete="off" placeholder="e.g. SKP987">
-          </div>
-          <div class="form-field">
-            <label class="form-field__label" for="last-name-search">Passenger Surname</label>
-            <input class="form-field__input" id="last-name-search" name="lastName" type="text" placeholder="e.g. Morgan" autocomplete="family-name">
-          </div>
-          <div class="form-field">
-            <label class="form-field__label" for="status-filter">Status</label>
-            <select class="form-field__input" id="status-filter" name="status">
-              <option value="">All Statuses</option>
-              <option value="confirmed">Confirmed</option>
-              <option value="checked-in">Checked In</option>
-              <option value="cancelled">Cancelled</option>
-              <option value="completed">Completed</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-actions">
-          <button class="button button--primary" type="submit">Search Bookings</button>
-          <a class="button button--secondary" href="bookings-list.html">Reset</a>
-        </div>
+    <section aria-labelledby="booking-search-heading">
+      <h2 id="booking-search-heading">Find a reservation</h2>
+      <p id="booking-search-note">Booking lookup is unavailable in this demonstration. Use fictional details to explore the form, or go directly to the sample reservation.</p>
+      <form id="booking-search-form" action="bookings-list.html" method="post" aria-describedby="booking-search-note">
+        <fieldset>
+          <legend>Reservation details</legend>
+          <p>
+            <label for="booking-reference-search">Booking reference (required)</label><br>
+            <input id="booking-reference-search" name="bookingReference" type="text" placeholder="SKP987" minlength="6" maxlength="6" pattern="[A-Za-z0-9]{6}" title="Six letters or numbers" autocomplete="off" required>
+          </p>
+          <p>
+            <label for="last-name-search">Passenger surname (required)</label><br>
+            <input id="last-name-search" name="lastName" type="text" placeholder="Smith" autocomplete="family-name" maxlength="100" required>
+          </p>
+        </fieldset>
+        <p><button type="submit" disabled>Booking lookup unavailable</button></p>
       </form>
+      <p><a href="#booking-results-heading">View sample reservation SKP987</a></p>
     </section>
 
-    <section class="panel" aria-labelledby="booking-results-heading">
-      <h2 class="panel__title" id="booking-results-heading">Reservations</h2>
-      <p class="results-status" id="booking-results-status" aria-live="polite">Showing 2 reservations.</p>
-
-      <div class="table-scroll" tabindex="0" role="region" aria-label="Booking results table">
-        <table class="data-table">
-          <caption>Passenger bookings and self-service actions</caption>
-          <thead>
-            <tr>
-              <th scope="col">PNR</th>
-              <th scope="col">Flight</th>
-              <th scope="col">Route</th>
-              <th scope="col">Departure</th>
-              <th scope="col">Passenger</th>
-              <th scope="col">Status</th>
-              <th scope="col">Actions</th>
-            </tr>
-          </thead>
-          <tbody id="bookings-results" data-bookings-results>
-            <tr>
-              <th scope="row">SKP987</th>
-              <td>ET-700</td>
-              <td>ADD &rarr; LHR</td>
-              <td><time datetime="2026-11-20T08:30:00+03:00">Nov 20, 2026 &bull; 08:30 EAT</time></td>
-              <td>Alex Morgan (1 Adult)</td>
-              <td>Confirmed</td>
-              <td>
-                <a href="booking-confirmation.html?pnr=SKP987">Ticket</a> &bull;
-                <a href="check-in.html?pnr=SKP987&amp;lastName=Morgan">Check In</a> &bull;
-                <a href="booking-cancellation.html?pnr=SKP987">Cancel</a>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">SKP412</th>
-              <td>ET-302</td>
-              <td>ADD &rarr; NBO</td>
-              <td><time datetime="2026-12-15T09:30:00+03:00">Dec 15, 2026 &bull; 09:30 EAT</time></td>
-              <td>Alex Morgan (1 Adult)</td>
-              <td>Checked In</td>
-              <td>
-                <a href="boarding-pass.html?pnr=SKP412">Boarding Pass</a> &bull;
-                <a href="flight-status.html?flightNumber=ET-302">Status</a> &bull;
-                <a href="booking-cancellation.html?pnr=SKP412">Cancel</a>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p><a href="search-flights.html">Search &amp; Book Another Flight &rarr;</a></p>
+    <section aria-labelledby="booking-results-heading">
+      <h2 id="booking-results-heading">Sample reservation</h2>
+      <table>
+        <caption>Fictional reservation for John Smith; all times are East Africa Time (UTC+03:00)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Reference</th>
+            <th scope="col">Flight and route</th>
+            <th scope="col">Departure</th>
+            <th scope="col">Example status</th>
+          </tr>
+        </thead>
+        <tbody id="bookings-results">
+          <tr>
+            <th scope="row">SKP987</th>
+            <td>ET-302 · Addis Ababa (ADD) to Nairobi (NBO)</td>
+            <td><time datetime="2026-11-20T09:30:00+03:00">20 November 2026, 09:30 EAT</time></td>
+            <td>Confirmed</td>
+          </tr>
+        </tbody>
+      </table>
+      <dl>
+        <dt>Passenger</dt>
+        <dd>John Smith · one adult</dd>
+        <dt>Cabin and seat</dt>
+        <dd>Economy Standard · seat 12A</dd>
+        <dt>Sample total</dt>
+        <dd>USD 260.00</dd>
+      </dl>
+      <ul>
+        <li><a href="booking-confirmation.html">View the sample ticket confirmation</a></li>
+        <li><a href="check-in.html">Explore check-in</a></li>
+        <li><a href="boarding-pass.html">View a sample boarding pass</a></li>
+        <li><a href="booking-cancellation.html">Review the cancellation example</a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="site-footer" role="contentinfo">
+  <footer>
     <hr>
-    <nav aria-label="Footer Passenger Navigation">
-      <strong>Passenger Services:</strong>
-      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
-      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
-      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
-      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
-      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
-      <a href="../staff/login.html">Staff Portal</a>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="contact.html">Help and travel information</a></li>
+        <li><a href="../guide.html">Website guide</a></li>
+        <li><a href="../../index.html#travel-resources">Travel resources</a></li>
+      </ul>
     </nav>
-    <nav aria-label="Footer Legal Navigation">
-      <strong>Legal &amp; Travel Policies:</strong>
-      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
-    </nav>
-    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
 </body>
 </html>

@@ -1,183 +1,94 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Electronic ticket confirmation, PNR reference, itinerary summary, and next steps with SkyPulse Airlines.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Booking Confirmation | SkyPulse Airlines">
-  <meta property="og:description" content="Confirmed reservation PNR reference and electronic ticket receipt with SkyPulse Airlines.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Booking Confirmation | SkyPulse Airlines</title>
+  <meta name="description" content="Read a sample SkyPulse Airlines booking confirmation, itinerary, passenger details, and ticket download.">
+  <link rel="icon" type="image/png" href="../../assets/images/icons/favicon-32x32.png">
+  <title>Sample booking confirmation | SkyPulse Airlines</title>
 </head>
-<body class="booking-flow">
-  <header class="site-header" role="banner">
-    <div class="container site-header__inner">
-      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines
-      </a>
-
-      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
-        <a class="site-nav__link" href="../../index.html">Home</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="check-in.html">Online Check-In</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link site-nav__link--current" href="bookings-list.html" aria-current="page">My Bookings</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="contact.html">Contact Support</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a></p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="search-flights.html">Search flights</a></li>
+        <li><a href="bookings-list.html">My bookings</a></li>
+        <li><a href="check-in.html">Check-in</a></li>
+        <li><a href="flight-status.html">Flight status</a></li>
+        <li><a href="contact.html">Help</a></li>
+        <li><a href="../staff/login.html">Staff portal</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main class="booking-main" id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">&rsaquo;</span> <a href="booking-form.html">Book a Flight</a> <span aria-hidden="true">&rsaquo;</span> <a href="booking-confirmation.html" aria-current="location">Confirmation</a></p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="booking-form.html">Passenger reservation</a></li>
+        <li aria-current="page">Sample booking confirmation</li>
+      </ol>
     </nav>
+    <h1>Sample booking confirmation</h1>
+    <p>This example shows how a completed reservation would appear. No booking has been created, payment collected, or email sent.</p>
 
-    <header class="page-heading">
-      <h1 class="page-heading__title">Booking Confirmation</h1>
-      <p class="page-heading__text">Booking Step 2 of 3: Confirmed &amp; Ticketed &bull; Online check-in opens 24 hours before departure.</p>
-    </header>
-
-    <section class="panel" aria-labelledby="confirmation-status-heading">
-      <h2 class="panel__title" id="confirmation-status-heading">e-Ticket Status</h2>
-      <div id="confirmation-status" data-confirmation-status>
-        <dl class="summary-list">
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Booking Reference (PNR)</dt>
-            <dd class="summary-list__detail"><strong>SKP987</strong></dd>
-          </div>
-          <div class="summary-list__row">
-            <dt class="summary-list__term">e-Ticket Number</dt>
-            <dd class="summary-list__detail">071-2345678901</dd>
-          </div>
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Status</dt>
-            <dd class="summary-list__detail"><mark>Confirmed &amp; Ticketed</mark></dd>
-          </div>
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Receipt Sent To</dt>
-            <dd class="summary-list__detail">alex.morgan@example.com</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="panel" aria-labelledby="confirmation-flight-summary-heading">
-      <h2 class="panel__title" id="confirmation-flight-summary-heading">Flight Summary</h2>
-      <div id="confirmation-flight-summary" data-confirmation-flight-summary>
-        <dl class="summary-list">
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Flight</dt>
-            <dd class="summary-list__detail">ET-700 &bull; SkyPulse Airlines (Boeing 787-9 Dreamliner)</dd>
-          </div>
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Departure</dt>
-            <dd class="summary-list__detail">Nov 20, 2026 &bull; <time datetime="2026-11-20T08:30:00+03:00">08:30 EAT</time> &bull; Addis Ababa Bole (ADD, T2)</dd>
-          </div>
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Arrival</dt>
-            <dd class="summary-list__detail">Nov 20, 2026 &bull; <time datetime="2026-11-20T13:15:00Z">13:15 GMT</time> &bull; London Heathrow (LHR, T2)</dd>
-          </div>
-          <div class="summary-list__row">
-            <dt class="summary-list__term">Duration &amp; Baggage</dt>
-            <dd class="summary-list__detail">7h 45m Non-Stop &bull; 2 &times; 23 kg Checked + 7 kg Cabin Bag</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="panel" aria-labelledby="confirmation-passengers-heading">
-      <h2 class="panel__title" id="confirmation-passengers-heading">Passengers &amp; Seats</h2>
-      <div class="table-scroll" tabindex="0" role="region" aria-label="Passenger and seat details table">
-        <table class="data-table data-table--compact">
-          <caption>Passengers registered under PNR SKP987</caption>
-          <thead>
-            <tr>
-              <th scope="col">Passenger Name</th>
-              <th scope="col">Type</th>
-              <th scope="col">Cabin Class</th>
-              <th scope="col">Seat</th>
-            </tr>
-          </thead>
-          <tbody id="confirmation-passengers" data-confirmation-passengers>
-            <tr>
-              <td>Alex Morgan</td>
-              <td>Adult</td>
-              <td>Economy Standard</td>
-              <td><strong>12A</strong> (Window)</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="panel" aria-labelledby="confirmation-fare-summary-heading">
-      <h2 class="panel__title" id="confirmation-fare-summary-heading">Payment Receipt</h2>
-      <dl class="summary-list">
-        <div class="summary-list__row">
-          <dt class="summary-list__term">Base Airfare</dt>
-          <dd class="summary-list__detail" data-confirmation-fare-subtotal>$495.00 USD</dd>
-        </div>
-        <div class="summary-list__row">
-          <dt class="summary-list__term">Taxes &amp; Airport Charges</dt>
-          <dd class="summary-list__detail" data-confirmation-taxes-and-fees>$85.00 USD</dd>
-        </div>
-        <div class="summary-list__row summary-list__row--total">
-          <dt class="summary-list__term">Total Paid</dt>
-          <dd class="summary-list__detail" data-confirmation-total>$580.00 USD</dd>
-        </div>
+    <section aria-labelledby="confirmation-status-heading">
+      <h2 id="confirmation-status-heading">Reservation summary</h2>
+      <dl id="confirmation-status">
+        <dt>Sample booking reference</dt>
+        <dd><strong>SKP987</strong></dd>
+        <dt>Passenger</dt>
+        <dd>John Smith · one adult</dd>
+        <dt>Example status</dt>
+        <dd>Confirmed</dd>
+        <dt>Cabin and seat</dt>
+        <dd>Economy Standard · 12A, window</dd>
+        <dt>Sample total</dt>
+        <dd>USD 260.00, including USD 35.00 in taxes and charges</dd>
       </dl>
-      <p class="panel__note">Review <a href="flight-details.html#cancellation-policy-heading">ET-700 Cancellation &amp; Fare Terms</a>.</p>
     </section>
 
-    <section class="panel" aria-labelledby="next-steps-heading">
-      <h2 class="panel__title" id="next-steps-heading">Next Steps</h2>
-      <nav aria-label="Booking next steps">
-        <p class="action-list">
-          <a class="action-list__link" href="../../assets/documents/skypulse-eticket-SKP987.pdf" download="SkyPulse-ETicket-SKP987.pdf" type="application/pdf">Download e-Ticket Receipt (PDF)</a> <span aria-hidden="true">|</span>
-          <a class="action-list__link" href="check-in.html?pnr=SKP987&amp;lastName=Morgan">Online Check-In</a> <span aria-hidden="true">|</span>
-          <a class="action-list__link" href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-          <a class="action-list__link" href="booking-cancellation.html?pnr=SKP987">Cancel Booking</a> <span aria-hidden="true">|</span>
-          <a class="action-list__link" href="search-flights.html">Search Another Flight</a>
-        </p>
-      </nav>
+    <section aria-labelledby="confirmation-flight-summary-heading">
+      <h2 id="confirmation-flight-summary-heading">Itinerary</h2>
+      <dl id="confirmation-flight-summary">
+        <dt>Flight</dt>
+        <dd>ET-302 · Boeing 737-800</dd>
+        <dt>Departure</dt>
+        <dd>Addis Ababa Bole (ADD), Terminal 2 · <time datetime="2026-11-20T09:30:00+03:00">20 November 2026, 09:30 EAT</time></dd>
+        <dt>Arrival</dt>
+        <dd>Nairobi Jomo Kenyatta (NBO) · <time datetime="2026-11-20T11:40:00+03:00">20 November 2026, 11:40 EAT</time></dd>
+        <dt>Duration</dt>
+        <dd>2 hours 10 minutes, non-stop</dd>
+        <dt>Sample baggage allowance</dt>
+        <dd>Two checked bags up to 23 kg each and one cabin bag up to 7 kg</dd>
+      </dl>
+      <p>The historical itinerary is for demonstration and is not valid for travel.</p>
+    </section>
+
+    <section aria-labelledby="confirmation-documents-heading">
+      <h2 id="confirmation-documents-heading">Ticket example and next steps</h2>
+      <p><a href="../../assets/documents/skypulse-eticket-SKP987.pdf" type="application/pdf" download>Download an example electronic ticket (PDF)</a>. The existing document is a separate sample and may show different itinerary or passenger details.</p>
+      <ol>
+        <li><a href="bookings-list.html">Review the sample reservation</a>.</li>
+        <li><a href="check-in.html">Explore the check-in form</a>.</li>
+        <li><a href="boarding-pass.html">View the sample boarding pass</a>.</li>
+      </ol>
     </section>
   </main>
 
-  <footer class="site-footer" role="contentinfo">
+  <footer>
     <hr>
-    <nav aria-label="Footer Passenger Navigation">
-      <strong>Passenger Services:</strong>
-      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
-      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
-      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
-      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
-      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
-      <a href="../staff/login.html">Staff Portal</a>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="contact.html">Help and travel information</a></li>
+        <li><a href="../guide.html">Website guide</a></li>
+        <li><a href="../../index.html#travel-resources">Travel resources</a></li>
+      </ul>
     </nav>
-    <nav aria-label="Footer Legal Navigation">
-      <strong>Legal &amp; Travel Policies:</strong>
-      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
-    </nav>
-    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
 </body>
 </html>

@@ -1,151 +1,93 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SkyPulse Airlines electronic boarding pass with gate allocation, boarding window, seat assignment, and barcode verification.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Digital Boarding Pass | SkyPulse Airlines">
-  <meta property="og:description" content="Electronic boarding pass with gate number, seat assignment, and IATA barcode verification.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Digital Boarding Pass | SkyPulse Airlines</title>
+  <meta name="description" content="Read a sample SkyPulse Airlines boarding pass with passenger, flight, seat, boarding time, and gate information.">
+  <link rel="icon" type="image/png" href="../../assets/images/icons/favicon-32x32.png">
+  <title>Sample boarding pass | SkyPulse Airlines</title>
 </head>
-<body class="passenger-portal">
-  <header class="site-header" role="banner">
-    <div class="container site-header__inner">
-      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines
-      </a>
-
-      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
-        <a class="site-nav__link" href="../../index.html">Home</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link site-nav__link--current" href="check-in.html" aria-current="page">Online Check-In</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="flight-status.html">Flight Status</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="bookings-list.html">My Bookings</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="contact.html">Contact Support</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a></p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="search-flights.html">Search flights</a></li>
+        <li><a href="bookings-list.html">My bookings</a></li>
+        <li><a href="check-in.html">Check-in</a></li>
+        <li><a href="flight-status.html">Flight status</a></li>
+        <li><a href="contact.html">Help</a></li>
+        <li><a href="../staff/login.html">Staff portal</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">&rsaquo;</span> <a href="boarding-pass.html" aria-current="location">Digital Boarding Pass</a></p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="check-in.html">Check-in</a></li>
+        <li aria-current="page">Sample boarding pass</li>
+      </ol>
     </nav>
+    <h1>Sample boarding pass</h1>
+    <p>This fictional boarding pass illustrates the information provided after check-in. It is not valid for travel.</p>
 
-    <section class="page-hero">
-      <div class="container">
-        <h1 class="page-hero__title">Electronic Boarding Pass</h1>
-        <p class="page-hero__description">Present this pass with your valid passport at security and departure gate boarding.</p>
-      </div>
+    <section aria-labelledby="boarding-pass-heading">
+      <h2 id="boarding-pass-heading">ET-302 · Addis Ababa to Nairobi</h2>
+      <dl>
+        <dt>Passenger</dt>
+        <dd>John Smith</dd>
+        <dt>Sample booking reference</dt>
+        <dd>SKP987</dd>
+        <dt>Historical flight date</dt>
+        <dd><time datetime="2026-11-20">20 November 2026</time></dd>
+        <dt>Departure</dt>
+        <dd>Addis Ababa Bole (ADD) · <time datetime="2026-11-20T09:30:00+03:00">09:30 EAT</time></dd>
+        <dt>Destination</dt>
+        <dd>Nairobi Jomo Kenyatta (NBO)</dd>
+        <dt>Boarding starts</dt>
+        <dd><time datetime="2026-11-20T08:45:00+03:00">08:45 EAT</time></dd>
+        <dt>Gate closes</dt>
+        <dd><time datetime="2026-11-20T09:10:00+03:00">09:10 EAT</time></dd>
+        <dt>Terminal and gate</dt>
+        <dd>Terminal 2 · Gate B12</dd>
+        <dt>Seat and cabin</dt>
+        <dd><strong>12A</strong> · Economy Standard · boarding group 3</dd>
+      </dl>
     </section>
 
-    <div class="container passenger-content">
+    <section aria-labelledby="verification-heading">
+      <h2 id="verification-heading">Barcode illustration</h2>
+      <figure>
+        <img src="../../assets/images/icons/boarding-barcode.png" alt="Example barcode showing the placement of a boarding credential; it cannot be used for travel." width="320" height="64">
+        <figcaption>Existing demonstration artwork; the image is independent of the sample reservation above.</figcaption>
+      </figure>
+    </section>
 
-      <section class="content-section" aria-labelledby="boarding-pass-heading">
-        <article class="boarding-pass">
-
-          <header class="boarding-pass__header">
-            <div>
-              <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="40" height="40">
-              <h2 id="boarding-pass-heading">SkyPulse Airlines &mdash; ET-302 (ADD &rarr; NBO)</h2>
-              <p><mark>Checked In &bull; Group 3</mark></p>
-            </div>
-          </header>
-
-          <dl class="boarding-details">
-            <div class="boarding-details__item">
-              <dt>Passenger</dt>
-              <dd>MORGAN / ALEX MR (Adult)</dd>
-            </div>
-            <div class="boarding-details__item">
-              <dt>PNR / e-Ticket</dt>
-              <dd>SKP412 &bull; 071-2345678902 &bull; SEQ 014</dd>
-            </div>
-            <div class="boarding-details__item">
-              <dt>Flight &amp; Date</dt>
-              <dd>ET-302 (Boeing 737-800) &bull; <time datetime="2026-12-15">Dec 15, 2026</time></dd>
-            </div>
-            <div class="boarding-details__item">
-              <dt>Departure / Boarding</dt>
-              <dd><time datetime="2026-12-15T09:30:00+03:00">09:30 EAT</time> (Boards 08:45 EAT; Gate closes 09:10 EAT)</dd>
-            </div>
-            <div class="boarding-details__item">
-              <dt>Terminal &amp; Gate</dt>
-              <dd>Terminal 2 &bull; Gate B12</dd>
-            </div>
-            <div class="boarding-details__item">
-              <dt>Assigned Seat &amp; Cabin</dt>
-              <dd><strong>12A</strong> (Economy Standard)</dd>
-            </div>
-          </dl>
-
-          <section class="boarding-pass__verification" aria-labelledby="verification-heading">
-            <h3 id="verification-heading">Gate Verification Barcode</h3>
-            <figure class="boarding-pass__barcode">
-              <img src="../../assets/images/icons/boarding-barcode.png" alt="IATA digital boarding verification barcode for reference SKP412-ET302-12A" width="320" height="64">
-              <figcaption><code>SKP412-ET302-12A</code></figcaption>
-            </figure>
-          </section>
-
-          <footer class="boarding-pass__footer">
-            <h3>Boarding Reminders</h3>
-            <ul>
-              <li>Gates close strictly 20 minutes prior to departure.</li>
-              <li>Carry lithium power banks in cabin baggage only (<a href="contact.html#baggage-policy">IATA DGR Rules</a>).</li>
-            </ul>
-          </footer>
-        </article>
-      </section>
-
-      <section class="content-section" aria-labelledby="boarding-actions-heading">
-        <h2 id="boarding-actions-heading">Actions</h2>
-        <p class="boarding-pass__actions">
-          <a href="../../assets/documents/skypulse-boarding-pass-ET302.pdf" download="SkyPulse-BoardingPass-ET302.pdf" type="application/pdf">Download Boarding Pass (PDF)</a> <span aria-hidden="true">|</span>
-          <a href="flight-status.html?flightNumber=ET-302">Live Flight Status (ET-302)</a> <span aria-hidden="true">|</span>
-          <a href="check-in.html?pnr=SKP412">Change Seat</a> <span aria-hidden="true">|</span>
-          <a href="bookings-list.html">My Bookings</a>
-        </p>
-      </section>
-
-    </div>
+    <section aria-labelledby="boarding-actions-heading">
+      <h2 id="boarding-actions-heading">Documents and travel information</h2>
+      <p><a href="../../assets/documents/skypulse-boarding-pass-ET302.pdf" type="application/pdf" download>Download an example boarding pass (PDF)</a>. The existing document is a separate sample and may show different passenger or travel details.</p>
+      <ul>
+        <li><a href="flight-status.html">View the sample flight status board</a>.</li>
+        <li><a href="check-in.html">Return to the check-in example</a>.</li>
+        <li><a href="contact.html#baggage-policy">Read baggage guidance</a>.</li>
+      </ul>
+    </section>
   </main>
 
-  <footer class="site-footer" role="contentinfo">
+  <footer>
     <hr>
-    <nav aria-label="Footer Passenger Navigation">
-      <strong>Passenger Services:</strong>
-      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
-      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
-      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
-      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
-      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
-      <a href="../staff/login.html">Staff Portal</a>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="contact.html">Help and travel information</a></li>
+        <li><a href="../guide.html">Website guide</a></li>
+        <li><a href="../../index.html#travel-resources">Travel resources</a></li>
+      </ul>
     </nav>
-    <nav aria-label="Footer Legal Navigation">
-      <strong>Legal &amp; Travel Policies:</strong>
-      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
-    </nav>
-    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
-
 </body>
 </html>

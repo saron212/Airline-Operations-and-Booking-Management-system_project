@@ -1,211 +1,69 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Track live SkyPulse Airlines flight status, departure times, terminal gates, and arrival schedules.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Flight Status | SkyPulse Airlines">
-  <meta property="og:description" content="Track live departure timelines, gates, and arrival status for SkyPulse Airlines flights.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read an illustrative ET-302 status record for the SkyPulse Airlines academic demonstration.">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Flight Status | SkyPulse Airlines</title>
+  <title>Sample flight status | SkyPulse Airlines</title>
 </head>
-<body class="passenger-portal">
-  <header class="site-header" role="banner">
-    <div class="container site-header__inner">
-      <a href="../../index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines
-      </a>
-
-      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
-        <a class="site-nav__link" href="../../index.html">Home</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="search-flights.html">Search Flights</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="check-in.html">Online Check-In</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link site-nav__link--current" href="flight-status.html" aria-current="page">Flight Status</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="bookings-list.html">My Bookings</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="contact.html">Contact Support</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="../staff/login.html">Staff Portal</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a></p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="search-flights.html">Search flights</a></li>
+        <li><a href="bookings-list.html">My bookings</a></li>
+        <li><a href="check-in.html">Check-in</a></li>
+        <li><a href="flight-status.html" aria-current="page">Flight status</a></li>
+        <li><a href="contact.html">Help</a></li>
+        <li><a href="../staff/login.html">Staff portal</a></li>
+      </ul>
+    </nav>
   </header>
-
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="../../index.html">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="flight-status.html" aria-current="location">Flight Status</a></p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li aria-current="page">Flight status</li>
+      </ol>
     </nav>
-
-    <section class="page-hero">
-      <div class="container">
-        <h1 class="page-hero__title">Live Flight Status &amp; Tracker</h1>
-        <p class="page-hero__description">Check scheduled departures, estimated arrival times, and airport terminal gates.</p>
-      </div>
+    <header>
+      <h1>Sample flight status</h1>
+      <p>All times and statuses on this page are fixed demonstration values, not live operational information.</p>
+    </header>
+    <section aria-labelledby="status-heading">
+      <h2 id="status-heading">ET-302, 20 November 2026</h2>
+      <table>
+        <caption>Illustrative status for the Addis Ababa to Nairobi sample flight</caption>
+        <tbody>
+          <tr><th scope="row">Route</th><td>Addis Ababa (ADD) to Nairobi (NBO)</td></tr>
+          <tr><th scope="row">Scheduled departure</th><td><time datetime="2026-11-20T09:30:00+03:00">09:30 EAT</time>, Terminal 2</td></tr>
+          <tr><th scope="row">Scheduled arrival</th><td><time datetime="2026-11-20T11:40:00+03:00">11:40 EAT</time></td></tr>
+          <tr><th scope="row">Aircraft</th><td>Boeing 737-800 (illustration)</td></tr>
+          <tr><th scope="row">Status</th><td><mark>Scheduled</mark> (sample value; not live)</td></tr>
+          <tr><th scope="row">Gate</th><td>Not provided; confirm directly with the operating airline</td></tr>
+        </tbody>
+      </table>
     </section>
-
-    <div class="container passenger-content">
-
-      <section class="content-section" aria-labelledby="flight-search-heading">
-        <h2 id="flight-search-heading">Find Flight</h2>
-
-        <form id="flight-status-form" class="form" action="flight-status.html#flight-results-heading" method="get">
-          <div class="form__group">
-            <label for="flight-number">Flight Number</label>
-            <input type="text" id="flight-number" name="flightNumber" value="ET-302" placeholder="e.g. ET-302" pattern="[A-Za-z0-9\-]{4,8}" autocomplete="off">
-          </div>
-
-          <div class="form__group">
-            <label for="departure-airport">Origin Airport (IATA)</label>
-            <input type="text" id="departure-airport" name="departure" list="status-airports" placeholder="e.g. ADD">
-          </div>
-
-          <div class="form__group">
-            <label for="arrival-airport">Destination Airport (IATA)</label>
-            <input type="text" id="arrival-airport" name="arrival" list="status-airports" placeholder="e.g. NBO">
-          </div>
-
-          <datalist id="status-airports">
-            <option value="ADD">Addis Ababa Bole International (ADD)</option>
-            <option value="NBO">Nairobi Jomo Kenyatta International (NBO)</option>
-            <option value="LHR">London Heathrow Airport (LHR)</option>
-            <option value="DXB">Dubai International Airport (DXB)</option>
-            <option value="JFK">New York John F. Kennedy (JFK)</option>
-            <option value="JNB">Johannesburg O.R. Tambo (JNB)</option>
-          </datalist>
-
-          <div class="form__group">
-            <label for="flight-date">Travel Date</label>
-            <input type="date" id="flight-date" name="flightDate" value="2026-12-15">
-          </div>
-
-          <button type="submit" class="button button--primary">Check Status</button>
-        </form>
-      </section>
-
-      <section class="content-section" aria-labelledby="flight-results-heading">
-        <h2 id="flight-results-heading">Selected Flight Information</h2>
-
-        <article class="flight-card">
-          <header class="flight-card__header">
-            <h3>ET-302 &bull; Addis Ababa (ADD) &rarr; Nairobi (NBO)</h3>
-            <p><mark>Scheduled &bull; On Time</mark></p>
-          </header>
-
-          <dl class="flight-details">
-            <div class="flight-details__item">
-              <dt>Schedule (2h 10m)</dt>
-              <dd><time datetime="2026-12-15T09:30:00+03:00">09:30 EAT</time> ADD &rarr; <time datetime="2026-12-15T11:40:00+03:00">11:40 EAT</time> NBO (Dec 15, 2026)</dd>
-            </div>
-            <div class="flight-details__item">
-              <dt>Terminal &amp; Gate</dt>
-              <dd>Terminal 2 &bull; Gate B12</dd>
-            </div>
-            <div class="flight-details__item">
-              <dt>Aircraft &amp; Check-In</dt>
-              <dd>Boeing 737-800 &bull; <a href="check-in.html?pnr=SKP412">Check In Online</a></dd>
-            </div>
-          </dl>
-
-          <footer class="flight-card__footer">
-            <p><a href="flight-details.html?flightId=ET-302">Flight Details &amp; Seat Layout &rarr;</a></p>
-          </footer>
-        </article>
-      </section>
-
-      <section class="content-section" aria-labelledby="flight-schedule-heading">
-        <h2 id="flight-schedule-heading">Departures from Addis Ababa (ADD)</h2>
-
-        <div class="table-container">
-          <table class="flight-table">
-            <caption>Scheduled Commercial Departures</caption>
-            <thead>
-              <tr>
-                <th scope="col">Flight</th>
-                <th scope="col">Destination</th>
-                <th scope="col">STD</th>
-                <th scope="col">STA</th>
-                <th scope="col">Aircraft</th>
-                <th scope="col">Status</th>
-                <th scope="col">Details</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <th scope="row">ET-700</th>
-                <td>London Heathrow (LHR)</td>
-                <td>08:30 EAT</td>
-                <td>13:15 GMT</td>
-                <td>Boeing 787-9</td>
-                <td>On Time</td>
-                <td><a href="flight-details.html?flightId=ET-700">View</a></td>
-              </tr>
-              <tr>
-                <th scope="row">ET-302</th>
-                <td>Nairobi (NBO)</td>
-                <td>09:30 EAT</td>
-                <td>11:40 EAT</td>
-                <td>Boeing 737-800</td>
-                <td>Scheduled</td>
-                <td><a href="flight-details.html?flightId=ET-302">View</a></td>
-              </tr>
-              <tr>
-                <th scope="row">ET-600</th>
-                <td>Dubai (DXB)</td>
-                <td>10:45 EAT</td>
-                <td>16:00 GST</td>
-                <td>Airbus A350-900</td>
-                <td>Delayed</td>
-                <td><a href="flight-details.html?flightId=ET-600">View</a></td>
-              </tr>
-              <tr>
-                <th scope="row">ET-610</th>
-                <td>Johannesburg (JNB)</td>
-                <td>18:00 EAT</td>
-                <td>22:20 SAST</td>
-                <td>Boeing 787-8</td>
-                <td>Scheduled</td>
-                <td><a href="flight-details.html?flightId=ET-610">View</a></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-    </div>
+    <section aria-labelledby="status-help-heading">
+      <h2 id="status-help-heading">For current flight information</h2>
+      <p>This static site cannot look up flights. Check the operating airline or airport for current schedules, delays, terminals and gate assignments.</p>
+      <p>See the <a href="flight-details.html">ET-302 sample itinerary</a> or read the <a href="../guide.html">website guide</a>.</p>
+    </section>
   </main>
-
-  <footer class="site-footer" role="contentinfo">
+  <footer>
     <hr>
-    <nav aria-label="Footer Passenger Navigation">
-      <strong>Passenger Services:</strong>
-      <a href="../../index.html">Home</a> <span aria-hidden="true">|</span>
-      <a href="search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
-      <a href="check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
-      <a href="flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
-      <a href="bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-      <a href="contact.html">Contact Support</a> <span aria-hidden="true">|</span>
-      <a href="../staff/login.html">Staff Portal</a>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="contact.html">Help and travel information</a></li>
+        <li><a href="../guide.html">Website guide</a></li>
+        <li><a href="../../index.html#travel-resources">Travel resources</a></li>
+      </ul>
     </nav>
-    <nav aria-label="Footer Legal Navigation">
-      <strong>Legal &amp; Travel Policies:</strong>
-      <a href="contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
-      <a href="contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
-    </nav>
-    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
-
 </body>
 </html>
