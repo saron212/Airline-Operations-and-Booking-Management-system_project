@@ -1,261 +1,113 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Review SkyPulse Airlines crew utilization metrics, flight staffing coverage, and license renewal alerts.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Crew Reports &amp; Analytics | SkyPulse Airlines Staff Portal">
-  <meta property="og:description" content="Analyze staffing coverage, crew utilization rates, and license renewal alerts.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
+  <meta name="description" content="Read example crew utilization, flight coverage and qualification records and download sample report files.">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Crew Reports &amp; Analytics | SkyPulse Airlines Staff Portal</title>
+  <title>Crew reports and analytics | SkyPulse Airlines</title>
 </head>
-<body class="staff-portal">
-  <header class="staff-header" role="banner">
-    <div class="staff-header__inner">
-      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
-      </a>
-
-      <nav role="navigation" aria-label="Staff Navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <span aria-hidden="true"> | </span>
-        <a href="flights-management.html">Flight Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-management.html">Crew Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-assignment.html">Crew Assignment</a>
-        <span aria-hidden="true"> | </span>
-        <a href="schedule-view.html">Schedule</a>
-        <span aria-hidden="true"> | </span>
-        <a href="reports-analytics.html" aria-current="page">Reports &amp; Analytics</a>
-        <span aria-hidden="true"> | </span>
-        <a href="login.html">Sign Out</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a> <small>Staff operations</small></p>
+    <nav aria-label="Staff">
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="flights-management.html">Flights</a></li>
+        <li><a href="crew-management.html">Crew</a></li>
+        <li><a href="crew-assignment.html">Assignments</a></li>
+        <li><a href="schedule-view.html">Schedule</a></li>
+        <li><a href="reports-analytics.html" aria-current="page">Reports</a></li>
+        <li><a href="login.html">Staff access</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="dashboard.html">Dashboard</a> <span aria-hidden="true">&rsaquo;</span> Reports &amp; Analytics</p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="dashboard.html">Staff operations</a></li>
+        <li aria-current="page">Crew reports and analytics</li>
+      </ol>
     </nav>
 
-    <header>
-      <h1>Crew Reports &amp; Analytics</h1>
-      <p>Crew utilization rates, sector staffing coverage, and certification renewal tracking.</p>
-    </header>
-
-    <section aria-labelledby="report-filters-heading">
-      <h2 id="report-filters-heading">Report Filters</h2>
-      <form id="report-filter-form" action="reports-analytics.html" method="get">
-        <div>
-          <label for="report-start-date">Start Date</label>
-          <input type="date" id="report-start-date" name="startDate" value="2026-11-01" required>
-        </div>
-
-        <div>
-          <label for="report-end-date">End Date</label>
-          <input type="date" id="report-end-date" name="endDate" value="2026-11-30" required>
-        </div>
-
-        <div>
-          <label for="report-type">Report Type</label>
-          <select id="report-type" name="reportType">
-            <option value="overview">Crew Overview</option>
-            <option value="utilization">Duty Utilization</option>
-            <option value="availability">Standby Availability</option>
-            <option value="qualifications">License &amp; Medical Compliance</option>
-            <option value="assignments">Flight Coverage</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="report-base">Home Base</label>
-          <select id="report-base" name="base">
-            <option value="">All Bases</option>
-            <option value="ADD">Addis Ababa (ADD)</option>
-            <option value="NBO">Nairobi (NBO)</option>
-            <option value="JIB">Djibouti (JIB)</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="report-role">Role</label>
-          <select id="report-role" name="role">
-            <option value="">All Roles</option>
-            <option value="captain">Captain</option>
-            <option value="first-officer">First Officer</option>
-            <option value="cabin-crew">Cabin Crew</option>
-            <option value="flight-engineer">Flight Engineer</option>
-          </select>
-        </div>
-
-        <button type="submit">Generate Report</button>
-        <a href="reports-analytics.html">Reset</a>
-      </form>
-    </section>
+    <h1>Crew reports and analytics</h1>
+    <p>These are fixed sample reports covering <time datetime="2026-11-01">1 November</time> through <time datetime="2026-11-30">30 November 2026</time>, not live data. Crew identities and records are provided only for this academic demonstration.</p>
 
     <section aria-labelledby="utilization-heading">
-      <h2 id="utilization-heading">Crew Utilization by Role</h2>
+      <h2 id="utilization-heading">Sample crew utilization</h2>
       <table>
-        <caption>Monthly crew duty utilization summary (Average: 78%)</caption>
-        <thead>
-          <tr>
-            <th scope="col">Role</th>
-            <th scope="col">Roster</th>
-            <th scope="col">Assigned</th>
-            <th scope="col">Available</th>
-            <th scope="col">Utilization</th>
-          </tr>
-        </thead>
+        <caption>Training dataset summary by crew role for November 2026 (average utilization: 78%)</caption>
+        <thead><tr><th scope="col">Role</th><th scope="col">Roster</th><th scope="col">Assigned</th><th scope="col">Available</th><th scope="col">Utilization</th></tr></thead>
         <tbody>
-          <tr>
-            <th scope="row">Captain</th>
-            <td>24</td>
-            <td>19</td>
-            <td>5</td>
-            <td>79%</td>
-          </tr>
-          <tr>
-            <th scope="row">First Officer</th>
-            <td>24</td>
-            <td>18</td>
-            <td>6</td>
-            <td>75%</td>
-          </tr>
-          <tr>
-            <th scope="row">Cabin Crew</th>
-            <td>72</td>
-            <td>58</td>
-            <td>14</td>
-            <td>81%</td>
-          </tr>
-          <tr>
-            <th scope="row">Flight Engineer</th>
-            <td>8</td>
-            <td>5</td>
-            <td>3</td>
-            <td>63%</td>
-          </tr>
+          <tr><th scope="row">Captain</th><td>24</td><td>19</td><td>5</td><td>79%</td></tr>
+          <tr><th scope="row">First officer</th><td>24</td><td>18</td><td>6</td><td>75%</td></tr>
+          <tr><th scope="row">Cabin crew</th><td>72</td><td>58</td><td>14</td><td>81%</td></tr>
+          <tr><th scope="row">Flight engineer</th><td>8</td><td>5</td><td>3</td><td>63%</td></tr>
         </tbody>
       </table>
     </section>
 
-    <section aria-labelledby="coverage-heading">
-      <h2 id="coverage-heading">Flight Staffing Coverage</h2>
+    <section id="coverage-heading" aria-labelledby="coverage-title">
+      <h2 id="coverage-title">Example flight staffing coverage</h2>
       <table>
-        <caption>Crew readiness across departures (92% fleet coverage)</caption>
-        <thead>
-          <tr>
-            <th scope="col">Flight</th>
-            <th scope="col">Route</th>
-            <th scope="col">Required</th>
-            <th scope="col">Assigned</th>
-            <th scope="col">Open</th>
-            <th scope="col">Coverage</th>
-          </tr>
-        </thead>
+        <caption>Staffing in selected sample training records</caption>
+        <thead><tr><th scope="col">Flight</th><th scope="col">Route</th><th scope="col">Required</th><th scope="col">Assigned</th><th scope="col">Open</th><th scope="col">Coverage</th></tr></thead>
         <tbody>
-          <tr>
-            <th scope="row">ET-302</th>
-            <td>ADD &ndash; NBO</td>
-            <td>5</td>
-            <td>5</td>
-            <td>0</td>
-            <td>100%</td>
-          </tr>
-          <tr>
-            <th scope="row">ET-700</th>
-            <td>ADD &ndash; LHR</td>
-            <td>7</td>
-            <td>5</td>
-            <td>2</td>
-            <td>71%</td>
-          </tr>
-          <tr>
-            <th scope="row">ET-600</th>
-            <td>ADD &ndash; DXB</td>
-            <td>6</td>
-            <td>4</td>
-            <td>2</td>
-            <td>67%</td>
-          </tr>
+          <tr><th scope="row">ET-302</th><td>ADD to NBO</td><td>5</td><td>5</td><td>0</td><td>100%</td></tr>
+          <tr><th scope="row">ET-700</th><td>ADD to LHR</td><td>7</td><td>5</td><td>2</td><td>71%</td></tr>
+          <tr><th scope="row">ET-600</th><td>ADD to DXB</td><td>6</td><td>4</td><td>2</td><td>67%</td></tr>
         </tbody>
       </table>
     </section>
 
     <section id="qualification-report-heading" aria-labelledby="qual-heading">
-      <h2 id="qual-heading">License &amp; Medical Renewal Alerts</h2>
+      <h2 id="qual-heading">Example qualification review</h2>
+      <p>Sample renewal dates are listed for training; they are not personnel records to act on.</p>
       <table>
-        <caption>Certifications approaching renewal deadlines</caption>
-        <thead>
-          <tr>
-            <th scope="col">Crew ID</th>
-            <th scope="col">Crew Member</th>
-            <th scope="col">Qualification</th>
-            <th scope="col">Expiry</th>
-            <th scope="col">Alert</th>
-            <th scope="col">Action</th>
-          </tr>
-        </thead>
+        <caption>Example qualification records and sample review prompts</caption>
+        <thead><tr><th scope="col">Crew ID</th><th scope="col">Crew member</th><th scope="col">Qualification</th><th scope="col">Example expiry</th><th scope="col">Sample notice</th><th scope="col">Example next step</th></tr></thead>
         <tbody>
-          <tr>
-            <th scope="row">CR-1003</th>
-            <td>Meron Alemu</td>
-            <td>Cabin Crew Safety Attestation</td>
-            <td><time datetime="2026-12-10">10 Dec 2026</time></td>
-            <td>Expiring Soon</td>
-            <td>Schedule Recurrent Training</td>
-          </tr>
-          <tr>
-            <th scope="row">CR-1012</th>
-            <td>Fikru Desta</td>
-            <td>Class 1 Medical Clearance</td>
-            <td><time datetime="2026-11-20">20 Nov 2026</time></td>
-            <td>Expiring Soon</td>
-            <td>Confirm AME Examination</td>
-          </tr>
-          <tr>
-            <th scope="row">CR-1021</th>
-            <td>Selamawit Bekele</td>
-            <td>Boeing 787-9 Type Rating</td>
-            <td><time datetime="2026-11-15">15 Nov 2026</time></td>
-            <td>Review Required</td>
-            <td>Complete Simulator Check</td>
-          </tr>
+          <tr><th scope="row">CR-1003</th><td>Meron Alemu</td><td>Cabin crew safety attestation</td><td><time datetime="2026-12-10">10 Dec 2026</time></td><td>Review</td><td>Check recurrent training record</td></tr>
+          <tr><th scope="row">CR-1012</th><td>Fikru Desta</td><td>Class 1 medical clearance</td><td><time datetime="2026-11-20">20 Nov 2026</time></td><td>Review</td><td>Check medical record</td></tr>
+          <tr><th scope="row">CR-1021</th><td>Selamawit Bekele</td><td>Boeing 787-9 type rating</td><td><time datetime="2026-11-15">15 Nov 2026</time></td><td>Review</td><td>Check simulator record</td></tr>
         </tbody>
       </table>
     </section>
 
     <section aria-labelledby="report-export-heading">
-      <h2 id="report-export-heading">Export Report</h2>
-      <p>
-        <strong>Direct Downloads:</strong>
-        <a href="../../assets/documents/skypulse-crew-analytics-report.csv" download="SkyPulse-Crew-Analytics-Report.csv" type="text/csv">Download CSV Report</a>
-        <span aria-hidden="true">|</span>
-        <a href="../../assets/documents/skypulse-crew-analytics-report.pdf" download="SkyPulse-Crew-Analytics-Report.pdf" type="application/pdf">Download PDF Summary</a>
-      </p>
-      <form id="report-export-form" action="reports-analytics.html" method="get">
-        <fieldset>
-          <legend>Format</legend>
-          <label for="format-csv"><input type="radio" id="format-csv" name="format" value="csv" checked> CSV</label>
-          <label for="format-pdf"><input type="radio" id="format-pdf" name="format" value="pdf"> PDF</label>
-        </fieldset>
-        <button type="submit">Prepare Report</button>
-      </form>
+      <h2 id="report-export-heading">Sample report downloads</h2>
+      <ul>
+        <li><a href="../../assets/documents/skypulse-crew-analytics-report.csv" download>Download sample crew analytics (CSV)</a></li>
+        <li><a href="../../assets/documents/skypulse-crew-analytics-report.pdf" download>Download sample crew analytics (PDF)</a></li>
+      </ul>
+      <p>The files are fixed teaching examples; downloading them does not create a personalized report.</p>
     </section>
+
+    <nav aria-label="Related staff pages">
+      <h2>Related staff pages</h2>
+      <ul>
+        <li><a href="crew-management.html#crew-roster-heading">Review example crew profiles</a></li>
+        <li><a href="crew-assignment.html#current-assignments-heading">Review example crew assignments</a></li>
+        <li><a href="schedule-view.html#weekly-schedule-heading">Review the weekly duty roster</a></li>
+        <li><a href="flights-management.html#schedule-heading">Open the sample flight schedule</a></li>
+      </ul>
+    </nav>
+
   </main>
 
-  <footer class="staff-footer" role="contentinfo">
+  <footer>
     <hr>
-    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
-    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="../../index.html">Passenger home</a></li>
+        <li><a href="../guide.html#staff-guide">Staff guide</a></li>
+        <li><a href="../passenger/contact.html">Help and travel information</a></li>
+      </ul>
+    </nav>
   </footer>
 </body>
 </html>

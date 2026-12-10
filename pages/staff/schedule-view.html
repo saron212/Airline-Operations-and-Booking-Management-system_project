@@ -1,188 +1,87 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="View SkyPulse Airlines flight deck and cabin crew duty rosters, weekly pairings, and rest periods.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Crew Duty Schedule | SkyPulse Airlines Staff Portal">
-  <meta property="og:description" content="Inspect crew duty periods, flight assignments, and standby availability across station bases.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
+  <meta name="description" content="Review a historical example weekly crew duty roster and a downloadable CSV.">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Crew Duty Schedule | SkyPulse Airlines Staff Portal</title>
+  <title>Crew schedule | SkyPulse Airlines</title>
 </head>
-<body class="staff-portal">
-  <header class="staff-header" role="banner">
-    <div class="staff-header__inner">
-      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
-      </a>
-
-      <nav role="navigation" aria-label="Staff Navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <span aria-hidden="true"> | </span>
-        <a href="flights-management.html">Flight Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-management.html">Crew Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-assignment.html">Crew Assignment</a>
-        <span aria-hidden="true"> | </span>
-        <a href="schedule-view.html" aria-current="page">Schedule</a>
-        <span aria-hidden="true"> | </span>
-        <a href="reports-analytics.html">Reports &amp; Analytics</a>
-        <span aria-hidden="true"> | </span>
-        <a href="login.html">Sign Out</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a> <small>Staff operations</small></p>
+    <nav aria-label="Staff">
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="flights-management.html">Flights</a></li>
+        <li><a href="crew-management.html">Crew</a></li>
+        <li><a href="crew-assignment.html">Assignments</a></li>
+        <li><a href="schedule-view.html" aria-current="page">Schedule</a></li>
+        <li><a href="reports-analytics.html">Reports</a></li>
+        <li><a href="login.html">Staff access</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="dashboard.html">Dashboard</a> <span aria-hidden="true">&rsaquo;</span> Crew Schedule</p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="dashboard.html">Staff operations</a></li>
+        <li aria-current="page">Crew schedule</li>
+      </ol>
     </nav>
 
-    <header>
-      <h1>Crew Duty Schedule</h1>
-      <p>Weekly flight pairings, standby availability, and FTL rest windows.</p>
-    </header>
+    <h1>Crew duty schedule</h1>
+    <p>This sample roster covers <time datetime="2026-11-15">15 November</time> to <time datetime="2026-11-21">21 November 2026</time>. It is for page demonstration only; confirm current schedules with an approved service.</p>
 
     <section aria-labelledby="schedule-summary-heading">
-      <h2 id="schedule-summary-heading">Weekly Summary</h2>
+      <h2 id="schedule-summary-heading">Example programme summary</h2>
+      <p>These sample totals describe the wider training dataset, not just the selected four-person roster below.</p>
       <dl>
-        <div>
-          <dt>Scheduled Duties</dt>
-          <dd>86</dd>
-        </div>
-        <div>
-          <dt>Standby Crew</dt>
-          <dd>94</dd>
-        </div>
-        <div>
-          <dt>FTL Rest Reviews</dt>
-          <dd>3</dd>
-        </div>
-        <div>
-          <dt>Open Positions</dt>
-          <dd>12</dd>
-        </div>
+        <dt>Scheduled duties in dataset</dt><dd>86</dd>
+        <dt>Standby crew in dataset</dt><dd>94</dd>
+        <dt>Rest reviews in dataset</dt><dd>3</dd>
+        <dt>Open positions in dataset</dt><dd>12</dd>
       </dl>
     </section>
 
-    <section aria-labelledby="schedule-filters-heading">
-      <h2 id="schedule-filters-heading">Filter Roster</h2>
-      <form id="schedule-filter-form" action="schedule-view.html" method="get">
-        <div>
-          <label for="schedule-date">Week Starting</label>
-          <input type="date" id="schedule-date" name="weekStarting" value="2026-11-15">
-        </div>
-
-        <div>
-          <label for="schedule-view-type">View</label>
-          <select id="schedule-view-type" name="view">
-            <option value="week">Weekly Roster</option>
-            <option value="day">Daily Duty</option>
-            <option value="list">Pairings List</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="schedule-base">Home Base</label>
-          <select id="schedule-base" name="base">
-            <option value="">All Bases</option>
-            <option value="ADD">Addis Ababa (ADD)</option>
-            <option value="NBO">Nairobi (NBO)</option>
-            <option value="JIB">Djibouti (JIB)</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="schedule-crew">Crew Member</label>
-          <select id="schedule-crew" name="crewId">
-            <option value="">All Crew</option>
-            <option value="CR-1001">CR-1001 &bull; Abel Bekele</option>
-            <option value="CR-1002">CR-1002 &bull; Hana Tadesse</option>
-            <option value="CR-1003">CR-1003 &bull; Meron Alemu</option>
-            <option value="CR-1004">CR-1004 &bull; Daniel Girma</option>
-          </select>
-        </div>
-
-        <button type="submit">Apply Filters</button>
-        <a href="schedule-view.html">Reset</a>
-      </form>
-    </section>
-
     <section aria-labelledby="weekly-schedule-heading">
-      <h2 id="weekly-schedule-heading">Weekly Duty Matrix (<time datetime="2026-11-15">15 Nov</time>&ndash;<time datetime="2026-11-21">21 Nov 2026</time>)</h2>
+      <h2 id="weekly-schedule-heading">Weekly duty roster</h2>
       <table>
-        <caption>Weekly flight pairings and statutory rest periods</caption>
+        <caption>Example duty assignments and availability for 15–21 November 2026</caption>
         <thead>
-          <tr>
-            <th scope="col">Crew Member</th>
-            <th scope="col">Sun 15</th>
-            <th scope="col">Mon 16</th>
-            <th scope="col">Tue 17</th>
-            <th scope="col">Wed 18</th>
-            <th scope="col">Thu 19</th>
-            <th scope="col">Fri 20</th>
-            <th scope="col">Sat 21</th>
-          </tr>
+          <tr><th scope="col">Crew member</th><th scope="col"><time datetime="2026-11-15">Sun 15 Nov</time></th><th scope="col"><time datetime="2026-11-16">Mon 16 Nov</time></th><th scope="col"><time datetime="2026-11-17">Tue 17 Nov</time></th><th scope="col"><time datetime="2026-11-18">Wed 18 Nov</time></th><th scope="col"><time datetime="2026-11-19">Thu 19 Nov</time></th><th scope="col"><time datetime="2026-11-20">Fri 20 Nov</time></th><th scope="col"><time datetime="2026-11-21">Sat 21 Nov</time></th></tr>
         </thead>
         <tbody>
-          <tr>
-            <th scope="row">Abel Bekele &bull; Captain</th>
-            <td>ET-302<br><small>09:30&ndash;11:40</small></td>
-            <td>Rest</td>
-            <td>ET-410<br><small>09:00&ndash;10:05</small></td>
-            <td>Rest</td>
-            <td>Available</td>
-            <td>ET-700<br><small>08:30&ndash;13:15</small></td>
-            <td>Rest</td>
-          </tr>
-          <tr>
-            <th scope="row">Hana Tadesse &bull; First Officer</th>
-            <td>ET-302<br><small>09:30&ndash;11:40</small></td>
-            <td>Rest</td>
-            <td>Available</td>
-            <td>ET-600<br><small>10:45&ndash;16:00</small></td>
-            <td>Rest</td>
-            <td>ET-720<br><small>10:00&ndash;11:25</small></td>
-            <td>Rest</td>
-          </tr>
-          <tr>
-            <th scope="row">Meron Alemu &bull; Cabin Crew</th>
-            <td>ET-302<br><small>09:30&ndash;11:40</small></td>
-            <td>Available</td>
-            <td>ET-410<br><small>09:00&ndash;10:05</small></td>
-            <td>Rest</td>
-            <td>Available</td>
-            <td>ET-700<br><small>08:30&ndash;13:15</small></td>
-            <td>Rest</td>
-          </tr>
-          <tr>
-            <th scope="row">Daniel Girma &bull; Captain</th>
-            <td>On Leave</td>
-            <td>On Leave</td>
-            <td>On Leave</td>
-            <td>Available</td>
-            <td>ET-600<br><small>10:45&ndash;16:00</small></td>
-            <td>Rest</td>
-            <td>Available</td>
-          </tr>
+          <tr><th scope="row">Abel Bekele, captain</th><td>ET-302, 09:30–11:40</td><td>Rest</td><td>ET-410, 09:00–10:05</td><td>Rest</td><td>Available</td><td>ET-700, 08:30–13:15</td><td>Rest</td></tr>
+          <tr><th scope="row">Hana Tadesse, first officer</th><td>ET-302, 09:30–11:40</td><td>Rest</td><td>Available</td><td>ET-600, 10:45–16:00</td><td>Rest</td><td>ET-720, 10:00–11:25</td><td>Rest</td></tr>
+          <tr><th scope="row">Meron Alemu, cabin crew</th><td>ET-302, 09:30–11:40</td><td>Available</td><td>ET-410, 09:00–10:05</td><td>Rest</td><td>Available</td><td>ET-700, 08:30–13:15</td><td>Rest</td></tr>
+          <tr><th scope="row">Daniel Girma, captain</th><td>On leave</td><td>On leave</td><td>On leave</td><td>Available</td><td>ET-600, 10:45–16:00</td><td>Rest</td><td>Available</td></tr>
         </tbody>
       </table>
-      <p><a href="../../assets/documents/skypulse-crew-duty-schedule.csv" download="SkyPulse-Crew-Duty-Schedule.csv" type="text/csv">Download Weekly Duty Roster (CSV)</a></p>
+      <p><a href="../../assets/documents/skypulse-crew-duty-schedule.csv" download>Download sample weekly duty roster (CSV)</a></p>
     </section>
+
+    <section aria-labelledby="rest-guidance-heading">
+      <h2 id="rest-guidance-heading">Using this schedule</h2>
+      <p>Duty and rest limits depend on applicable law and the complete duty record. This illustrative table is not a compliance calculation.</p>
+      <p><a href="crew-assignment.html">Review selected sample assignments</a></p>
+    </section>
+
   </main>
 
-  <footer class="staff-footer" role="contentinfo">
+  <footer>
     <hr>
-    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
-    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="../../index.html">Passenger home</a></li>
+        <li><a href="../guide.html#staff-guide">Staff guide</a></li>
+        <li><a href="../passenger/contact.html">Help and travel information</a></li>
+      </ul>
+    </nav>
   </footer>
 </body>
 </html>

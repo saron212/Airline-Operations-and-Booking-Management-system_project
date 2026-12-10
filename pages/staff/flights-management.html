@@ -1,273 +1,113 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Manage SkyPulse Airlines flight schedules, aircraft assignments, and departure statuses.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Flight Management | SkyPulse Airlines Staff Portal">
-  <meta property="og:description" content="Create, search, and manage commercial flight schedules on SkyPulse Airlines.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
+  <meta name="description" content="Review an example flight schedule from SkyPulse Airlines, with planning-form preview and staffing links.">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Flight Management | SkyPulse Airlines Staff Portal</title>
+  <title>Flight management | SkyPulse Airlines</title>
 </head>
-<body class="staff-portal">
-  <header class="staff-header" role="banner">
-    <div class="staff-header__inner">
-      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
-      </a>
-
-      <nav role="navigation" aria-label="Staff Navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <span aria-hidden="true"> | </span>
-        <a href="flights-management.html" aria-current="page">Flight Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-management.html">Crew Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-assignment.html">Crew Assignment</a>
-        <span aria-hidden="true"> | </span>
-        <a href="schedule-view.html">Schedule</a>
-        <span aria-hidden="true"> | </span>
-        <a href="reports-analytics.html">Reports &amp; Analytics</a>
-        <span aria-hidden="true"> | </span>
-        <a href="login.html">Sign Out</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a> <small>Staff operations</small></p>
+    <nav aria-label="Staff">
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="flights-management.html" aria-current="page">Flights</a></li>
+        <li><a href="crew-management.html">Crew</a></li>
+        <li><a href="crew-assignment.html">Assignments</a></li>
+        <li><a href="schedule-view.html">Schedule</a></li>
+        <li><a href="reports-analytics.html">Reports</a></li>
+        <li><a href="login.html">Staff access</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="dashboard.html">Dashboard</a> <span aria-hidden="true">&rsaquo;</span> Flight Management</p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="dashboard.html">Staff operations</a></li>
+        <li aria-current="page">Flight management</li>
+      </ol>
     </nav>
 
-    <section aria-labelledby="page-heading">
-      <h1 id="page-heading">Flight Schedule &amp; Route Management</h1>
-      <p>Schedule departures, update flight status, and allocate fleet equipment.</p>
+    <h1>Flight schedule and management</h1>
+    <p>The examples below show a historical, read-only operations snapshot dated <time datetime="2026-11-20">20 November 2026</time>. This page has no schedule-management service.</p>
+
+    <section aria-labelledby="dispatch-summary-heading">
+      <h2 id="dispatch-summary-heading">Dispatch summary</h2>
+      <dl>
+        <dt>Sample flights</dt>
+        <dd id="total-flights">4</dd>
+        <dt>On time</dt>
+        <dd id="on-time-flights">1</dd>
+        <dt>Scheduled</dt>
+        <dd id="scheduled-flights">2</dd>
+        <dt>Delayed</dt>
+        <dd id="delayed-flights">1</dd>
+        <dt>Cancelled</dt>
+        <dd id="cancelled-flights">0</dd>
+      </dl>
     </section>
 
-    <section aria-labelledby="flight-statistics-heading">
-      <h2 id="flight-statistics-heading">Dispatch Summary</h2>
-
-      <article>
-        <h3>Total Flights</h3>
-        <p id="total-flights">4</p>
-      </article>
-      <article>
-        <h3>Scheduled / On Time</h3>
-        <p id="scheduled-flights">3</p>
-      </article>
-      <article>
-        <h3>Delayed Flights</h3>
-        <p id="delayed-flights">1</p>
-      </article>
-      <article>
-        <h3>Cancelled Flights</h3>
-        <p id="cancelled-flights">0</p>
-      </article>
-    </section>
-
-    <section aria-labelledby="add-flight-heading">
-      <h2 id="add-flight-heading">Schedule Flight</h2>
-
-      <form id="add-flight-form" action="flights-management.html" method="get">
-        <div>
-          <label for="flight-number">Flight Number</label>
-          <input type="text" id="flight-number" name="flightNumber" placeholder="e.g. ET-700" pattern="[A-Za-z0-9\-]{4,8}" required>
-        </div>
-
-        <div>
-          <label for="departure-city">Origin (IATA)</label>
-          <input type="text" id="departure-city" name="departureCity" list="ops-airports" placeholder="e.g. ADD" required>
-        </div>
-
-        <div>
-          <label for="destination">Destination (IATA)</label>
-          <input type="text" id="destination" name="destination" list="ops-airports" placeholder="e.g. LHR" required>
-        </div>
-
-        <datalist id="ops-airports">
-          <option value="ADD">Addis Ababa Bole International (ADD)</option>
-          <option value="LHR">London Heathrow Airport (LHR)</option>
-          <option value="DXB">Dubai International Airport (DXB)</option>
-          <option value="JFK">New York John F. Kennedy (JFK)</option>
-          <option value="NBO">Nairobi Jomo Kenyatta (NBO)</option>
-          <option value="JNB">Johannesburg O.R. Tambo (JNB)</option>
-          <option value="JIB">Djibouti-Ambouli International (JIB)</option>
-        </datalist>
-
-        <div>
-          <label for="departure-date">Departure Date</label>
-          <input type="date" id="departure-date" name="departureDate" value="2026-11-20" required>
-        </div>
-
-        <div>
-          <label for="departure-time">STD Time</label>
-          <input type="time" id="departure-time" name="departureTime" value="08:30" required>
-        </div>
-
-        <div>
-          <label for="arrival-date">Arrival Date</label>
-          <input type="date" id="arrival-date" name="arrivalDate" value="2026-11-20" required>
-        </div>
-
-        <div>
-          <label for="arrival-time">STA Time</label>
-          <input type="time" id="arrival-time" name="arrivalTime" value="13:15" required>
-        </div>
-
-        <div>
-          <label for="aircraft">Aircraft</label>
-          <select id="aircraft" name="aircraft" required>
-            <option value="">Select aircraft</option>
-            <option value="Boeing 787-9">Boeing 787-9 Dreamliner</option>
-            <option value="Boeing 787-8">Boeing 787-8 Dreamliner</option>
-            <option value="Airbus A350-900">Airbus A350-900 XWB</option>
-            <option value="Boeing 777-300ER">Boeing 777-300ER</option>
-            <option value="Boeing 737-800">Boeing 737-800</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="flight-status">Status</label>
-          <select id="flight-status" name="flightStatus" required>
-            <option value="">Select status</option>
-            <option value="Scheduled">Scheduled</option>
-            <option value="On Time">On Time</option>
-            <option value="Delayed">Delayed</option>
-            <option value="Cancelled">Cancelled</option>
-            <option value="Completed">Completed</option>
-          </select>
-        </div>
-
-        <button type="submit">Add Flight</button>
-        <button type="reset">Clear</button>
-      </form>
-    </section>
-
-    <section aria-labelledby="search-flights-heading">
-      <h2 id="search-flights-heading">Search &amp; Filter Flights</h2>
-
-      <form id="flight-filter-form" action="flights-management.html" method="get">
-        <div>
-          <label for="flight-search">Flight or Destination</label>
-          <input type="search" id="flight-search" name="q" placeholder="e.g. ET-700 or LHR">
-        </div>
-
-        <div>
-          <label for="status-filter">Status Filter</label>
-          <select id="status-filter" name="statusFilter">
-            <option value="">All Flights</option>
-            <option value="Scheduled">Scheduled</option>
-            <option value="On Time">On Time</option>
-            <option value="Delayed">Delayed</option>
-            <option value="Cancelled">Cancelled</option>
-            <option value="Completed">Completed</option>
-          </select>
-        </div>
-
-        <button type="submit" id="search-button">Search</button>
-        <a href="flights-management.html" id="reset-button">Reset</a>
-      </form>
-    </section>
-
-    <section aria-labelledby="all-flights-heading">
-      <h2 id="all-flights-heading">Active Flight Schedule</h2>
-
+    <section aria-labelledby="schedule-heading">
+      <h2 id="schedule-heading">Sample departure schedule</h2>
+      <p>Departure and arrival times are shown in their respective airport time zones.</p>
       <table>
-        <caption>Scheduled flights and fleet controls</caption>
+        <caption>Example scheduled flights from Addis Ababa on 20 November 2026</caption>
         <thead>
-          <tr>
-            <th scope="col">Flight</th>
-            <th scope="col">Origin</th>
-            <th scope="col">Destination</th>
-            <th scope="col">Date</th>
-            <th scope="col">STD</th>
-            <th scope="col">STA</th>
-            <th scope="col">Aircraft</th>
-            <th scope="col">Status</th>
-            <th scope="col">Actions</th>
-          </tr>
+          <tr><th scope="col">Flight</th><th scope="col">Origin</th><th scope="col">Destination</th><th scope="col">Date</th><th scope="col">Departure</th><th scope="col">Arrival</th><th scope="col">Aircraft</th><th scope="col">Sample status</th><th scope="col">Roster</th></tr>
         </thead>
         <tbody id="flights-table-body">
-          <tr>
-            <th scope="row">ET-700</th>
-            <td>ADD</td>
-            <td>LHR</td>
-            <td><time datetime="2026-11-20">2026-11-20</time></td>
-            <td>08:30 EAT</td>
-            <td>13:15 GMT</td>
-            <td>Boeing 787-9 Dreamliner</td>
-            <td>On Time</td>
-            <td>
-              <a href="crew-assignment.html?flightId=ET-700">Assign Crew</a> <span aria-hidden="true">|</span>
-              <button type="button" class="edit-flight">Edit</button>
-              <button type="button" class="delete-flight">Delete</button>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row">ET-302</th>
-            <td>ADD</td>
-            <td>NBO</td>
-            <td><time datetime="2026-12-15">2026-12-15</time></td>
-            <td>09:30 EAT</td>
-            <td>11:40 EAT</td>
-            <td>Boeing 737-800</td>
-            <td>Scheduled</td>
-            <td>
-              <a href="crew-assignment.html?flightId=ET-302">Assign Crew</a> <span aria-hidden="true">|</span>
-              <button type="button" class="edit-flight">Edit</button>
-              <button type="button" class="delete-flight">Delete</button>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row">ET-600</th>
-            <td>ADD</td>
-            <td>DXB</td>
-            <td><time datetime="2026-11-20">2026-11-20</time></td>
-            <td>10:45 EAT</td>
-            <td>16:00 GST</td>
-            <td>Airbus A350-900</td>
-            <td>Delayed</td>
-            <td>
-              <a href="crew-assignment.html?flightId=ET-600">Assign Crew</a> <span aria-hidden="true">|</span>
-              <button type="button" class="edit-flight">Edit</button>
-              <button type="button" class="delete-flight">Delete</button>
-            </td>
-          </tr>
-          <tr>
-            <th scope="row">ET-610</th>
-            <td>ADD</td>
-            <td>JNB</td>
-            <td><time datetime="2026-12-15">2026-12-15</time></td>
-            <td>18:00 EAT</td>
-            <td>22:20 SAST</td>
-            <td>Boeing 787-8</td>
-            <td>Scheduled</td>
-            <td>
-              <a href="crew-assignment.html?flightId=ET-610">Assign Crew</a> <span aria-hidden="true">|</span>
-              <button type="button" class="edit-flight">Edit</button>
-              <button type="button" class="delete-flight">Delete</button>
-            </td>
-          </tr>
+          <tr><th scope="row">ET-700</th><td>ADD</td><td>LHR</td><td><time datetime="2026-11-20">20 Nov 2026</time></td><td><time datetime="2026-11-20T08:30:00+03:00">08:30 EAT</time></td><td><time datetime="2026-11-20T13:15:00+00:00">13:15 GMT</time></td><td>Boeing 787-9</td><td>On time</td><td><a href="crew-assignment.html#current-assignments-heading">View staffing</a></td></tr>
+          <tr><th scope="row">ET-302</th><td>ADD</td><td>NBO</td><td><time datetime="2026-11-20">20 Nov 2026</time></td><td><time datetime="2026-11-20T09:30:00+03:00">09:30 EAT</time></td><td><time datetime="2026-11-20T11:40:00+03:00">11:40 EAT</time></td><td>Boeing 737-800</td><td>Scheduled</td><td><a href="crew-assignment.html#current-assignments-heading">View staffing</a></td></tr>
+          <tr><th scope="row">ET-600</th><td>ADD</td><td>DXB</td><td><time datetime="2026-11-20">20 Nov 2026</time></td><td><time datetime="2026-11-20T10:45:00+03:00">10:45 EAT</time></td><td><time datetime="2026-11-20T16:00:00+04:00">16:00 GST</time></td><td>Airbus A350-900</td><td>Delayed</td><td><a href="crew-assignment.html#current-assignments-heading">View staffing</a></td></tr>
+          <tr><th scope="row">ET-610</th><td>ADD</td><td>JNB</td><td><time datetime="2026-11-20">20 Nov 2026</time></td><td><time datetime="2026-11-20T18:00:00+03:00">18:00 EAT</time></td><td><time datetime="2026-11-20T22:20:00+02:00">22:20 SAST</time></td><td>Boeing 787-8</td><td>Scheduled</td><td><a href="crew-assignment.html#current-assignments-heading">View staffing</a></td></tr>
         </tbody>
       </table>
     </section>
 
-    <section id="no-flights-message" hidden>
-      <p>No scheduled flights matched the filter.</p>
+    <section aria-labelledby="flight-form-heading">
+      <h2 id="flight-form-heading">Flight-planning form preview</h2>
+      <p id="flight-form-note">Scheduling requires an application service; this demonstration form is unavailable and will not submit data.</p>
+      <form id="add-flight-form" method="post" aria-describedby="flight-form-note">
+        <fieldset disabled>
+          <legend>New flight details</legend>
+          <p><label for="flight-number">Flight number</label> <input type="text" id="flight-number" name="flightNumber" placeholder="ET-700" pattern="[A-Za-z0-9-]{4,8}"></p>
+          <p><label for="departure-city">Origin (IATA)</label> <input type="text" id="departure-city" name="departureCity" placeholder="ADD"></p>
+          <p><label for="destination">Destination (IATA)</label> <input type="text" id="destination" name="destination" placeholder="LHR"></p>
+          <p><label for="departure-date">Departure date</label> <input type="date" id="departure-date" name="departureDate"></p>
+          <p><label for="departure-time">Departure time</label> <input type="time" id="departure-time" name="departureTime"></p>
+          <p><label for="aircraft">Aircraft type</label>
+          <select id="aircraft" name="aircraft"><option value="">Select an aircraft</option><option>Boeing 787-9</option><option>Boeing 787-8</option><option>Airbus A350-900</option><option>Boeing 777-300ER</option><option>Boeing 737-800</option></select></p>
+          <button type="submit">Scheduling unavailable</button>
+        </fieldset>
+      </form>
     </section>
+
+    <section aria-labelledby="flight-workflow-heading">
+      <h2 id="flight-workflow-heading">Related operations</h2>
+      <ul>
+        <li>Check the <a href="crew-assignment.html">sample crew assignments</a>.</li>
+        <li>Review the <a href="schedule-view.html">weekly duty roster</a>.</li>
+        <li>Compare staffing with <a href="reports-analytics.html#coverage-heading">sample coverage data</a>.</li>
+      </ul>
+    </section>
+
   </main>
 
-  <footer class="staff-footer" role="contentinfo">
+  <footer>
     <hr>
-    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
-    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="../../index.html">Passenger home</a></li>
+        <li><a href="../guide.html#staff-guide">Staff guide</a></li>
+        <li><a href="../passenger/contact.html">Help and travel information</a></li>
+      </ul>
+    </nav>
   </footer>
 </body>
 </html>

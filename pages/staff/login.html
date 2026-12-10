@@ -1,100 +1,77 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SkyPulse Airlines Staff Operations Portal Sign-In for authorized flight dispatchers and crew schedulers.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Staff Login | SkyPulse Airlines Staff Portal">
-  <meta property="og:description" content="Authorized staff authentication for SkyPulse Airlines flight dispatch and crew management.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
+  <meta name="description" content="Preview the staff access form and explore the SkyPulse Airlines sample operations dashboard.">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Staff Login | SkyPulse Airlines Staff Portal</title>
+  <title>Staff access | SkyPulse Airlines</title>
 </head>
-<body class="staff-portal">
-  <header class="staff-header" role="banner">
-    <div class="staff-header__inner">
-      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
-      </a>
-
-      <nav role="navigation" aria-label="Staff Portal Access Navigation">
-        <a href="../../index.html">Passenger Portal</a>
-        <span aria-hidden="true"> | </span>
-        <a href="login.html" aria-current="page">Staff Sign-In</a>
-        <span aria-hidden="true"> | </span>
-        <a href="../passenger/contact.html">Support Desk</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a> <small>Staff operations</small></p>
+    <nav aria-label="Staff">
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="flights-management.html">Flights</a></li>
+        <li><a href="crew-management.html">Crew</a></li>
+        <li><a href="crew-assignment.html">Assignments</a></li>
+        <li><a href="schedule-view.html">Schedule</a></li>
+        <li><a href="reports-analytics.html">Reports</a></li>
+        <li><a href="login.html" aria-current="page">Staff access</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
+    <nav aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="dashboard.html">Staff operations</a></li>
+        <li aria-current="page">Staff access</li>
+      </ol>
+    </nav>
+
+    <h1>Staff access</h1>
+    <p>Explore the staff operations demonstration. Account authentication is unavailable in this HTML edition.</p>
+    <p><a href="dashboard.html"><strong>Explore sample dashboard</strong></a></p>
+
     <section aria-labelledby="login-heading">
-      <h1 id="login-heading">Staff Operations Sign-In</h1>
-      <p>Sign in with your authorized corporate credentials to manage flights, crew assignments, and operational schedules.</p>
-
-      <form id="staff-login-form" action="dashboard.html" method="get">
-        <div>
-          <label for="email">Staff Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="e.g. dispatch@skypulse-airlines.com"
-            pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}"
-            maxlength="254"
-            autocomplete="username"
-            autocapitalize="none"
-            spellcheck="false"
-            title="Enter a corporate SkyPulse email address"
-            required
-          >
-        </div>
-
-        <div>
-          <label for="password">Password</label>
-          <input
-            type="password"
-            id="password"
-            name="password"
-            minlength="8"
-            pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&amp;])[A-Za-z\d@$!%*?&amp;]{8,}"
-            placeholder="Minimum 8 chars (upper, lower, digit, symbol)"
-            autocomplete="current-password"
-            title="Minimum 8 characters with uppercase, lowercase, digit, and symbol (@ $ ! % * ? &amp;)"
-            required
-          >
-          <button type="button" id="toggle-password">Show Password</button>
-        </div>
-
-        <div>
-          <input type="checkbox" id="remember-me" name="rememberMe">
-          <label for="remember-me">Keep signed in on this terminal</label>
-        </div>
-
-        <p><a href="#password-recovery">Forgot Password?</a></p>
-
-        <div id="login-error" role="alert" aria-live="polite" hidden></div>
-
-        <button type="submit">Sign In</button>
+      <h2 id="login-heading">Sign-in form preview</h2>
+      <p id="login-note">The form is disabled because this demonstration has no account service.</p>
+      <form id="staff-login-form" method="post" aria-describedby="login-note">
+        <fieldset disabled>
+          <legend>Staff credentials</legend>
+          <p>
+            <label for="email">Staff email</label>
+            <input type="email" id="email" name="email" autocomplete="username" maxlength="254" required>
+          </p>
+          <p>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" autocomplete="current-password" required>
+          </p>
+          <button type="submit">Sign in unavailable</button>
+        </fieldset>
       </form>
     </section>
 
     <section id="password-recovery" aria-labelledby="recovery-heading">
-      <h2 id="recovery-heading">Password &amp; Access Support</h2>
-      <p>Contact the SkyPulse IT Dispatch Service Desk (ext. <strong>4400</strong>) or <a href="../passenger/contact.html">Support Desk</a> for credential resets.</p>
+      <h2 id="recovery-heading">Access help</h2>
+      <p>Read the <a href="../guide.html#staff-guide">staff guide</a> for a tour of the available pages. This academic project does not issue staff accounts or reset passwords.</p>
     </section>
   </main>
 
-  <footer class="staff-footer" role="contentinfo">
+  <footer>
     <hr>
-    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
-    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="../../index.html">Passenger home</a></li>
+        <li><a href="../guide.html#staff-guide">Staff guide</a></li>
+        <li><a href="../passenger/contact.html">Help and travel information</a></li>
+      </ul>
+    </nav>
   </footer>
 </body>
 </html>

@@ -1,276 +1,107 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Manage flight deck and cabin crew profiles, ICAO type ratings, licenses, and availability.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="Crew Management | SkyPulse Airlines Staff Portal">
-  <meta property="og:description" content="Manage crew qualifications, type ratings, and base availability for SkyPulse Airlines.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
+  <meta name="description" content="Review example crew qualifications and roster entries; private staff details and record-management actions are not available in this demo.">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="../../assets/images/icons/apple-touch-icon.png">
-  <title>Crew Management | SkyPulse Airlines Staff Portal</title>
+  <title>Crew management | SkyPulse Airlines</title>
 </head>
-<body class="staff-portal">
-  <header class="staff-header" role="banner">
-    <div class="staff-header__inner">
-      <a href="../../index.html" class="staff-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="../../assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines <small>STAFF PORTAL</small>
-      </a>
-
-      <nav role="navigation" aria-label="Staff Navigation">
-        <a href="dashboard.html">Dashboard</a>
-        <span aria-hidden="true"> | </span>
-        <a href="flights-management.html">Flight Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-management.html" aria-current="page">Crew Management</a>
-        <span aria-hidden="true"> | </span>
-        <a href="crew-assignment.html">Crew Assignment</a>
-        <span aria-hidden="true"> | </span>
-        <a href="schedule-view.html">Schedule</a>
-        <span aria-hidden="true"> | </span>
-        <a href="reports-analytics.html">Reports &amp; Analytics</a>
-        <span aria-hidden="true"> | </span>
-        <a href="login.html">Sign Out</a>
-      </nav>
-    </div>
+<body>
+  <a href="#main-content">Skip to main content</a>
+  <header>
+    <p><a href="../../index.html"><img src="../../assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a> <small>Staff operations</small></p>
+    <nav aria-label="Staff">
+      <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="flights-management.html">Flights</a></li>
+        <li><a href="crew-management.html" aria-current="page">Crew</a></li>
+        <li><a href="crew-assignment.html">Assignments</a></li>
+        <li><a href="schedule-view.html">Schedule</a></li>
+        <li><a href="reports-analytics.html">Reports</a></li>
+        <li><a href="login.html">Staff access</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
+  <main id="main-content" tabindex="-1">
     <nav aria-label="Breadcrumb">
-      <p><a href="dashboard.html">Dashboard</a> <span aria-hidden="true">&rsaquo;</span> Crew Management</p>
+      <ol>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="dashboard.html">Staff operations</a></li>
+        <li aria-current="page">Crew management</li>
+      </ol>
     </nav>
 
-    <header>
-      <h1>Crew Management</h1>
-      <p>Maintain cockpit and cabin crew records, type ratings, and license validity.</p>
-    </header>
+    <h1>Crew management</h1>
+    <p>This historical training snapshot shows example records and qualifications. Crew totals describe a sample dataset and do not represent current staff availability.</p>
 
     <section aria-labelledby="crew-overview-heading">
-      <h2 id="crew-overview-heading">Crew Overview</h2>
+      <h2 id="crew-overview-heading">Sample dataset overview</h2>
       <dl>
-        <div>
-          <dt>Total Registered Crew</dt>
-          <dd>128</dd>
-        </div>
-        <div>
-          <dt>Available</dt>
-          <dd>94</dd>
-        </div>
-        <div>
-          <dt>On Active Duty</dt>
-          <dd>26</dd>
-        </div>
-        <div>
-          <dt>Licenses Requiring Renewal</dt>
-          <dd>8 (<a href="reports-analytics.html#qualification-report-heading">Review Alerts</a>)</dd>
-        </div>
+        <dt>Registered crew in example dataset</dt><dd>128</dd>
+        <dt>Marked available in example dataset</dt><dd>94</dd>
+        <dt>Marked on active duty in example dataset</dt><dd>26</dd>
+        <dt>Renewal records to review</dt><dd>8 in the example dataset (<a href="reports-analytics.html#qualification-report-heading">read selected example records</a>)</dd>
       </dl>
     </section>
 
-    <section aria-labelledby="crew-search-heading">
-      <h2 id="crew-search-heading">Find Crew</h2>
-      <form id="crew-search-form" action="crew-management.html" method="get">
-        <div>
-          <label for="crew-search">Name or Crew ID</label>
-          <input type="search" id="crew-search" name="q" placeholder="e.g. CR-1001 or Abel Bekele">
-        </div>
-
-        <div>
-          <label for="filter-role">Role</label>
-          <select id="filter-role" name="role">
-            <option value="">All Roles</option>
-            <option value="captain">Captain</option>
-            <option value="first-officer">First Officer</option>
-            <option value="cabin-crew">Cabin Crew</option>
-            <option value="flight-engineer">Flight Engineer</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="filter-availability">Availability</label>
-          <select id="filter-availability" name="availability">
-            <option value="">All Statuses</option>
-            <option value="available">Available</option>
-            <option value="assigned">Assigned</option>
-            <option value="leave">On Leave</option>
-            <option value="inactive">Inactive</option>
-          </select>
-        </div>
-
-        <div>
-          <label for="filter-base">Home Base</label>
-          <select id="filter-base" name="base">
-            <option value="">All Bases</option>
-            <option value="ADD">Addis Ababa (ADD)</option>
-            <option value="NBO">Nairobi (NBO)</option>
-            <option value="JIB">Djibouti (JIB)</option>
-          </select>
-        </div>
-
-        <button type="submit">Search Crew</button>
-        <a href="crew-management.html">Reset</a>
-      </form>
-    </section>
-
-    <section aria-labelledby="add-crew-heading">
-      <h2 id="add-crew-heading">Register Crew Member</h2>
-      <form id="register-crew-form" action="crew-management.html" method="get">
-        <fieldset>
-          <legend>Employment Details</legend>
-          <div>
-            <label for="crew-id">Crew ID</label>
-            <input type="text" id="crew-id" name="crewId" placeholder="e.g. CR-1009" required>
-          </div>
-          <div>
-            <label for="crew-name">Full Name</label>
-            <input type="text" id="crew-name" name="fullName" autocomplete="name" required>
-          </div>
-          <div>
-            <label for="crew-email">Corporate Email</label>
-            <input type="email" id="crew-email" name="email" autocomplete="email" required>
-          </div>
-          <div>
-            <label for="crew-phone">Phone Number</label>
-            <input type="tel" id="crew-phone" name="phone" autocomplete="tel">
-          </div>
-          <div>
-            <label for="crew-role">Role</label>
-            <select id="crew-role" name="role" required>
-              <option value="">Select role</option>
-              <option value="captain">Captain</option>
-              <option value="first-officer">First Officer</option>
-              <option value="cabin-crew">Cabin Crew</option>
-              <option value="flight-engineer">Flight Engineer</option>
-            </select>
-          </div>
-          <div>
-            <label for="crew-base">Home Base</label>
-            <select id="crew-base" name="base" required>
-              <option value="">Select base</option>
-              <option value="ADD">Addis Ababa (ADD)</option>
-              <option value="NBO">Nairobi (NBO)</option>
-              <option value="JIB">Djibouti (JIB)</option>
-            </select>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>License &amp; Type Ratings</legend>
-          <div>
-            <label for="license-number">License Number</label>
-            <input type="text" id="license-number" name="licenseNumber" required>
-          </div>
-          <div>
-            <label for="license-type">License Category</label>
-            <select id="license-type" name="licenseType" required>
-              <option value="">Select category</option>
-              <option value="atpl">ATPL</option>
-              <option value="cpl">CPL</option>
-              <option value="cabin-crew">Cabin Crew Safety Attestation</option>
-              <option value="engineering">Flight Engineer License</option>
-            </select>
-          </div>
-          <div>
-            <label for="license-expiry">License Expiry</label>
-            <input type="date" id="license-expiry" name="licenseExpiry" required>
-          </div>
-          <div>
-            <label for="medical-expiry">Medical Expiry</label>
-            <input type="date" id="medical-expiry" name="medicalExpiry">
-          </div>
-          <fieldset>
-            <legend>Aircraft Ratings</legend>
-            <label for="qual-b737"><input type="checkbox" id="qual-b737" name="aircraftQualifications" value="B737-800"> Boeing 737-800</label>
-            <label for="qual-b787"><input type="checkbox" id="qual-b787" name="aircraftQualifications" value="B787-9"> Boeing 787-9</label>
-            <label for="qual-a350"><input type="checkbox" id="qual-a350" name="aircraftQualifications" value="A350-900"> Airbus A350-900</label>
-          </fieldset>
-          <div>
-            <label for="crew-status">Employment Status</label>
-            <select id="crew-status" name="status" required>
-              <option value="active">Active</option>
-              <option value="on-leave">On Leave</option>
-              <option value="inactive">Inactive</option>
-            </select>
-          </div>
-        </fieldset>
-
-        <button type="submit">Save Crew Record</button>
-        <button type="reset">Clear</button>
-      </form>
-    </section>
-
     <section aria-labelledby="crew-roster-heading">
-      <h2 id="crew-roster-heading">Active Crew Roster</h2>
+      <h2 id="crew-roster-heading">Example crew roster</h2>
+      <p>Sample roster records; do not use for operational planning.</p>
       <table>
-        <caption>Registered crew members and current qualifications</caption>
-        <thead>
-          <tr>
-            <th scope="col">Crew ID</th>
-            <th scope="col">Name</th>
-            <th scope="col">Role</th>
-            <th scope="col">License Expiry</th>
-            <th scope="col">Ratings</th>
-            <th scope="col">Base</th>
-            <th scope="col">Availability</th>
-            <th scope="col">Action</th>
-          </tr>
-        </thead>
+        <caption>Selected training records, with example qualifications and bases</caption>
+        <thead><tr><th scope="col">Crew ID</th><th scope="col">Name</th><th scope="col">Role</th><th scope="col">License expiry</th><th scope="col">Aircraft ratings</th><th scope="col">Base</th><th scope="col">Sample availability</th></tr></thead>
         <tbody>
-          <tr id="crew-1001">
-            <th scope="row">CR-1001</th>
-            <td>Abel Bekele</td>
-            <td>Captain</td>
-            <td><time datetime="2027-08-14">14 Aug 2027</time></td>
-            <td>Boeing 787-9</td>
-            <td>ADD</td>
-            <td>Available</td>
-            <td><a href="schedule-view.html?crewId=CR-1001">Schedule</a></td>
-          </tr>
-          <tr id="crew-1002">
-            <th scope="row">CR-1002</th>
-            <td>Hana Tadesse</td>
-            <td>First Officer</td>
-            <td><time datetime="2027-03-22">22 Mar 2027</time></td>
-            <td>Boeing 787-9, 737-800</td>
-            <td>ADD</td>
-            <td>Assigned</td>
-            <td><a href="schedule-view.html?crewId=CR-1002">Schedule</a></td>
-          </tr>
-          <tr id="crew-1003">
-            <th scope="row">CR-1003</th>
-            <td>Meron Alemu</td>
-            <td>Cabin Crew</td>
-            <td><time datetime="2026-12-10">10 Dec 2026</time></td>
-            <td>Boeing 787-9</td>
-            <td>ADD</td>
-            <td>Available</td>
-            <td><a href="schedule-view.html?crewId=CR-1003">Schedule</a></td>
-          </tr>
-          <tr id="crew-1004">
-            <th scope="row">CR-1004</th>
-            <td>Daniel Girma</td>
-            <td>Captain</td>
-            <td><time datetime="2026-11-28">28 Nov 2026</time></td>
-            <td>Airbus A350-900</td>
-            <td>NBO</td>
-            <td>On Leave</td>
-            <td><a href="schedule-view.html?crewId=CR-1004">Schedule</a></td>
-          </tr>
+          <tr id="crew-1001"><th scope="row">CR-1001</th><td>Abel Bekele</td><td>Captain</td><td><time datetime="2027-08-14">14 Aug 2027</time></td><td>Boeing 787-9</td><td>ADD</td><td>Available</td></tr>
+          <tr id="crew-1002"><th scope="row">CR-1002</th><td>Hana Tadesse</td><td>First officer</td><td><time datetime="2027-03-22">22 Mar 2027</time></td><td>Boeing 787-9, 737-800</td><td>ADD</td><td>Assigned</td></tr>
+          <tr id="crew-1003"><th scope="row">CR-1003</th><td>Meron Alemu</td><td>Cabin crew</td><td><time datetime="2026-12-10">10 Dec 2026</time></td><td>Boeing 787-9</td><td>ADD</td><td>Available</td></tr>
+          <tr id="crew-1004"><th scope="row">CR-1004</th><td>Daniel Girma</td><td>Captain</td><td><time datetime="2026-11-28">28 Nov 2026</time></td><td>Airbus A350-900</td><td>NBO</td><td>On leave</td></tr>
         </tbody>
       </table>
+      <p><a href="schedule-view.html">View the weekly sample duty schedule</a></p>
     </section>
+
+    <nav aria-label="Related staff pages">
+      <h2>Related staff pages</h2>
+      <ul>
+        <li><a href="crew-assignment.html">Review example crew assignments</a></li>
+        <li><a href="schedule-view.html">Review the weekly duty roster</a></li>
+        <li><a href="reports-analytics.html#qualification-report-heading">Read example qualification records</a></li>
+      </ul>
+    </nav>
+
+    <section aria-labelledby="crew-form-heading">
+      <h2 id="crew-form-heading">Crew registration form preview</h2>
+      <p id="crew-form-note">Crew record management is not connected. This disabled preview does not collect or submit personal information.</p>
+      <form id="register-crew-form" method="post" aria-describedby="crew-form-note">
+        <fieldset disabled>
+          <legend>Example employment fields</legend>
+          <p><label for="crew-id">Crew ID</label> <input type="text" id="crew-id" name="crewId"></p>
+          <p><label for="crew-name">Full name</label> <input type="text" id="crew-name" name="fullName" autocomplete="name"></p>
+          <p><label for="crew-email">Corporate email</label> <input type="email" id="crew-email" name="email" autocomplete="email"></p>
+          <p><label for="crew-role">Role</label>
+          <select id="crew-role" name="role"><option>Captain</option><option>First officer</option><option>Cabin crew</option></select></p>
+          <p><label for="crew-base">Home base</label>
+          <select id="crew-base" name="base"><option>ADD</option><option>NBO</option><option>JIB</option></select></p>
+          <p><label for="license-expiry">License expiry date</label> <input type="date" id="license-expiry" name="licenseExpiry"></p>
+          <button type="submit">Registration unavailable</button>
+        </fieldset>
+      </form>
+    </section>
+
   </main>
 
-  <footer class="staff-footer" role="contentinfo">
+  <footer>
     <hr>
-    <p><strong>SkyPulse Airlines</strong> &mdash; Staff Operations Portal</p>
-    <p><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; <a href="../../index.html">Passenger Portal</a></small></p>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="../../index.html">Passenger home</a></li>
+        <li><a href="../guide.html#staff-guide">Staff guide</a></li>
+        <li><a href="../passenger/contact.html">Help and travel information</a></li>
+      </ul>
+    </nav>
   </footer>
 </body>
 </html>
