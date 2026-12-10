@@ -1,353 +1,180 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SkyPulse Airlines - Search international flight schedules, manage reservations, check in online, and track live flight status.">
-  <meta name="author" content="SkyPulse Airlines">
-  <meta property="og:title" content="SkyPulse Airlines | Commercial Flight Booking">
-  <meta property="og:description" content="Search commercial flights worldwide, manage bookings, and track live flight schedules with SkyPulse Airlines.">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SkyPulse Airlines">
-  <meta property="og:locale" content="en_US">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/icons/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/icons/apple-touch-icon.png">
-  <title>SkyPulse Airlines | Commercial Flight Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore SkyPulse's sample flight booking, check-in and staff operations, with travel documents and accessible media.">
+  <title>SkyPulse Airlines | Welcome aboard</title>
+  <link rel="icon" type="image/png" href="assets/images/icons/favicon-32x32.png">
 </head>
 <body>
-  <header class="site-header" role="banner">
-    <div class="container site-header__inner">
-      <a href="index.html" class="site-header__brand" aria-label="SkyPulse Airlines Homepage">
-        <img src="assets/images/logos/skypulse-logo.png" alt="SkyPulse Airlines logo" width="48" height="48">
-        <strong>SkyPulse</strong> Airlines
-      </a>
+  <a href="#main-content">Skip to main content</a>
 
-      <nav class="site-navigation" role="navigation" aria-label="Primary Navigation">
-        <a class="site-nav__link site-nav__link--current" href="index.html" aria-current="page">Home</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="pages/passenger/search-flights.html">Search Flights</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="pages/passenger/check-in.html">Online Check-In</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="pages/passenger/flight-status.html">Flight Status</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="pages/passenger/bookings-list.html">My Bookings</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="pages/passenger/contact.html">Contact Support</a>
-        <span aria-hidden="true"> | </span>
-        <a class="site-nav__link" href="pages/staff/login.html">Staff Portal</a>
-      </nav>
-    </div>
+  <header>
+    <p><a href="index.html"><img src="assets/images/logos/skypulse-logo.png" alt="" width="48" height="48"> <strong>SkyPulse Airlines</strong></a></p>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="#page-directory">All pages</a></li>
+        <li><a href="pages/passenger/search-flights.html">Search flights</a></li>
+        <li><a href="pages/passenger/bookings-list.html">My bookings</a></li>
+        <li><a href="pages/passenger/check-in.html">Check-in</a></li>
+        <li><a href="pages/passenger/flight-status.html">Flight status</a></li>
+        <li><a href="pages/passenger/contact.html">Help</a></li>
+        <li><a href="pages/staff/login.html">Staff portal</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main-content" role="main">
-
-    <section aria-labelledby="hero-heading">
-      <header>
-        <h1 id="hero-heading">Fly With Confidence, Managed With Precision</h1>
-        <p>Search international flights, manage reservations, and track live departures worldwide.</p>
-      </header>
-
+  <main id="main-content" tabindex="-1">
+    <header>
+      <h1>Welcome aboard SkyPulse</h1>
+      <p>Your journey starts with a clear plan. Explore flights, follow a sample booking, and prepare for departure.</p>
+      <p><strong>Academic demonstration:</strong> flights, fares, bookings and staff records are examples. No reservations, payments or check-ins are processed.</p>
       <figure>
-        <img src="assets/images/backgrounds/hero-dreamliner.jpg" alt="SkyPulse Airlines Boeing 787-9 Dreamliner soaring above golden sunrise clouds" width="640" height="360">
-        <figcaption>SkyPulse Airlines Flagship Boeing 787-9 Dreamliner &mdash; Long-Haul Fleet</figcaption>
+        <img src="assets/images/backgrounds/hero-dreamliner.jpg" alt="Illustration of a passenger aircraft flying above clouds at sunrise" width="320" height="180">
+        <figcaption>A preview of the SkyPulse travel experience.</figcaption>
       </figure>
+      <p><a href="pages/passenger/search-flights.html#sample-results">Explore sample flights</a> · <a href="pages/guide.html">Read the website guide</a></p>
+    </header>
 
-      <div class="search-widget" role="search">
-        <h2>Book Flights</h2>
-
-        <form id="flight-search-form" action="pages/passenger/search-flights.html" method="GET">
-
-          <fieldset>
-            <legend>Trip Type</legend>
-            <label for="trip-round">
-              <input type="radio" id="trip-round" name="tripType" value="round-trip" checked>
-              Round Trip
-            </label>
-            <label for="trip-oneway">
-              <input type="radio" id="trip-oneway" name="tripType" value="one-way">
-              One Way
-            </label>
-            <label for="trip-multicity">
-              <input type="radio" id="trip-multicity" name="tripType" value="multi-city">
-              Multi-City
-            </label>
-          </fieldset>
-
-          <fieldset>
-            <legend>Route</legend>
-
-            <div>
-              <label for="origin-airport">Origin (IATA / City):</label>
-              <input list="major-airports" id="origin-airport" name="origin" placeholder="e.g. ADD - Addis Ababa" required autocomplete="off">
-            </div>
-
-            <div>
-              <label for="destination-airport">Destination (IATA / City):</label>
-              <input list="major-airports" id="destination-airport" name="destination" placeholder="e.g. LHR - London Heathrow" required autocomplete="off">
-            </div>
-
-            <datalist id="major-airports">
-              <option value="ADD">Addis Ababa Bole International Airport (Ethiopia)</option>
-              <option value="DXB">Dubai International Airport (United Arab Emirates)</option>
-              <option value="LHR">London Heathrow Airport (United Kingdom)</option>
-              <option value="JFK">New York John F. Kennedy International Airport (United States)</option>
-              <option value="CDG">Paris Charles de Gaulle Airport (France)</option>
-              <option value="FRA">Frankfurt Airport (Germany)</option>
-              <option value="NBO">Nairobi Jomo Kenyatta International Airport (Kenya)</option>
-              <option value="IST">Istanbul Airport (Türkiye)</option>
-              <option value="JNB">Johannesburg O.R. Tambo International Airport (South Africa)</option>
-              <option value="DOH">Doha Hamad International Airport (Qatar)</option>
-              <option value="AMS">Amsterdam Airport Schiphol (Netherlands)</option>
-              <option value="SIN">Singapore Changi Airport (Singapore)</option>
-            </datalist>
-          </fieldset>
-
-          <fieldset>
-            <legend>Dates</legend>
-
-            <div>
-              <label for="departure-date">Departure Date:</label>
-              <input type="date" id="departure-date" name="departureDate" required min="2026-11-10">
-            </div>
-
-            <div>
-              <label for="return-date">Return Date (Optional):</label>
-              <input type="date" id="return-date" name="returnDate" min="2026-11-10">
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>Travelers &amp; Cabin</legend>
-
-            <div>
-              <label for="passenger-count">Adult Passengers (12+):</label>
-              <input type="number" id="passenger-count" name="passengers" min="1" max="9" value="1" required>
-            </div>
-
-            <div>
-              <label for="cabin-class">Cabin Class:</label>
-              <select id="cabin-class" name="cabinClass" required>
-                <option value="economy" selected>Economy Class</option>
-                <option value="premium-economy">Premium Economy</option>
-                <option value="business">Business Class (Cloud Nine)</option>
-                <option value="first">First Class</option>
-              </select>
-            </div>
-          </fieldset>
-
-          <div>
-            <button type="submit">Search Flights</button>
-            <button type="reset">Reset</button>
-          </div>
-
-        </form>
-      </div>
+    <section aria-labelledby="journey-heading">
+      <h2 id="journey-heading">Plan your journey</h2>
+      <ol>
+        <li><strong>Choose a flight.</strong> Review the <a href="pages/passenger/search-flights.html#sample-results">sample flight schedule</a> and the <a href="pages/passenger/flight-details.html">Addis Ababa to Nairobi example</a>.</li>
+        <li><strong>Review your booking.</strong> Follow the <a href="pages/passenger/booking-form.html">passenger details form</a> or open <a href="pages/passenger/bookings-list.html">My bookings</a> to inspect a sample reservation.</li>
+        <li><strong>Prepare for departure.</strong> Explore <a href="pages/passenger/check-in.html">check-in</a>, a <a href="pages/passenger/boarding-pass.html">sample boarding pass</a>, and the <a href="pages/passenger/flight-status.html">flight status board</a>.</li>
+      </ol>
+      <p>Need help with baggage, documents or accessibility? Visit <a href="pages/passenger/contact.html">Help and travel information</a>.</p>
     </section>
 
-    <section aria-labelledby="quick-services-heading">
-      <h2 id="quick-services-heading">Quick Passenger Services</h2>
+    <section id="page-directory" aria-labelledby="page-directory-heading">
+      <h2 id="page-directory-heading">Explore every page</h2>
+      <p>Use this directory to open any passenger or staff demonstration page directly from the home page.</p>
 
-      <article>
-        <header>
-          <h3>Online Check-In</h3>
-        </header>
-        <p>Check in 24 hours to 90 minutes before departure and issue your boarding pass.</p>
-        <form action="pages/passenger/check-in.html" method="GET">
-          <div>
-            <label for="checkin-pnr">Booking Reference (PNR):</label>
-            <input type="text" id="checkin-pnr" name="pnr" placeholder="e.g. SKP987" required pattern="[A-Za-z0-9]{6}" title="6-character alphanumeric booking reference">
-          </div>
-          <div>
-            <label for="checkin-lastname">Passenger Surname:</label>
-            <input type="text" id="checkin-lastname" name="lastName" placeholder="e.g. Smith" required>
-          </div>
-          <button type="submit">Start Check-In</button>
-        </form>
-      </article>
+      <nav aria-labelledby="passenger-directory-heading">
+        <h3 id="passenger-directory-heading">Passenger services</h3>
+        <ul>
+          <li><a href="pages/passenger/search-flights.html">Search sample flights</a></li>
+          <li><a href="pages/passenger/flight-details.html">Sample flight details</a></li>
+          <li><a href="pages/passenger/booking-form.html">Passenger reservation form</a></li>
+          <li><a href="pages/passenger/booking-confirmation.html">Sample booking confirmation</a></li>
+          <li><a href="pages/passenger/bookings-list.html">My bookings</a></li>
+          <li><a href="pages/passenger/booking-cancellation.html">Booking cancellation information</a></li>
+          <li><a href="pages/passenger/check-in.html">Online check-in example</a></li>
+          <li><a href="pages/passenger/boarding-pass.html">Sample boarding pass</a></li>
+          <li><a href="pages/passenger/flight-status.html">Sample flight status</a></li>
+          <li><a href="pages/passenger/contact.html">Help and travel information</a></li>
+        </ul>
+      </nav>
 
-      <article>
-        <header>
-          <h3>Manage Booking</h3>
-        </header>
-        <p>View your ticket, update seat selections, or request a cancellation.</p>
-        <form action="pages/passenger/bookings-list.html" method="GET">
-          <div>
-            <label for="manage-pnr">Booking Reference (PNR):</label>
-            <input type="text" id="manage-pnr" name="pnr" placeholder="e.g. SKP987" required pattern="[A-Za-z0-9]{6}">
-          </div>
-          <div>
-            <label for="manage-email">Email Address:</label>
-            <input type="email" id="manage-email" name="email" placeholder="e.g. traveler@domain.com" required>
-          </div>
-          <button type="submit">Find Booking</button>
-        </form>
-      </article>
+      <nav aria-labelledby="staff-directory-heading">
+        <h3 id="staff-directory-heading">Staff operations</h3>
+        <ul>
+          <li><a href="pages/staff/login.html">Staff portal access</a></li>
+          <li><a href="pages/staff/dashboard.html">Operations dashboard</a></li>
+          <li><a href="pages/staff/flights-management.html">Flight management</a></li>
+          <li><a href="pages/staff/crew-management.html">Crew management</a></li>
+          <li><a href="pages/staff/crew-assignment.html">Crew assignment</a></li>
+          <li><a href="pages/staff/schedule-view.html">Schedule view</a></li>
+          <li><a href="pages/staff/reports-analytics.html">Reports and analytics</a></li>
+        </ul>
+      </nav>
 
-      <article>
-        <header>
-          <h3>Flight Status Tracker</h3>
-        </header>
-        <p>Check live departure times, gate allocations, and arrival status.</p>
-        <form action="pages/passenger/flight-status.html" method="GET">
-          <div>
-            <label for="status-flight-number">Flight Number:</label>
-            <input type="text" id="status-flight-number" name="flightNumber" placeholder="e.g. ET-700" required pattern="[A-Za-z0-9\-]{4,8}">
-          </div>
-          <div>
-            <label for="status-date">Departure Date:</label>
-            <input type="date" id="status-date" name="flightDate" required value="2026-11-20">
-          </div>
-          <button type="submit">Track Flight</button>
-        </form>
-      </article>
+      <p><a href="pages/guide.html">Read the complete website guide</a> for page purposes, accessibility help, media alternatives and technical limitations.</p>
     </section>
 
-    <section aria-labelledby="featured-routes-heading">
-      <header>
-        <h2 id="featured-routes-heading">Featured Destinations</h2>
-        <p>Click any destination on the hub map or review starting Economy fares below (taxes and airport charges included).</p>
-      </header>
-
+    <section aria-labelledby="destinations-heading">
+      <h2 id="destinations-heading">Discover the sample network</h2>
+      <p>Our example routes begin in Addis Ababa, Ethiopia. The displayed fares are sample one-way economy prices in US dollars.</p>
       <figure>
-        <img src="assets/images/destinations/route-network-map.png" alt="SkyPulse Airlines interactive hub route map from Addis Ababa (ADD) to New York, London, Dubai, and Nairobi" width="640" height="300" usemap="#route-network-map">
-        <map name="route-network-map">
-          <area shape="circle" coords="92,106,24" href="pages/passenger/flight-details.html?flightId=ET-500" alt="New York JFK (JFK) - Flight ET-500" title="New York JFK (JFK) — Flight ET-500 ($840)">
-          <area shape="rect" coords="20,134,132,168" href="pages/passenger/flight-details.html?flightId=ET-500" alt="Open Flight ET-500 details for New York JFK" title="New York JFK (JFK) — Flight ET-500 ($840)">
-          <area shape="circle" coords="212,82,24" href="pages/passenger/flight-details.html?flightId=ET-700" alt="London Heathrow (LHR) - Flight ET-700" title="London Heathrow (LHR) — Flight ET-700 ($580)">
-          <area shape="rect" coords="240,48,342,82" href="pages/passenger/flight-details.html?flightId=ET-700" alt="Open Flight ET-700 details for London Heathrow" title="London Heathrow (LHR) — Flight ET-700 ($580)">
-          <area shape="circle" coords="468,126,24" href="pages/passenger/flight-details.html?flightId=ET-600" alt="Dubai International (DXB) - Flight ET-600" title="Dubai International (DXB) — Flight ET-600 ($390)">
-          <area shape="rect" coords="494,108,588,142" href="pages/passenger/flight-details.html?flightId=ET-600" alt="Open Flight ET-600 details for Dubai" title="Dubai International (DXB) — Flight ET-600 ($390)">
-          <area shape="circle" coords="338,182,26" href="pages/passenger/search-flights.html?origin=ADD" alt="Addis Ababa Global Hub (ADD) - Search outbound flights" title="Addis Ababa Global Hub (ADD) — Search Outbound Flights">
-          <area shape="rect" coords="368,168,506,202" href="pages/passenger/search-flights.html?origin=ADD" alt="Search all flights departing Addis Ababa (ADD)" title="Addis Ababa Global Hub (ADD) — Search Outbound Flights">
-          <area shape="circle" coords="338,252,24" href="pages/passenger/flight-details.html?flightId=ET-302" alt="Nairobi Jomo Kenyatta (NBO) - Flight ET-302" title="Nairobi (NBO) — Flight ET-302 ($260)">
-          <area shape="rect" coords="368,238,476,272" href="pages/passenger/flight-details.html?flightId=ET-302" alt="Open Flight ET-302 details for Nairobi" title="Nairobi (NBO) — Flight ET-302 ($260)">
-        </map>
-        <figcaption>Interactive Hub Map: Click ADD Hub to search outbound flights or select a destination city for flight details.</figcaption>
+        <img src="assets/images/destinations/route-network-map.png" alt="Route map connecting Addis Ababa with London, Dubai, New York and Nairobi" width="320" height="150" loading="lazy">
+        <figcaption>Destination names and fares are also listed in the table below.</figcaption>
       </figure>
-
-      <article>
-        <header>
-          <h3>Addis Ababa (ADD) &rarr; London Heathrow (LHR)</h3>
-        </header>
-        <figure>
-          <img src="assets/images/destinations/london-lhr.jpg" alt="London River Thames and Tower Bridge skyline at golden hour" width="320" height="180">
-          <figcaption>London Heathrow (LHR) &mdash; Daily Non-Stop</figcaption>
-        </figure>
-        <ul>
-          <li><strong>Flight:</strong> ET-700 &bull; Boeing 787-9 Dreamliner</li>
-          <li><strong>Schedule:</strong> 08:30 EAT &rarr; 13:15 GMT (7h 45m)</li>
-          <li><strong>Economy Fare:</strong> From $580 USD</li>
-        </ul>
-        <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-700">Flight Details &amp; Seat Map</a>
-          <span aria-hidden="true">|</span>
-          <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=LHR">Search All Dates</a>
-        </footer>
-      </article>
-
-      <article>
-        <header>
-          <h3>Addis Ababa (ADD) &rarr; Dubai International (DXB)</h3>
-        </header>
-        <figure>
-          <img src="assets/images/destinations/dubai-dxb.jpg" alt="Dubai skyline and Burj Khalifa illuminated along the canal at sunset" width="320" height="180">
-          <figcaption>Dubai International (DXB) &mdash; 3 Flights Daily</figcaption>
-        </figure>
-        <ul>
-          <li><strong>Flights:</strong> ET-600, ET-602, EK-724 &bull; Airbus A350-900 / Boeing 777</li>
-          <li><strong>Duration:</strong> 4h 15m Non-Stop</li>
-          <li><strong>Economy Fare:</strong> From $390 USD</li>
-        </ul>
-        <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-600">Flight Details &amp; Seat Map</a>
-          <span aria-hidden="true">|</span>
-          <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=DXB">Search All Dates</a>
-        </footer>
-      </article>
-
-      <article>
-        <header>
-          <h3>Addis Ababa (ADD) &rarr; New York JFK (JFK)</h3>
-        </header>
-        <figure>
-          <img src="assets/images/destinations/newyork-jfk.jpg" alt="Aerial view of the Manhattan skyline flanked by the Hudson and East Rivers" width="320" height="180">
-          <figcaption>New York JFK (JFK) &mdash; 4x Weekly Direct</figcaption>
-        </figure>
-        <ul>
-          <li><strong>Flight:</strong> ET-500 &bull; Boeing 787-9 Dreamliner</li>
-          <li><strong>Duration:</strong> 14h 20m (via Lom&eacute; LFW)</li>
-          <li><strong>Economy Fare:</strong> From $840 USD</li>
-        </ul>
-        <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-500">Flight Details &amp; Seat Map</a>
-          <span aria-hidden="true">|</span>
-          <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=JFK">Search All Dates</a>
-        </footer>
-      </article>
-
-      <article>
-        <header>
-          <h3>Addis Ababa (ADD) &rarr; Nairobi (NBO)</h3>
-        </header>
-        <figure>
-          <img src="assets/images/destinations/nairobi-nbo.svg" alt="Nairobi skyline and National Park acacia silhouette at sunset" width="320" height="180">
-          <figcaption>Nairobi Jomo Kenyatta (NBO) &mdash; 4 Flights Daily</figcaption>
-        </figure>
-        <ul>
-          <li><strong>Flights:</strong> ET-302, ET-304, KQ-401 &bull; Boeing 737-800 / Airbus A350</li>
-          <li><strong>Duration:</strong> 2h 10m Non-Stop</li>
-          <li><strong>Economy Fare:</strong> From $260 USD</li>
-        </ul>
-        <footer>
-          <a href="pages/passenger/flight-details.html?flightId=ET-302">Flight Details &amp; Seat Map</a>
-          <span aria-hidden="true">|</span>
-          <a href="pages/passenger/search-flights.html?origin=ADD&amp;destination=NBO">Search All Dates</a>
-        </footer>
-      </article>
+      <table>
+        <caption>Sample routes from Addis Ababa (ADD)</caption>
+        <thead>
+          <tr><th scope="col">Destination</th><th scope="col">Airport code</th><th scope="col">Sample fare (USD)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Nairobi, Kenya</th><td>NBO</td><td>$260</td></tr>
+          <tr><th scope="row">Dubai, United Arab Emirates</th><td>DXB</td><td>$390</td></tr>
+          <tr><th scope="row">London, United Kingdom</th><td>LHR</td><td>$580</td></tr>
+          <tr><th scope="row">New York, United States</th><td>JFK</td><td>$840</td></tr>
+        </tbody>
+      </table>
+      <p><a href="pages/passenger/search-flights.html#sample-results">Review sample departures</a></p>
     </section>
 
-    <section aria-labelledby="fleet-showcase-heading">
-      <header>
-        <h2 id="fleet-showcase-heading">Fleet &amp; Route Experience</h2>
-        <p>Preview SkyPulse Airlines&rsquo; Boeing 787-9 Dreamliner service and international hub network.</p>
-      </header>
+    <section id="travel-resources" aria-labelledby="resources-heading">
+      <h2 id="resources-heading">Travel resources</h2>
+      <p>Read, listen or watch at your own pace. All local resources are available without an account.</p>
 
-      <figure>
-        <video controls preload="metadata" width="640" height="360" poster="assets/images/backgrounds/hero-dreamliner.jpg">
-          <source src="assets/videos/skypulse-fleet-showcase.mp4" type="video/mp4">
-          <track src="assets/videos/skypulse-fleet-showcase.vtt" kind="captions" srclang="en" label="English" default>
-          Your browser does not support HTML5 video. <a href="assets/videos/skypulse-fleet-showcase.mp4" download="SkyPulse-Fleet-Showcase.mp4" type="video/mp4">Download the SkyPulse fleet overview (MP4)</a>.
-        </video>
-        <figcaption>SkyPulse Airlines Fleet &amp; Global Hubs Overview (10s &bull; Boeing 787-9) &mdash; <a href="assets/videos/skypulse-fleet-showcase.mp4" download="SkyPulse-Fleet-Showcase.mp4" type="video/mp4">Download Video (MP4)</a></figcaption>
-      </figure>
+      <section aria-labelledby="documents-heading">
+        <h3 id="documents-heading">Guides and sample documents</h3>
+        <p>The sample ticket and boarding pass contain demonstration data and are not valid for travel.</p>
+        <ul>
+          <li><a href="pages/guide.html">Website and travel preparation guide (HTML)</a></li>
+          <li><a href="assets/documents/skypulse-travel-checklist.txt" download>Download the travel checklist (plain text)</a></li>
+          <li><a href="assets/documents/skypulse-eticket-SKP987.pdf" type="application/pdf" download>Download an example electronic ticket (PDF)</a></li>
+          <li><a href="assets/documents/skypulse-boarding-pass-ET302.pdf" type="application/pdf" download>Download an example boarding pass (PDF)</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="audio-heading">
+        <h3 id="audio-heading">Listen: prepare for your journey</h3>
+        <p>A short spoken guide to the sample passenger journey.</p>
+        <figure>
+          <audio controls preload="none" aria-label="SkyPulse journey preparation guide" aria-describedby="audio-transcript">
+            <source src="assets/audio/skypulse-travel-guide.wav" type="audio/wav">
+            Your browser cannot play this audio. Use the download or transcript below.
+          </audio>
+          <figcaption><a href="assets/audio/skypulse-travel-guide.wav" download>Download the audio guide (WAV)</a> · <a href="assets/documents/skypulse-audio-transcript.txt" download>Download the transcript (plain text)</a></figcaption>
+        </figure>
+        <details id="audio-transcript">
+          <summary>Read the audio transcript</summary>
+          <p>Welcome to SkyPulse Airlines. This website is an academic demonstration. All flights, fares, bookings, and staff records are samples. To explore the passenger journey, start with Search flights. Review the sample flight details, then open the passenger details form. Do not enter real personal or payment information. Next, view the sample booking confirmation and check-in pages. The boarding pass and electronic ticket are examples only and cannot be used for travel. Before a real journey, confirm your passport and visa requirements, baggage allowance, and departure time with your airline. For more guidance, open Help or read the website guide. Thank you for exploring SkyPulse.</p>
+        </details>
+      </section>
+
+      <section aria-labelledby="fleet-heading">
+        <h3 id="fleet-heading">Watch: fleet and network overview</h3>
+        <figure>
+          <video controls preload="none" width="320" height="180" poster="assets/images/backgrounds/hero-dreamliner.jpg" aria-label="SkyPulse sample fleet and network overview" aria-describedby="fleet-transcript">
+            <source src="assets/videos/skypulse-fleet-showcase.mp4" type="video/mp4">
+            <track src="assets/videos/skypulse-fleet-showcase.vtt" kind="captions" srclang="en" label="English" default>
+            Your browser cannot play this video. Use the download and transcript below.
+          </video>
+          <figcaption>A 10-second sample fleet presentation. <a href="assets/videos/skypulse-fleet-showcase.mp4" download>Download the video (MP4)</a>.</figcaption>
+        </figure>
+        <details id="fleet-transcript">
+          <summary>Read the video description and transcript</summary>
+          <p>The presentation introduces the sample SkyPulse fleet and route network, including a Boeing 787-9 and connections through Addis Ababa, London, New York, Dubai and Nairobi.</p>
+          <p>Welcome to SkyPulse Airlines — Global Commercial Fleet &amp; Route Operations. Fly aboard our flagship Boeing 787-9 Dreamliner with 315 seats and Cloud Nine lie-flat suites. Intercontinental service from Addis Ababa (ADD) to London Heathrow (LHR) and New York (JFK). Daily regional connections via Dubai (DXB) and Nairobi (NBO). Search, check in, and track flights online.</p>
+        </details>
+      </section>
+
+      <section aria-labelledby="youtube-heading">
+        <h3 id="youtube-heading">Explore aviation on YouTube</h3>
+        <p>Continue learning about aircraft and flight with an external aviation video.</p>
+        <figure>
+          <iframe src="https://www.youtube-nocookie.com/embed/Gg0TXNXgz-w" title="How Do Airplanes Fly? by minutephysics" width="320" height="180" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          <figcaption><a href="https://www.youtube.com/watch?v=Gg0TXNXgz-w">Watch “How Do Airplanes Fly?” by minutephysics on YouTube</a> if the embedded player is unavailable. Internet access is required.</figcaption>
+        </figure>
+      </section>
     </section>
-
   </main>
 
-  <footer class="site-footer" role="contentinfo">
+  <footer>
     <hr>
-    <nav aria-label="Footer Passenger Navigation">
-      <strong>Passenger Services:</strong>
-      <a href="index.html">Home</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/search-flights.html">Search Flights</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/check-in.html">Online Check-In</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/flight-status.html">Flight Status</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/bookings-list.html">My Bookings</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/contact.html">Contact Support</a> <span aria-hidden="true">|</span>
-      <a href="pages/staff/login.html">Staff Portal</a>
+    <p><small>&copy; 2026 SkyPulse Airlines. Academic demonstration.</small></p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="pages/passenger/contact.html">Help and travel information</a></li>
+        <li><a href="pages/guide.html">Website guide</a></li>
+        <li><a href="#travel-resources">Travel resources</a></li>
+      </ul>
     </nav>
-    <nav aria-label="Footer Legal Navigation">
-      <strong>Legal &amp; Travel Policies:</strong>
-      <a href="pages/passenger/contact.html#conditions-of-carriage">General Conditions of Carriage</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/contact.html#passenger-rights">Passenger Rights &amp; Montreal Convention</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/contact.html#privacy-policy">Privacy Notice &amp; Data Protection</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/contact.html#baggage-policy">IATA Baggage Allowance Rules</a> <span aria-hidden="true">|</span>
-      <a href="pages/passenger/contact.html#travel-advisories">Travel Advisories &amp; Visa Regulations</a>
-    </nav>
-    <p class="site-footer__text"><small>&copy; 2026 SkyPulse Airlines, Inc. All rights reserved. &bull; International Air Transport Association (IATA) Accredited Carrier Network.</small></p>
   </footer>
-
 </body>
 </html>

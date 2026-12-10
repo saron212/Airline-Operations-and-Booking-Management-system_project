@@ -1,0 +1,13 @@
+SKYPULSE JOURNEY PREPARATION GUIDE - AUDIO TRANSCRIPT
+
+Welcome to SkyPulse Airlines. This website is an academic demonstration.
+All flights, fares, bookings, and staff records are samples.
+To explore the passenger journey, start with Search flights.
+Review the sample flight details, then open the passenger details form.
+Do not enter real personal or payment information.
+Next, view the sample booking confirmation and check-in pages.
+The boarding pass and electronic ticket are examples only and cannot be used for travel.
+Before a real journey, confirm your passport and visa requirements,
+baggage allowance, and departure time with your airline.
+For more guidance, open Help or read the website guide.
+Thank you for exploring SkyPulse.
