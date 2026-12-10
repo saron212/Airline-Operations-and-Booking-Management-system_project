@@ -1,9 +1,10 @@
 # Map commit emails to canonical identities
 # Format: Canonical Name <canonical@email.com> <commit@email.com>
 
-# If Senet's GitHub email is different, replace this with their actual GitHub email
-Senet Anbesaw <senet-github-email@example.com> <senetanbeesaw3@gmail.com>
+# Normalize Senet's alternate commit email to the GitHub-linked email.
+Senet Anbesaw <senetanbesaw3@gmail.com>
+Senet Anbesaw <senetanbesaw3@gmail.com> <senetanbeesaw3@gmail.com>
 
-# Optional: Consolidate other contributors with multiple identities
-Saron Anbesaw <saron.anbesaw1@gmail.com> <saron.anbesaw1@gmail.com>
-saron anbesaw <saron.anbesaw1@gmail.com>
+# Normalize contributor display names in Git reports.
+Seble Siay <sebleteje2018@gmail.com>
+Saron Anbesaw <saron.anbesaw1@gmail.com>
